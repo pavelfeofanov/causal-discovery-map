@@ -18970,5 +18970,1390 @@
     ],
     "last_release": null,
     "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/pc.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/pc.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/pc.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/pc-max.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/pc-max.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/pc-max.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/cpc.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/cpc.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/cpc.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/fci.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/fci.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/fci.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/rfci.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/rfci.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/rfci.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/gfci.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/gfci.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/gfci.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/boss.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/boss.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/boss.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/grasp.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/grasp.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/grasp.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/sp.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/sp.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/sp.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/ccd.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/ccd.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/ccd.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/fask.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/fask.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/fask.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/dagma.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/dagma.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/dagma.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/direct-lingam.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/direct-lingam.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/direct-lingam.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/ica-lingam.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/ica-lingam.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/ica-lingam.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/ica-lingd.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/ica-lingd.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/ica-lingd.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/fges.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/fges.html",
+    "language": "java",
+    "level": 3,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/fges.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Дополнительно подтверждено на уровне исходного кода косвенно: тот же Java-класс вызывается через pytetrad/tools/TetradSearch.py (см. сплошной проход по py-tetrad) с соответствующим документированным методом run_*(), сверенным с causal-learn через compare_projects_*.py — поэтому уровень 3."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/bpc.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/bpc.html",
+    "language": "java",
+    "level": 2,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/bpc.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Не хватает до 3 / понижено с потенциального 3 до 2: подтверждено только по посвящённой странице мануала (алфавитный индекс алгоритмов), исходный Java-класс и наличие юнит-теста не открывались лично в этом проходе из-за ограничения по времени — в отличие от алгоритмов, дополнительно перепроверенных через TetradSearch.py."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/cam.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/cam.html",
+    "language": "java",
+    "level": 2,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/cam.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Не хватает до 3 / понижено с потенциального 3 до 2: подтверждено только по посвящённой странице мануала (алфавитный индекс алгоритмов), исходный Java-класс и наличие юнит-теста не открывались лично в этом проходе из-за ограничения по времени — в отличие от алгоритмов, дополнительно перепроверенных через TetradSearch.py."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/cdnod.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/cdnod.html",
+    "language": "java",
+    "level": 2,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/cdnod.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Не хватает до 3 / понижено с потенциального 3 до 2: подтверждено только по посвящённой странице мануала (алфавитный индекс алгоритмов), исходный Java-класс и наличие юнит-теста не открывались лично в этом проходе из-за ограничения по времени — в отличие от алгоритмов, дополнительно перепроверенных через TetradSearch.py."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/fofc.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/fofc.html",
+    "language": "java",
+    "level": 2,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/fofc.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Не хватает до 3 / понижено с потенциального 3 до 2: подтверждено только по посвящённой странице мануала (алфавитный индекс алгоритмов), исходный Java-класс и наличие юнит-теста не открывались лично в этом проходе из-за ограничения по времени — в отличие от алгоритмов, дополнительно перепроверенных через TetradSearch.py."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/ftfc.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/ftfc.html",
+    "language": "java",
+    "level": 2,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/ftfc.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Не хватает до 3 / понижено с потенциального 3 до 2: подтверждено только по посвящённой странице мануала (алфавитный индекс алгоритмов), исходный Java-класс и наличие юнит-теста не открывались лично в этом проходе из-за ограничения по времени — в отличие от алгоритмов, дополнительно перепроверенных через TetradSearch.py."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/gin.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/gin.html",
+    "language": "java",
+    "level": 2,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/gin.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Не хватает до 3 / понижено с потенциального 3 до 2: подтверждено только по посвящённой странице мануала (алфавитный индекс алгоритмов), исходный Java-класс и наличие юнит-теста не открывались лично в этом проходе из-за ограничения по времени — в отличие от алгоритмов, дополнительно перепроверенных через TetradSearch.py."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/images.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/images.html",
+    "language": "java",
+    "level": 2,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/images.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Не хватает до 3 / понижено с потенциального 3 до 2: подтверждено только по посвящённой странице мануала (алфавитный индекс алгоритмов), исходный Java-класс и наличие юнит-теста не открывались лично в этом проходе из-за ограничения по времени — в отличие от алгоритмов, дополнительно перепроверенных через TetradSearch.py."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": null,
+    "url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/pcmci.html",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/algorithms/pcmci.html",
+    "language": "java",
+    "level": 2,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/pcmci.html",
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Не хватает до 3 / понижено с потенциального 3 до 2: подтверждено только по посвящённой странице мануала (алфавитный индекс алгоритмов), исходный Java-класс и наличие юнит-теста не открывались лично в этом проходе из-за ограничения по времени — в отличие от алгоритмов, дополнительно перепроверенных через TetradSearch.py."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "Tetrad",
+    "kind": "library",
+    "entrypoint": "edu.cmu.tetrad.search.* (via TetradSearch.run_svar_fci Java call)",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": null,
+    "language": "java",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://repo1.maven.org/maven2/io/github/cmu-phil/tetrad-lib/maven-metadata.xml"
+    ],
+    "last_release": "2026-01-06",
+    "notes": "Tetrad (Java, cmu-phil/tetrad — держится отдельно от py-tetrad по требованию задания, т.к. покрытие различается): версия tetrad-lib 7.6.10 (Maven Central maven-metadata.xml, verified via прямой запрос repo1.maven.org, lastUpdated 2026-01-06), совпадает с тегом GitHub Release v7.6.10 (2026-01-06) — расхождений нет. Последний содержательный коммит: 2026-08-13 (Joseph Ramsey / jdramsey, серия правок UI и алгоритмов PAG-репарации; разработка идёт почти ежедневно, ботов не найдено). Распространяется через Maven Central (io.github.cmu-phil:tetrad-lib) и как отдельное GUI-приложение. Документация — tetrad-manual.readthedocs.io, алфавитный индекс алгоритмов содержит ~50 пунктов, каждый на отдельной странице. Это Java-приложение в своей нативной среде (в отличие от py-tetrad, JDK не 'внешняя среда' для самого Tetrad, поэтому штраф уровня, применённый к py-tetrad, здесь не применяется). Не хватает до 3 (и даже до 2): подтверждено только косвенно, через py-tetrad TetradSearch.run_svar_fci(), который дёргает соответствующий Java-класс Tetrad; прямая страница мануала для SVAR-FCI не найдена — перепробованы svar-fci.html, svar_fci.html, svarfci.html, svar-fci/index.html — все вернули HTTP 404. Сам Java-класс не открывался лично в этом проходе."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "das",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "Tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "java",
+    "level": 0,
+    "evidence": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
   }
 ]
