@@ -2185,6 +2185,36 @@
     "notes": "Alternates between an optimization step that learns the regime assignment and a PCMCI-based causal discovery step within each regime."
   },
   {
+    "id": "sea",
+    "name": "SEA",
+    "full_name": "Sample, Estimate, Aggregate (causal discovery foundation model recipe)",
+    "family": "foundation-model",
+    "data_regime": "mixed",
+    "output": "predicted causal graph, amortized across datasets",
+    "handles_latent": false,
+    "key_assumptions": [
+      "pretrained on large synthetic-data corpus of (summary statistics, graph) pairs",
+      "test-time causal structure predicted from subsampled-and-aggregated summary statistics rather than raw per-variable search"
+    ],
+    "year": 2024,
+    "paper": {
+      "title": "Sample, estimate, aggregate: A recipe for causal discovery foundation models",
+      "authors": "Menghua Wu, Yujia Bao, Regina Barzilay, Tommi Jaakkola",
+      "venue": "Transactions on Machine Learning Research (2025); arXiv preprint 2024",
+      "year": 2024,
+      "arxiv": "2402.01929",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2402.01929",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://arxiv.org/abs/2402.01929"
+    ],
+    "notes": "Applies a classical-algorithm estimator to many subsampled subsets of variables/samples and trains a model to aggregate these noisy estimates into a single graph prediction, aiming for robustness/scalability beyond AVICI/CSIvA-style direct amortization."
+  },
+  {
     "id": "sp",
     "name": "SP",
     "full_name": "Sparsest Permutation",
