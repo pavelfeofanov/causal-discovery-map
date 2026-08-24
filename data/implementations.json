@@ -7914,5 +7914,1305 @@
     ],
     "last_release": null,
     "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "CDT",
+    "kind": "library",
+    "entrypoint": "cdt.causality.graph.PC",
+    "url": "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/PC.py",
+    "docs_url": "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/PC.py",
+      "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html"
+    ],
+    "last_release": "2022-08-23",
+    "notes": "CDT / cdt (FenTechSolutions/CausalDiscoveryToolbox): версия 0.6.0 (PyPI, verified via pypi.org/pypi/cdt/json), опубликована 2022-08-23. GitHub Releases для репозитория пуст (нет ни одного тега). Последний содержательный коммит: 2025-10-13 (Diviyan Kalainathan, слияние PR #165 и #155 от внешних контрибьюторов; проверено через gh api repos/FenTechSolutions/CausalDiscoveryToolbox/commits, ботов не найдено, но видно, что после релиза 0.6.0 в 2022 проект поддерживается в основном за счёт редких мерджей community PR — фактически низкая активность). Пакет распространяется через PyPI (cdt), но большинство graph-методов (PC, GES, GIES, CAM, LiNGAM, CCDr, bnlearn-семейство GS/IAMB/...) являются обёртками, запускающими R-скрипты через launch_R_script() и требующими установленного R с пакетами pcalg/CAM/sparsebn/bnlearn (см. r_requirements.txt в репозитории) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой', поэтому такие методы ограничены уровнем 1. Тесты организованы агрегированно (tests/scripts/test_causality_graph.py, test_causality_pairwise.py импортируют и гоняют по списку сразу несколько классов), а не по одному файлу на алгоритм. R-обёртка (**[R model]**, требует R-пакет pcalg); протестирован агрегированно в test_causality_graph.py."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "CDT",
+    "kind": "library",
+    "entrypoint": "cdt.causality.graph.GES",
+    "url": "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/GES.py",
+    "docs_url": "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/GES.py",
+      "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html"
+    ],
+    "last_release": "2022-08-23",
+    "notes": "CDT / cdt (FenTechSolutions/CausalDiscoveryToolbox): версия 0.6.0 (PyPI, verified via pypi.org/pypi/cdt/json), опубликована 2022-08-23. GitHub Releases для репозитория пуст (нет ни одного тега). Последний содержательный коммит: 2025-10-13 (Diviyan Kalainathan, слияние PR #165 и #155 от внешних контрибьюторов; проверено через gh api repos/FenTechSolutions/CausalDiscoveryToolbox/commits, ботов не найдено, но видно, что после релиза 0.6.0 в 2022 проект поддерживается в основном за счёт редких мерджей community PR — фактически низкая активность). Пакет распространяется через PyPI (cdt), но большинство graph-методов (PC, GES, GIES, CAM, LiNGAM, CCDr, bnlearn-семейство GS/IAMB/...) являются обёртками, запускающими R-скрипты через launch_R_script() и требующими установленного R с пакетами pcalg/CAM/sparsebn/bnlearn (см. r_requirements.txt в репозитории) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой', поэтому такие методы ограничены уровнем 1. Тесты организованы агрегированно (tests/scripts/test_causality_graph.py, test_causality_pairwise.py импортируют и гоняют по списку сразу несколько классов), а не по одному файлу на алгоритм. R-обёртка (**[R model]**, требует R-пакет pcalg); протестирован агрегированно в test_causality_graph.py."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "CDT",
+    "kind": "library",
+    "entrypoint": "cdt.causality.graph.GIES",
+    "url": "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/GIES.py",
+    "docs_url": "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/GIES.py",
+      "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html"
+    ],
+    "last_release": "2022-08-23",
+    "notes": "CDT / cdt (FenTechSolutions/CausalDiscoveryToolbox): версия 0.6.0 (PyPI, verified via pypi.org/pypi/cdt/json), опубликована 2022-08-23. GitHub Releases для репозитория пуст (нет ни одного тега). Последний содержательный коммит: 2025-10-13 (Diviyan Kalainathan, слияние PR #165 и #155 от внешних контрибьюторов; проверено через gh api repos/FenTechSolutions/CausalDiscoveryToolbox/commits, ботов не найдено, но видно, что после релиза 0.6.0 в 2022 проект поддерживается в основном за счёт редких мерджей community PR — фактически низкая активность). Пакет распространяется через PyPI (cdt), но большинство graph-методов (PC, GES, GIES, CAM, LiNGAM, CCDr, bnlearn-семейство GS/IAMB/...) являются обёртками, запускающими R-скрипты через launch_R_script() и требующими установленного R с пакетами pcalg/CAM/sparsebn/bnlearn (см. r_requirements.txt в репозитории) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой', поэтому такие методы ограничены уровнем 1. Тесты организованы агрегированно (tests/scripts/test_causality_graph.py, test_causality_pairwise.py импортируют и гоняют по списку сразу несколько классов), а не по одному файлу на алгоритм. R-обёртка (**[R model]**, требует R-пакет pcalg); протестирован агрегированно в test_causality_graph.py."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "CDT",
+    "kind": "library",
+    "entrypoint": "cdt.causality.graph.CAM",
+    "url": "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/CAM.py",
+    "docs_url": "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/CAM.py",
+      "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html"
+    ],
+    "last_release": "2022-08-23",
+    "notes": "CDT / cdt (FenTechSolutions/CausalDiscoveryToolbox): версия 0.6.0 (PyPI, verified via pypi.org/pypi/cdt/json), опубликована 2022-08-23. GitHub Releases для репозитория пуст (нет ни одного тега). Последний содержательный коммит: 2025-10-13 (Diviyan Kalainathan, слияние PR #165 и #155 от внешних контрибьюторов; проверено через gh api repos/FenTechSolutions/CausalDiscoveryToolbox/commits, ботов не найдено, но видно, что после релиза 0.6.0 в 2022 проект поддерживается в основном за счёт редких мерджей community PR — фактически низкая активность). Пакет распространяется через PyPI (cdt), но большинство graph-методов (PC, GES, GIES, CAM, LiNGAM, CCDr, bnlearn-семейство GS/IAMB/...) являются обёртками, запускающими R-скрипты через launch_R_script() и требующими установленного R с пакетами pcalg/CAM/sparsebn/bnlearn (см. r_requirements.txt в репозитории) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой', поэтому такие методы ограничены уровнем 1. Тесты организованы агрегированно (tests/scripts/test_causality_graph.py, test_causality_pairwise.py импортируют и гоняют по списку сразу несколько классов), а не по одному файлу на алгоритм. R-обёртка (**[R model]**, требует R-пакет CAM); протестирован агрегированно в test_causality_graph.py."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "CDT",
+    "kind": "library",
+    "entrypoint": "cdt.causality.graph.LiNGAM",
+    "url": "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/LiNGAM.py",
+    "docs_url": "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/LiNGAM.py",
+      "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html"
+    ],
+    "last_release": "2022-08-23",
+    "notes": "CDT / cdt (FenTechSolutions/CausalDiscoveryToolbox): версия 0.6.0 (PyPI, verified via pypi.org/pypi/cdt/json), опубликована 2022-08-23. GitHub Releases для репозитория пуст (нет ни одного тега). Последний содержательный коммит: 2025-10-13 (Diviyan Kalainathan, слияние PR #165 и #155 от внешних контрибьюторов; проверено через gh api repos/FenTechSolutions/CausalDiscoveryToolbox/commits, ботов не найдено, но видно, что после релиза 0.6.0 в 2022 проект поддерживается в основном за счёт редких мерджей community PR — фактически низкая активность). Пакет распространяется через PyPI (cdt), но большинство graph-методов (PC, GES, GIES, CAM, LiNGAM, CCDr, bnlearn-семейство GS/IAMB/...) являются обёртками, запускающими R-скрипты через launch_R_script() и требующими установленного R с пакетами pcalg/CAM/sparsebn/bnlearn (см. r_requirements.txt в репозитории) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой', поэтому такие методы ограничены уровнем 1. Тесты организованы агрегированно (tests/scripts/test_causality_graph.py, test_causality_pairwise.py импортируют и гоняют по списку сразу несколько классов), а не по одному файлу на алгоритм. R-обёртка (**[R model]**, требует R-пакет pcalg, функция LINGAM = ICA-based LiNGAM); протестирован агрегированно в test_causality_graph.py."
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "CDT",
+    "kind": "library",
+    "entrypoint": "cdt.causality.graph.GS",
+    "url": "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/bnlearn.py",
+    "docs_url": "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/bnlearn.py",
+      "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html"
+    ],
+    "last_release": "2022-08-23",
+    "notes": "CDT / cdt (FenTechSolutions/CausalDiscoveryToolbox): версия 0.6.0 (PyPI, verified via pypi.org/pypi/cdt/json), опубликована 2022-08-23. GitHub Releases для репозитория пуст (нет ни одного тега). Последний содержательный коммит: 2025-10-13 (Diviyan Kalainathan, слияние PR #165 и #155 от внешних контрибьюторов; проверено через gh api repos/FenTechSolutions/CausalDiscoveryToolbox/commits, ботов не найдено, но видно, что после релиза 0.6.0 в 2022 проект поддерживается в основном за счёт редких мерджей community PR — фактически низкая активность). Пакет распространяется через PyPI (cdt), но большинство graph-методов (PC, GES, GIES, CAM, LiNGAM, CCDr, bnlearn-семейство GS/IAMB/...) являются обёртками, запускающими R-скрипты через launch_R_script() и требующими установленного R с пакетами pcalg/CAM/sparsebn/bnlearn (см. r_requirements.txt в репозитории) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой', поэтому такие методы ограничены уровнем 1. Тесты организованы агрегированно (tests/scripts/test_causality_graph.py, test_causality_pairwise.py импортируют и гоняют по списку сразу несколько классов), а не по одному файлу на алгоритм. R-обёртка над bnlearn::gs (**[R model]**, требует R-пакет bnlearn); протестирован агрегированно в test_causality_graph.py."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "CDT",
+    "kind": "library",
+    "entrypoint": "cdt.causality.graph.IAMB",
+    "url": "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/bnlearn.py",
+    "docs_url": "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/graph/bnlearn.py",
+      "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html"
+    ],
+    "last_release": "2022-08-23",
+    "notes": "CDT / cdt (FenTechSolutions/CausalDiscoveryToolbox): версия 0.6.0 (PyPI, verified via pypi.org/pypi/cdt/json), опубликована 2022-08-23. GitHub Releases для репозитория пуст (нет ни одного тега). Последний содержательный коммит: 2025-10-13 (Diviyan Kalainathan, слияние PR #165 и #155 от внешних контрибьюторов; проверено через gh api repos/FenTechSolutions/CausalDiscoveryToolbox/commits, ботов не найдено, но видно, что после релиза 0.6.0 в 2022 проект поддерживается в основном за счёт редких мерджей community PR — фактически низкая активность). Пакет распространяется через PyPI (cdt), но большинство graph-методов (PC, GES, GIES, CAM, LiNGAM, CCDr, bnlearn-семейство GS/IAMB/...) являются обёртками, запускающими R-скрипты через launch_R_script() и требующими установленного R с пакетами pcalg/CAM/sparsebn/bnlearn (см. r_requirements.txt в репозитории) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой', поэтому такие методы ограничены уровнем 1. Тесты организованы агрегированно (tests/scripts/test_causality_graph.py, test_causality_pairwise.py импортируют и гоняют по списку сразу несколько классов), а не по одному файлу на алгоритм. R-обёртка над bnlearn::iamb (**[R model]**, требует R-пакет bnlearn); протестирован агрегированно в test_causality_graph.py."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "CDT",
+    "kind": "library",
+    "entrypoint": "cdt.causality.pairwise.ANM",
+    "url": "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/pairwise/ANM.py",
+    "docs_url": "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html",
+    "language": "python",
+    "level": 2,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/pairwise/ANM.py",
+      "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html"
+    ],
+    "last_release": "2022-08-23",
+    "notes": "CDT / cdt (FenTechSolutions/CausalDiscoveryToolbox): версия 0.6.0 (PyPI, verified via pypi.org/pypi/cdt/json), опубликована 2022-08-23. GitHub Releases для репозитория пуст (нет ни одного тега). Последний содержательный коммит: 2025-10-13 (Diviyan Kalainathan, слияние PR #165 и #155 от внешних контрибьюторов; проверено через gh api repos/FenTechSolutions/CausalDiscoveryToolbox/commits, ботов не найдено, но видно, что после релиза 0.6.0 в 2022 проект поддерживается в основном за счёт редких мерджей community PR — фактически низкая активность). Пакет распространяется через PyPI (cdt), но большинство graph-методов (PC, GES, GIES, CAM, LiNGAM, CCDr, bnlearn-семейство GS/IAMB/...) являются обёртками, запускающими R-скрипты через launch_R_script() и требующими установленного R с пакетами pcalg/CAM/sparsebn/bnlearn (см. r_requirements.txt в репозитории) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой', поэтому такие методы ограничены уровнем 1. Тесты организованы агрегированно (tests/scripts/test_causality_graph.py, test_causality_pairwise.py импортируют и гоняют по списку сразу несколько классов), а не по одному файлу на алгоритм. Не хватает до 3: нативная Python-реализация (R не требуется), документирована докстрингом со ссылкой на Hoyer et al. 2009, но протестирована лишь агрегированно вместе с другими pairwise-методами в test_causality_pairwise.py, отдельного примера/теста именно для ANM нет."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "CDT",
+    "kind": "library",
+    "entrypoint": "cdt.causality.pairwise.IGCI",
+    "url": "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/pairwise/IGCI.py",
+    "docs_url": "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html",
+    "language": "python",
+    "level": 2,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality/pairwise/IGCI.py",
+      "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html"
+    ],
+    "last_release": "2022-08-23",
+    "notes": "CDT / cdt (FenTechSolutions/CausalDiscoveryToolbox): версия 0.6.0 (PyPI, verified via pypi.org/pypi/cdt/json), опубликована 2022-08-23. GitHub Releases для репозитория пуст (нет ни одного тега). Последний содержательный коммит: 2025-10-13 (Diviyan Kalainathan, слияние PR #165 и #155 от внешних контрибьюторов; проверено через gh api repos/FenTechSolutions/CausalDiscoveryToolbox/commits, ботов не найдено, но видно, что после релиза 0.6.0 в 2022 проект поддерживается в основном за счёт редких мерджей community PR — фактически низкая активность). Пакет распространяется через PyPI (cdt), но большинство graph-методов (PC, GES, GIES, CAM, LiNGAM, CCDr, bnlearn-семейство GS/IAMB/...) являются обёртками, запускающими R-скрипты через launch_R_script() и требующими установленного R с пакетами pcalg/CAM/sparsebn/bnlearn (см. r_requirements.txt в репозитории) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой', поэтому такие методы ограничены уровнем 1. Тесты организованы агрегированно (tests/scripts/test_causality_graph.py, test_causality_pairwise.py импортируют и гоняют по списку сразу несколько классов), а не по одному файлу на алгоритм. Не хватает до 3: нативная Python-реализация (R не требуется), но протестирована лишь агрегированно вместе с другими pairwise-методами в test_causality_pairwise.py."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "CDT",
+    "kind": "library",
+    "entrypoint": "cdt.causality.graph.VarLiNGAM",
+    "url": "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/timeseries/graph/VARLiNGAM.py",
+    "docs_url": "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html",
+    "language": "python",
+    "level": 2,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/timeseries/graph/VARLiNGAM.py",
+      "https://fentechsolutions.github.io/CausalDiscoveryToolbox/html/index.html"
+    ],
+    "last_release": "2022-08-23",
+    "notes": "CDT / cdt (FenTechSolutions/CausalDiscoveryToolbox): версия 0.6.0 (PyPI, verified via pypi.org/pypi/cdt/json), опубликована 2022-08-23. GitHub Releases для репозитория пуст (нет ни одного тега). Последний содержательный коммит: 2025-10-13 (Diviyan Kalainathan, слияние PR #165 и #155 от внешних контрибьюторов; проверено через gh api repos/FenTechSolutions/CausalDiscoveryToolbox/commits, ботов не найдено, но видно, что после релиза 0.6.0 в 2022 проект поддерживается в основном за счёт редких мерджей community PR — фактически низкая активность). Пакет распространяется через PyPI (cdt), но большинство graph-методов (PC, GES, GIES, CAM, LiNGAM, CCDr, bnlearn-семейство GS/IAMB/...) являются обёртками, запускающими R-скрипты через launch_R_script() и требующими установленного R с пакетами pcalg/CAM/sparsebn/bnlearn (см. r_requirements.txt в репозитории) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой', поэтому такие методы ограничены уровнем 1. Тесты организованы агрегированно (tests/scripts/test_causality_graph.py, test_causality_pairwise.py импортируют и гоняют по списку сразу несколько классов), а не по одному файлу на алгоритм. Не хватает до 3: нативная Python-реализация, есть отдельный tests/scripts/test_varLINGAM.py (более весомое свидетельство, чем у ANM/IGCI), но нет отдельной страницы примера в документации сверх docstring класса."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "das",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "images",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
   }
 ]
