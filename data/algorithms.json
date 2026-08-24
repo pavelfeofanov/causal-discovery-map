@@ -2632,5 +2632,135 @@
       "https://lingam.readthedocs.io/en/latest/tutorial/longitudinal.html"
     ],
     "notes": "Stage-2 gap-fill: found implemented as LongitudinalLiNGAM in the `lingam` package during the library sweep, missing from stage-1 catalog. Original paper is an IEEE MLSP2013 proceedings paper without a public arXiv preprint or DOI found; url points to the package's tutorial page which cites it in full (verified by direct fetch), not to a constructed publisher URL. PDF not yet downloaded (pdf: null)."
+  },
+  {
+    "id": "score-topo",
+    "name": "SCORE",
+    "full_name": "Score matching for causal discovery of nonlinear additive noise models",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "topological order + DAG (after CAM pruning)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "nonlinear additive noise model",
+      "Gaussian noise terms",
+      "acyclicity"
+    ],
+    "year": 2022,
+    "paper": {
+      "title": "Score matching enables causal discovery of nonlinear additive noise models",
+      "authors": "Paul Rolland, Volkan Cevher, Matthaus Kleindessner, Chris Russell, Bernhard Scholkopf, Dominik Janzing, Francesco Locatello",
+      "venue": "ICML 2022 (arXiv:2203.04413)",
+      "year": 2022,
+      "arxiv": "2203.04413",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2203.04413",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "das",
+      "nogam"
+    ],
+    "sources": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/toporder/score.py"
+    ],
+    "notes": "Stage-2 gap-fill: found implemented (class SCORE) in py-why/dodiscover's toporder module during the library sweep, missing from stage-1 catalog. id 'score-topo' used (not 'sp') to avoid collision with Sparsest Permutation. PDF not yet downloaded (pdf: null)."
+  },
+  {
+    "id": "das",
+    "name": "DAS",
+    "full_name": "Discovery At Scale (topological-order causal discovery via Hessian of log-likelihood)",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "topological order + DAG (after CAM pruning)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "nonlinear additive noise model",
+      "Gaussian noise terms",
+      "acyclicity"
+    ],
+    "year": 2023,
+    "paper": {
+      "title": "Scalable Causal Discovery with Score Matching",
+      "authors": "Francesco Montagna, Nicoletta Noceti, Lorenzo Rosasco, Kun Zhang, Francesco Locatello",
+      "venue": "2nd Conference on Causal Learning and Reasoning, CLeaR 2023 (arXiv:2304.03382)",
+      "year": 2023,
+      "arxiv": "2304.03382",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2304.03382",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/toporder/das.py"
+    ],
+    "notes": "Stage-2 gap-fill: found implemented (class DAS extends SCORE) in py-why/dodiscover during the library sweep, missing from stage-1 catalog. Reduces pruning cost of SCORE by an order of magnitude via Hessian inspection + CAM pruning. PDF not yet downloaded (pdf: null)."
+  },
+  {
+    "id": "nogam",
+    "name": "NoGAM",
+    "full_name": "Not only Gaussian Additive noise Models (topological-order causal discovery)",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "topological order + DAG (after CAM pruning)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "nonlinear additive noise model",
+      "arbitrary (not necessarily Gaussian) noise",
+      "acyclicity"
+    ],
+    "year": 2023,
+    "paper": {
+      "title": "Causal Discovery with Score Matching on Additive Models with Arbitrary Noise",
+      "authors": "Francesco Montagna, Nicoletta Noceti, Lorenzo Rosasco, Kun Zhang, Francesco Locatello",
+      "venue": "2nd Conference on Causal Learning and Reasoning, CLeaR 2023 (arXiv:2304.03265)",
+      "year": 2023,
+      "arxiv": "2304.03265",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2304.03265",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/toporder/nogam.py"
+    ],
+    "notes": "Stage-2 gap-fill: found implemented (class NoGAM) in py-why/dodiscover during the library sweep, missing from stage-1 catalog. Relaxes SCORE's Gaussian-noise assumption. PDF not yet downloaded (pdf: null)."
+  },
+  {
+    "id": "psi-fci",
+    "name": "Psi-FCI",
+    "full_name": "Interventional FCI for soft interventions with unknown targets (Psi-Markov / I-FCI generalization)",
+    "family": "interventional",
+    "data_regime": "interventional",
+    "output": "Psi-PAG (equivalence class over graph + intervention targets)",
+    "handles_latent": true,
+    "key_assumptions": [
+      "Psi-Markov property across observational + soft-interventional distributions",
+      "unknown intervention targets",
+      "possible latent confounders"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "Causal Discovery from Soft Interventions with Unknown Targets: Characterization and Learning",
+      "authors": "Amin Jaber, Murat Kocaoglu, Karthikeyan Shanmugam, Elias Bareinboim",
+      "venue": "NeurIPS 2020",
+      "year": 2020,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://proceedings.neurips.cc/paper/2020/hash/6cd9313ed34ef58bad3fdd504355e72c-Abstract.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/constraint/intervention.py"
+    ],
+    "notes": "Stage-2 gap-fill: found implemented (class PsiFCI(FCI)) in py-why/dodiscover during the library sweep, missing from stage-1 catalog. The same class also supports the related I-FCI setting (Kocaoglu et al. 2019, known intervention targets) via a hyperparameter. PDF not yet downloaded (pdf: null)."
   }
 ]

@@ -4962,5 +4962,1629 @@
     ],
     "last_release": null,
     "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Проверены все директории causallearn/search/* — метод отсутствует."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "gcastle",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/huawei-noah/trustworthyAI/blob/master/gcastle/castle/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверены castle/algorithms/* и __all__ в castle/algorithms/__init__.py — метод отсутствует в gcastle."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверен __all__ в lingam/__init__.py — метод отсутствует в пакете lingam (только семейство LiNGAM/FCM)."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite"
+    ],
+    "last_release": null,
+    "notes": "Проверен список файлов tigramite/ — метод отсутствует (tigramite сфокусирован на time-series (P)CMCI(+))."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Проверены все директории causallearn/search/* — метод отсутствует."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "gcastle",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/huawei-noah/trustworthyAI/blob/master/gcastle/castle/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверены castle/algorithms/* и __all__ в castle/algorithms/__init__.py — метод отсутствует в gcastle."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверен __all__ в lingam/__init__.py — метод отсутствует в пакете lingam (только семейство LiNGAM/FCM)."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite"
+    ],
+    "last_release": null,
+    "notes": "Проверен список файлов tigramite/ — метод отсутствует (tigramite сфокусирован на time-series (P)CMCI(+))."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Проверены все директории causallearn/search/* — метод отсутствует."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "gcastle",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/huawei-noah/trustworthyAI/blob/master/gcastle/castle/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверены castle/algorithms/* и __all__ в castle/algorithms/__init__.py — метод отсутствует в gcastle."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверен __all__ в lingam/__init__.py — метод отсутствует в пакете lingam (только семейство LiNGAM/FCM)."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite"
+    ],
+    "last_release": null,
+    "notes": "Проверен список файлов tigramite/ — метод отсутствует (tigramite сфокусирован на time-series (P)CMCI(+))."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Проверены все директории causallearn/search/* — метод отсутствует."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "gcastle",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/huawei-noah/trustworthyAI/blob/master/gcastle/castle/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверены castle/algorithms/* и __all__ в castle/algorithms/__init__.py — метод отсутствует в gcastle."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверен __all__ в lingam/__init__.py — метод отсутствует в пакете lingam (только семейство LiNGAM/FCM)."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite"
+    ],
+    "last_release": null,
+    "notes": "Проверен список файлов tigramite/ — метод отсутствует (tigramite сфокусирован на time-series (P)CMCI(+))."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "dodiscover",
+    "kind": "library",
+    "entrypoint": "dodiscover.constraint.PC",
+    "url": "https://github.com/py-why/dodiscover/blob/main/dodiscover/constraint/pcalg.py",
+    "docs_url": "https://www.pywhy.org/dodiscover/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/constraint/pcalg.py",
+      "https://www.pywhy.org/dodiscover/",
+      "https://github.com/py-why/dodiscover/blob/main/tests/unit_tests/constraint/test_pcalg.py"
+    ],
+    "last_release": null,
+    "notes": "dodiscover (py-why/dodiscover): pyproject.toml объявляет version = \"0.0.0dev0\" — пакет НИКОГДА не публиковался в PyPI (подтверждено прямым запросом: https://pypi.org/pypi/dodiscover/json -> HTTP 404), GitHub Releases для репозитория пуст (нет ни одного тега релиза). Сам репозиторий маркирован в описании GitHub как '[Experimental] Global causal discovery algorithms'. Последний содержательный коммит: 2024-09-12 (Nick Parente, 'Better Handling of zero median values in Kernel Width'); после него были только pre-commit.ci и dependabot боты (2024-11-04, 2024-07-18, 2023-09-29 — отфильтрованы как не-активность) — проект фактически не развивается с сентября 2024. Документация: pywhy.org/dodiscover (проверено прямым запросом, HTTP 200). Несмотря на отсутствие пакетного релиза, код хорошо структурирован: у каждого профильного алгоритма есть отдельный класс, docstring с разделом References и отдельный unit-тест, включая интеграционные тесты сравнения с causal-learn (tests/integration_tests/constraint/test_pc_causal_learn.py, test_fci_causal_learn.py)."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "dodiscover",
+    "kind": "library",
+    "entrypoint": "dodiscover.constraint.FCI",
+    "url": "https://github.com/py-why/dodiscover/blob/main/dodiscover/constraint/fcialg.py",
+    "docs_url": "https://www.pywhy.org/dodiscover/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/constraint/fcialg.py",
+      "https://www.pywhy.org/dodiscover/",
+      "https://github.com/py-why/dodiscover/blob/main/tests/unit_tests/constraint/test_fcialg.py"
+    ],
+    "last_release": null,
+    "notes": "dodiscover (py-why/dodiscover): pyproject.toml объявляет version = \"0.0.0dev0\" — пакет НИКОГДА не публиковался в PyPI (подтверждено прямым запросом: https://pypi.org/pypi/dodiscover/json -> HTTP 404), GitHub Releases для репозитория пуст (нет ни одного тега релиза). Сам репозиторий маркирован в описании GitHub как '[Experimental] Global causal discovery algorithms'. Последний содержательный коммит: 2024-09-12 (Nick Parente, 'Better Handling of zero median values in Kernel Width'); после него были только pre-commit.ci и dependabot боты (2024-11-04, 2024-07-18, 2023-09-29 — отфильтрованы как не-активность) — проект фактически не развивается с сентября 2024. Документация: pywhy.org/dodiscover (проверено прямым запросом, HTTP 200). Несмотря на отсутствие пакетного релиза, код хорошо структурирован: у каждого профильного алгоритма есть отдельный класс, docstring с разделом References и отдельный unit-тест, включая интеграционные тесты сравнения с causal-learn (tests/integration_tests/constraint/test_pc_causal_learn.py, test_fci_causal_learn.py)."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "dodiscover",
+    "kind": "library",
+    "entrypoint": "dodiscover.constraint.intervention.PsiFCI",
+    "url": "https://github.com/py-why/dodiscover/blob/main/dodiscover/constraint/intervention.py",
+    "docs_url": "https://www.pywhy.org/dodiscover/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/constraint/intervention.py",
+      "https://www.pywhy.org/dodiscover/",
+      "https://github.com/py-why/dodiscover/blob/main/tests/unit_tests/constraint/test_psifcialg.py"
+    ],
+    "last_release": null,
+    "notes": "dodiscover (py-why/dodiscover): pyproject.toml объявляет version = \"0.0.0dev0\" — пакет НИКОГДА не публиковался в PyPI (подтверждено прямым запросом: https://pypi.org/pypi/dodiscover/json -> HTTP 404), GitHub Releases для репозитория пуст (нет ни одного тега релиза). Сам репозиторий маркирован в описании GitHub как '[Experimental] Global causal discovery algorithms'. Последний содержательный коммит: 2024-09-12 (Nick Parente, 'Better Handling of zero median values in Kernel Width'); после него были только pre-commit.ci и dependabot боты (2024-11-04, 2024-07-18, 2023-09-29 — отфильтрованы как не-активность) — проект фактически не развивается с сентября 2024. Документация: pywhy.org/dodiscover (проверено прямым запросом, HTTP 200). Несмотря на отсутствие пакетного релиза, код хорошо структурирован: у каждого профильного алгоритма есть отдельный класс, docstring с разделом References и отдельный unit-тест, включая интеграционные тесты сравнения с causal-learn (tests/integration_tests/constraint/test_pc_causal_learn.py, test_fci_causal_learn.py). PsiFCI(FCI) также используется для родственной постановки I-FCI (Kocaoglu et al. 2019) через гиперпараметр known_intervention_targets."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "dodiscover",
+    "kind": "library",
+    "entrypoint": "dodiscover.replearning.GIN",
+    "url": "https://github.com/py-why/dodiscover/blob/main/dodiscover/replearning/gin.py",
+    "docs_url": "https://www.pywhy.org/dodiscover/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/replearning/gin.py",
+      "https://www.pywhy.org/dodiscover/",
+      "https://github.com/py-why/dodiscover/blob/main/tests/unit_tests/replearning/test_gin.py"
+    ],
+    "last_release": null,
+    "notes": "dodiscover (py-why/dodiscover): pyproject.toml объявляет version = \"0.0.0dev0\" — пакет НИКОГДА не публиковался в PyPI (подтверждено прямым запросом: https://pypi.org/pypi/dodiscover/json -> HTTP 404), GitHub Releases для репозитория пуст (нет ни одного тега релиза). Сам репозиторий маркирован в описании GitHub как '[Experimental] Global causal discovery algorithms'. Последний содержательный коммит: 2024-09-12 (Nick Parente, 'Better Handling of zero median values in Kernel Width'); после него были только pre-commit.ci и dependabot боты (2024-11-04, 2024-07-18, 2023-09-29 — отфильтрованы как не-активность) — проект фактически не развивается с сентября 2024. Документация: pywhy.org/dodiscover (проверено прямым запросом, HTTP 200). Несмотря на отсутствие пакетного релиза, код хорошо структурирован: у каждого профильного алгоритма есть отдельный класс, docstring с разделом References и отдельный unit-тест, включая интеграционные тесты сравнения с causal-learn (tests/integration_tests/constraint/test_pc_causal_learn.py, test_fci_causal_learn.py)."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "dodiscover",
+    "kind": "library",
+    "entrypoint": "dodiscover.toporder.CAM",
+    "url": "https://github.com/py-why/dodiscover/blob/main/dodiscover/toporder/cam.py",
+    "docs_url": "https://www.pywhy.org/dodiscover/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/toporder/cam.py",
+      "https://www.pywhy.org/dodiscover/",
+      "https://github.com/py-why/dodiscover/blob/main/tests/unit_tests/toporder/test_cam.py"
+    ],
+    "last_release": null,
+    "notes": "dodiscover (py-why/dodiscover): pyproject.toml объявляет version = \"0.0.0dev0\" — пакет НИКОГДА не публиковался в PyPI (подтверждено прямым запросом: https://pypi.org/pypi/dodiscover/json -> HTTP 404), GitHub Releases для репозитория пуст (нет ни одного тега релиза). Сам репозиторий маркирован в описании GitHub как '[Experimental] Global causal discovery algorithms'. Последний содержательный коммит: 2024-09-12 (Nick Parente, 'Better Handling of zero median values in Kernel Width'); после него были только pre-commit.ci и dependabot боты (2024-11-04, 2024-07-18, 2023-09-29 — отфильтрованы как не-активность) — проект фактически не развивается с сентября 2024. Документация: pywhy.org/dodiscover (проверено прямым запросом, HTTP 200). Несмотря на отсутствие пакетного релиза, код хорошо структурирован: у каждого профильного алгоритма есть отдельный класс, docstring с разделом References и отдельный unit-тест, включая интеграционные тесты сравнения с causal-learn (tests/integration_tests/constraint/test_pc_causal_learn.py, test_fci_causal_learn.py)."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "dodiscover",
+    "kind": "library",
+    "entrypoint": "dodiscover.toporder.SCORE",
+    "url": "https://github.com/py-why/dodiscover/blob/main/dodiscover/toporder/score.py",
+    "docs_url": "https://www.pywhy.org/dodiscover/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/toporder/score.py",
+      "https://www.pywhy.org/dodiscover/",
+      "https://github.com/py-why/dodiscover/blob/main/tests/unit_tests/toporder/test_score.py"
+    ],
+    "last_release": null,
+    "notes": "dodiscover (py-why/dodiscover): pyproject.toml объявляет version = \"0.0.0dev0\" — пакет НИКОГДА не публиковался в PyPI (подтверждено прямым запросом: https://pypi.org/pypi/dodiscover/json -> HTTP 404), GitHub Releases для репозитория пуст (нет ни одного тега релиза). Сам репозиторий маркирован в описании GitHub как '[Experimental] Global causal discovery algorithms'. Последний содержательный коммит: 2024-09-12 (Nick Parente, 'Better Handling of zero median values in Kernel Width'); после него были только pre-commit.ci и dependabot боты (2024-11-04, 2024-07-18, 2023-09-29 — отфильтрованы как не-активность) — проект фактически не развивается с сентября 2024. Документация: pywhy.org/dodiscover (проверено прямым запросом, HTTP 200). Несмотря на отсутствие пакетного релиза, код хорошо структурирован: у каждого профильного алгоритма есть отдельный класс, docstring с разделом References и отдельный unit-тест, включая интеграционные тесты сравнения с causal-learn (tests/integration_tests/constraint/test_pc_causal_learn.py, test_fci_causal_learn.py)."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "dodiscover",
+    "kind": "library",
+    "entrypoint": "dodiscover.toporder.DAS",
+    "url": "https://github.com/py-why/dodiscover/blob/main/dodiscover/toporder/das.py",
+    "docs_url": "https://www.pywhy.org/dodiscover/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/toporder/das.py",
+      "https://www.pywhy.org/dodiscover/",
+      "https://github.com/py-why/dodiscover/blob/main/tests/unit_tests/toporder/test_das.py"
+    ],
+    "last_release": null,
+    "notes": "dodiscover (py-why/dodiscover): pyproject.toml объявляет version = \"0.0.0dev0\" — пакет НИКОГДА не публиковался в PyPI (подтверждено прямым запросом: https://pypi.org/pypi/dodiscover/json -> HTTP 404), GitHub Releases для репозитория пуст (нет ни одного тега релиза). Сам репозиторий маркирован в описании GitHub как '[Experimental] Global causal discovery algorithms'. Последний содержательный коммит: 2024-09-12 (Nick Parente, 'Better Handling of zero median values in Kernel Width'); после него были только pre-commit.ci и dependabot боты (2024-11-04, 2024-07-18, 2023-09-29 — отфильтрованы как не-активность) — проект фактически не развивается с сентября 2024. Документация: pywhy.org/dodiscover (проверено прямым запросом, HTTP 200). Несмотря на отсутствие пакетного релиза, код хорошо структурирован: у каждого профильного алгоритма есть отдельный класс, docstring с разделом References и отдельный unit-тест, включая интеграционные тесты сравнения с causal-learn (tests/integration_tests/constraint/test_pc_causal_learn.py, test_fci_causal_learn.py)."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "dodiscover",
+    "kind": "library",
+    "entrypoint": "dodiscover.toporder.NoGAM",
+    "url": "https://github.com/py-why/dodiscover/blob/main/dodiscover/toporder/nogam.py",
+    "docs_url": "https://www.pywhy.org/dodiscover/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/toporder/nogam.py",
+      "https://www.pywhy.org/dodiscover/",
+      "https://github.com/py-why/dodiscover/blob/main/tests/unit_tests/toporder/test_nogam.py"
+    ],
+    "last_release": null,
+    "notes": "dodiscover (py-why/dodiscover): pyproject.toml объявляет version = \"0.0.0dev0\" — пакет НИКОГДА не публиковался в PyPI (подтверждено прямым запросом: https://pypi.org/pypi/dodiscover/json -> HTTP 404), GitHub Releases для репозитория пуст (нет ни одного тега релиза). Сам репозиторий маркирован в описании GitHub как '[Experimental] Global causal discovery algorithms'. Последний содержательный коммит: 2024-09-12 (Nick Parente, 'Better Handling of zero median values in Kernel Width'); после него были только pre-commit.ci и dependabot боты (2024-11-04, 2024-07-18, 2023-09-29 — отфильтрованы как не-активность) — проект фактически не развивается с сентября 2024. Документация: pywhy.org/dodiscover (проверено прямым запросом, HTTP 200). Несмотря на отсутствие пакетного релиза, код хорошо структурирован: у каждого профильного алгоритма есть отдельный класс, docstring с разделом References и отдельный unit-тест, включая интеграционные тесты сравнения с causal-learn (tests/integration_tests/constraint/test_pc_causal_learn.py, test_fci_causal_learn.py)."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py",
+      "https://www.pywhy.org/dodiscover/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
   }
 ]
