@@ -35,6 +35,38 @@
     "notes": "Presented at NeurIPS/NIPS 2008 conference, published in the 2009 proceedings volume (NeurIPS numbering convention)."
   },
   {
+    "id": "arges",
+    "name": "ARGES",
+    "full_name": "Adaptively Restricted Greedy Equivalence Search",
+    "family": "score-based",
+    "data_regime": "iid",
+    "output": "CPDAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness (or weaker restricted-faithfulness variants)",
+      "decomposable score",
+      "search space adaptively restricted using an initial skeleton estimate"
+    ],
+    "year": 2018,
+    "paper": {
+      "title": "High-dimensional consistency in score-based and hybrid structure learning",
+      "authors": "Preetam Nandy, Alain Hauser, Marloes H. Maathuis",
+      "venue": "The Annals of Statistics 46(6A), 3151-3183",
+      "year": 2018,
+      "arxiv": "1507.02608",
+      "doi": "10.1214/17-AOS1654",
+      "url": "https://arxiv.org/abs/1507.02608",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "notes": "Restricts the GES search neighborhood using a preliminary skeleton (e.g. from PC) to gain high-dimensional consistency guarantees; available via pcalg's ges()/gies() adaptive-restriction options."
+  },
+  {
     "id": "boss",
     "name": "BOSS",
     "full_name": "Best Order Score Search",
@@ -479,9 +511,42 @@
     ],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
-      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
     ],
     "notes": "arXiv:1302.4983 is a retroactively posted copy of the original 1995 UAI paper."
+  },
+  {
+    "id": "fci-plus",
+    "name": "FCI+",
+    "full_name": "FCI+ (polynomial-complexity sound and complete causal discovery)",
+    "family": "constraint-based",
+    "data_regime": "iid",
+    "output": "PAG",
+    "handles_latent": true,
+    "key_assumptions": [
+      "faithfulness",
+      "acyclicity",
+      "no assumption of causal sufficiency",
+      "bounded node degree for the stated polynomial complexity bound"
+    ],
+    "year": 2013,
+    "paper": {
+      "title": "Learning Sparse Causal Models is not NP-hard",
+      "authors": "Tom Claassen, Joris M. Mooij, Tom Heskes",
+      "venue": "Proceedings of the 29th Conference on Uncertainty in Artificial Intelligence (UAI 2013)",
+      "year": 2013,
+      "arxiv": "1309.6824",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1309.6824",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "notes": "Implemented as fciPlus() in pcalg; sound-and-complete alternative to FCI with worst-case polynomial (rather than exponential) complexity for sparse graphs."
   },
   {
     "id": "fges",
@@ -643,7 +708,8 @@
     ],
     "sources": [
       "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
-      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
     ],
     "notes": "Two-phase (forward/backward) greedy search over the space of CPDAGs; proves Meek's conjecture. FGES is the parallelized/optimized successor."
   },
@@ -677,6 +743,38 @@
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
     ],
     "notes": "Combines FGES score-based search with an FCI-style constraint-based refinement step."
+  },
+  {
+    "id": "gies",
+    "name": "GIES",
+    "full_name": "Greedy Interventional Equivalence Search",
+    "family": "interventional",
+    "data_regime": "interventional",
+    "output": "interventional CPDAG (I-CPDAG)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "known intervention targets",
+      "decomposable score"
+    ],
+    "year": 2012,
+    "paper": {
+      "title": "Characterization and Greedy Learning of Interventional Markov Equivalence Classes of Directed Acyclic Graphs",
+      "authors": "Alain Hauser, Peter Buhlmann",
+      "venue": "Journal of Machine Learning Research 13, 2409-2464",
+      "year": 2012,
+      "arxiv": "1104.2808",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1104.2808",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "notes": "Generalizes GES to a mix of observational and (multiple) interventional data; implemented as gies() in pcalg."
   },
   {
     "id": "gin",
@@ -868,7 +966,8 @@
     ],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
-      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
     ],
     "notes": "The original LiNGAM algorithm, uses FastICA to estimate a mixing matrix and infer causal order; superseded in practice by DirectLiNGAM."
   },
@@ -1099,7 +1198,8 @@
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
       "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
-      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
     ],
     "notes": "Publisher page returns 200 but article is paywalled; no free PDF located during library-list pass."
   },
@@ -1223,7 +1323,8 @@
     "pdf": null,
     "successors": [],
     "sources": [
-      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
     ],
     "notes": "Skips some adjacency checks relative to FCI in exchange for speed; output is a slightly less informative PAG-like object but asymptotically correct causal information."
   },
