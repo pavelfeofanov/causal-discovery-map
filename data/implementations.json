@@ -13328,5 +13328,1407 @@
     ],
     "last_release": null,
     "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "pcalg",
+    "kind": "library",
+    "entrypoint": "pc()",
+    "url": "https://github.com/cran/pcalg/blob/master/man/pc.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/pcalg/index.html",
+    "language": "r",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/man/pc.Rd",
+      "https://cran.r-project.org/web/packages/pcalg/index.html",
+      "https://github.com/cran/pcalg/blob/master/tests/test_pc.R"
+    ],
+    "last_release": "2024-09-12",
+    "notes": "pcalg (CRAN, R): версия 2.7-12 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/pcalg/DESCRIPTION), Date/Publication 2024-09-12/13. Разработка ведётся на R-Forge (SVN, pcalg.r-forge.r-project.org), а не на GitHub — история коммитов недоступна через gh api в привычном виде; зеркало github.com/cran/pcalg — это автоматический CRAN->GitHub снапшот при каждом релизе (push сразу после публикации на CRAN, не отражает промежуточную SVN-активность), поэтому отдельная 'дата последнего содержательного коммита' не может быть надёжно установлена и не выдумывается; в качестве консервативной оценки активности используется только дата публикации на CRAN. Дистрибутив — CRAN (install.packages('pcalg')). Функции и их сигнатуры проверены через NAMESPACE, .Rd-файлы документации (man/) и tests/ репозитория-зеркала github.com/cran/pcalg (прямые запросы к raw.githubusercontent.com/cran/pcalg/master/...)."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "pcalg",
+    "kind": "library",
+    "entrypoint": "pc(skel.method='stable')",
+    "url": "https://github.com/cran/pcalg/blob/master/man/pc.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/pcalg/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/man/pc.Rd",
+      "https://cran.r-project.org/web/packages/pcalg/index.html",
+      "https://github.com/cran/pcalg/blob/master/tests/test_pc.R"
+    ],
+    "last_release": "2024-09-12",
+    "notes": "pcalg (CRAN, R): версия 2.7-12 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/pcalg/DESCRIPTION), Date/Publication 2024-09-12/13. Разработка ведётся на R-Forge (SVN, pcalg.r-forge.r-project.org), а не на GitHub — история коммитов недоступна через gh api в привычном виде; зеркало github.com/cran/pcalg — это автоматический CRAN->GitHub снапшот при каждом релизе (push сразу после публикации на CRAN, не отражает промежуточную SVN-активность), поэтому отдельная 'дата последнего содержательного коммита' не может быть надёжно установлена и не выдумывается; в качестве консервативной оценки активности используется только дата публикации на CRAN. Дистрибутив — CRAN (install.packages('pcalg')). Функции и их сигнатуры проверены через NAMESPACE, .Rd-файлы документации (man/) и tests/ репозитория-зеркала github.com/cran/pcalg (прямые запросы к raw.githubusercontent.com/cran/pcalg/master/...). Не хватает до 3: skel.method='stable' — значение параметра по умолчанию функции pc(), а не отдельная именованная функция (в отличие от, например, bnlearn::pc.stable())."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "pcalg",
+    "kind": "library",
+    "entrypoint": "pc(conservative=TRUE)",
+    "url": "https://github.com/cran/pcalg/blob/master/man/pc.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/pcalg/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/man/pc.Rd",
+      "https://cran.r-project.org/web/packages/pcalg/index.html",
+      "https://github.com/cran/pcalg/blob/master/tests/test_pc.R"
+    ],
+    "last_release": "2024-09-12",
+    "notes": "pcalg (CRAN, R): версия 2.7-12 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/pcalg/DESCRIPTION), Date/Publication 2024-09-12/13. Разработка ведётся на R-Forge (SVN, pcalg.r-forge.r-project.org), а не на GitHub — история коммитов недоступна через gh api в привычном виде; зеркало github.com/cran/pcalg — это автоматический CRAN->GitHub снапшот при каждом релизе (push сразу после публикации на CRAN, не отражает промежуточную SVN-активность), поэтому отдельная 'дата последнего содержательного коммита' не может быть надёжно установлена и не выдумывается; в качестве консервативной оценки активности используется только дата публикации на CRAN. Дистрибутив — CRAN (install.packages('pcalg')). Функции и их сигнатуры проверены через NAMESPACE, .Rd-файлы документации (man/) и tests/ репозитория-зеркала github.com/cran/pcalg (прямые запросы к raw.githubusercontent.com/cran/pcalg/master/...). Не хватает до 3: conservative=TRUE — параметр функции pc(), а не отдельная именованная функция."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "pcalg",
+    "kind": "library",
+    "entrypoint": "pc(maj.rule=TRUE)",
+    "url": "https://github.com/cran/pcalg/blob/master/man/pc.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/pcalg/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/man/pc.Rd",
+      "https://cran.r-project.org/web/packages/pcalg/index.html",
+      "https://github.com/cran/pcalg/blob/master/tests/test_pc.R"
+    ],
+    "last_release": "2024-09-12",
+    "notes": "pcalg (CRAN, R): версия 2.7-12 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/pcalg/DESCRIPTION), Date/Publication 2024-09-12/13. Разработка ведётся на R-Forge (SVN, pcalg.r-forge.r-project.org), а не на GitHub — история коммитов недоступна через gh api в привычном виде; зеркало github.com/cran/pcalg — это автоматический CRAN->GitHub снапшот при каждом релизе (push сразу после публикации на CRAN, не отражает промежуточную SVN-активность), поэтому отдельная 'дата последнего содержательного коммита' не может быть надёжно установлена и не выдумывается; в качестве консервативной оценки активности используется только дата публикации на CRAN. Дистрибутив — CRAN (install.packages('pcalg')). Функции и их сигнатуры проверены через NAMESPACE, .Rd-файлы документации (man/) и tests/ репозитория-зеркала github.com/cran/pcalg (прямые запросы к raw.githubusercontent.com/cran/pcalg/master/...). Не хватает до 3: maj.rule=TRUE (правило большинства для ориентации коллайдеров, Colombo & Maathuis 2014) — параметр функции pc(), а не отдельная именованная функция."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "pcalg",
+    "kind": "library",
+    "entrypoint": "fci()",
+    "url": "https://github.com/cran/pcalg/blob/master/man/fci.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/pcalg/index.html",
+    "language": "r",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/man/fci.Rd",
+      "https://cran.r-project.org/web/packages/pcalg/index.html",
+      "https://github.com/cran/pcalg/blob/master/tests/test_fci.R"
+    ],
+    "last_release": "2024-09-12",
+    "notes": "pcalg (CRAN, R): версия 2.7-12 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/pcalg/DESCRIPTION), Date/Publication 2024-09-12/13. Разработка ведётся на R-Forge (SVN, pcalg.r-forge.r-project.org), а не на GitHub — история коммитов недоступна через gh api в привычном виде; зеркало github.com/cran/pcalg — это автоматический CRAN->GitHub снапшот при каждом релизе (push сразу после публикации на CRAN, не отражает промежуточную SVN-активность), поэтому отдельная 'дата последнего содержательного коммита' не может быть надёжно установлена и не выдумывается; в качестве консервативной оценки активности используется только дата публикации на CRAN. Дистрибутив — CRAN (install.packages('pcalg')). Функции и их сигнатуры проверены через NAMESPACE, .Rd-файлы документации (man/) и tests/ репозитория-зеркала github.com/cran/pcalg (прямые запросы к raw.githubusercontent.com/cran/pcalg/master/...)."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "pcalg",
+    "kind": "library",
+    "entrypoint": "rfci()",
+    "url": "https://github.com/cran/pcalg/blob/master/man/rfci.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/pcalg/index.html",
+    "language": "r",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/man/rfci.Rd",
+      "https://cran.r-project.org/web/packages/pcalg/index.html",
+      "https://github.com/cran/pcalg/blob/master/tests/test_rfci.R"
+    ],
+    "last_release": "2024-09-12",
+    "notes": "pcalg (CRAN, R): версия 2.7-12 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/pcalg/DESCRIPTION), Date/Publication 2024-09-12/13. Разработка ведётся на R-Forge (SVN, pcalg.r-forge.r-project.org), а не на GitHub — история коммитов недоступна через gh api в привычном виде; зеркало github.com/cran/pcalg — это автоматический CRAN->GitHub снапшот при каждом релизе (push сразу после публикации на CRAN, не отражает промежуточную SVN-активность), поэтому отдельная 'дата последнего содержательного коммита' не может быть надёжно установлена и не выдумывается; в качестве консервативной оценки активности используется только дата публикации на CRAN. Дистрибутив — CRAN (install.packages('pcalg')). Функции и их сигнатуры проверены через NAMESPACE, .Rd-файлы документации (man/) и tests/ репозитория-зеркала github.com/cran/pcalg (прямые запросы к raw.githubusercontent.com/cran/pcalg/master/...)."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "pcalg",
+    "kind": "library",
+    "entrypoint": "fciPlus()",
+    "url": "https://github.com/cran/pcalg/blob/master/man/fciPlus.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/pcalg/index.html",
+    "language": "r",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/man/fciPlus.Rd",
+      "https://cran.r-project.org/web/packages/pcalg/index.html",
+      "https://github.com/cran/pcalg/blob/master/tests/test_fciPlus.R"
+    ],
+    "last_release": "2024-09-12",
+    "notes": "pcalg (CRAN, R): версия 2.7-12 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/pcalg/DESCRIPTION), Date/Publication 2024-09-12/13. Разработка ведётся на R-Forge (SVN, pcalg.r-forge.r-project.org), а не на GitHub — история коммитов недоступна через gh api в привычном виде; зеркало github.com/cran/pcalg — это автоматический CRAN->GitHub снапшот при каждом релизе (push сразу после публикации на CRAN, не отражает промежуточную SVN-активность), поэтому отдельная 'дата последнего содержательного коммита' не может быть надёжно установлена и не выдумывается; в качестве консервативной оценки активности используется только дата публикации на CRAN. Дистрибутив — CRAN (install.packages('pcalg')). Функции и их сигнатуры проверены через NAMESPACE, .Rd-файлы документации (man/) и tests/ репозитория-зеркала github.com/cran/pcalg (прямые запросы к raw.githubusercontent.com/cran/pcalg/master/...)."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "pcalg",
+    "kind": "library",
+    "entrypoint": "gies()",
+    "url": "https://github.com/cran/pcalg/blob/master/man/gies.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/pcalg/index.html",
+    "language": "r",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/man/gies.Rd",
+      "https://cran.r-project.org/web/packages/pcalg/index.html",
+      "https://github.com/cran/pcalg/blob/master/tests/test_gies.R"
+    ],
+    "last_release": "2024-09-12",
+    "notes": "pcalg (CRAN, R): версия 2.7-12 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/pcalg/DESCRIPTION), Date/Publication 2024-09-12/13. Разработка ведётся на R-Forge (SVN, pcalg.r-forge.r-project.org), а не на GitHub — история коммитов недоступна через gh api в привычном виде; зеркало github.com/cran/pcalg — это автоматический CRAN->GitHub снапшот при каждом релизе (push сразу после публикации на CRAN, не отражает промежуточную SVN-активность), поэтому отдельная 'дата последнего содержательного коммита' не может быть надёжно установлена и не выдумывается; в качестве консервативной оценки активности используется только дата публикации на CRAN. Дистрибутив — CRAN (install.packages('pcalg')). Функции и их сигнатуры проверены через NAMESPACE, .Rd-файлы документации (man/) и tests/ репозитория-зеркала github.com/cran/pcalg (прямые запросы к raw.githubusercontent.com/cran/pcalg/master/...)."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "pcalg",
+    "kind": "library",
+    "entrypoint": "ges()",
+    "url": "https://github.com/cran/pcalg/blob/master/man/ges.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/pcalg/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/man/ges.Rd",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": "2024-09-12",
+    "notes": "pcalg (CRAN, R): версия 2.7-12 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/pcalg/DESCRIPTION), Date/Publication 2024-09-12/13. Разработка ведётся на R-Forge (SVN, pcalg.r-forge.r-project.org), а не на GitHub — история коммитов недоступна через gh api в привычном виде; зеркало github.com/cran/pcalg — это автоматический CRAN->GitHub снапшот при каждом релизе (push сразу после публикации на CRAN, не отражает промежуточную SVN-активность), поэтому отдельная 'дата последнего содержательного коммита' не может быть надёжно установлена и не выдумывается; в качестве консервативной оценки активности используется только дата публикации на CRAN. Дистрибутив — CRAN (install.packages('pcalg')). Функции и их сигнатуры проверены через NAMESPACE, .Rd-файлы документации (man/) и tests/ репозитория-зеркала github.com/cran/pcalg (прямые запросы к raw.githubusercontent.com/cran/pcalg/master/...). Не хватает до 3: не найден отдельный tests/test_ges.R (в отличие от pc/fci/rfci/gies/fciPlus) — ges() проверяется лишь косвенно, как часть test_ages.R и test_arges.R, использующих тот же движок."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "pcalg",
+    "kind": "library",
+    "entrypoint": "ges(adaptive='vstructures') / ges(adaptive='triples')",
+    "url": "https://github.com/cran/pcalg/blob/master/man/ges.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/pcalg/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/man/ges.Rd",
+      "https://cran.r-project.org/web/packages/pcalg/index.html",
+      "https://github.com/cran/pcalg/blob/master/tests/test_arges.R"
+    ],
+    "last_release": "2024-09-12",
+    "notes": "pcalg (CRAN, R): версия 2.7-12 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/pcalg/DESCRIPTION), Date/Publication 2024-09-12/13. Разработка ведётся на R-Forge (SVN, pcalg.r-forge.r-project.org), а не на GitHub — история коммитов недоступна через gh api в привычном виде; зеркало github.com/cran/pcalg — это автоматический CRAN->GitHub снапшот при каждом релизе (push сразу после публикации на CRAN, не отражает промежуточную SVN-активность), поэтому отдельная 'дата последнего содержательного коммита' не может быть надёжно установлена и не выдумывается; в качестве консервативной оценки активности используется только дата публикации на CRAN. Дистрибутив — CRAN (install.packages('pcalg')). Функции и их сигнатуры проверены через NAMESPACE, .Rd-файлы документации (man/) и tests/ репозитория-зеркала github.com/cran/pcalg (прямые запросы к raw.githubusercontent.com/cran/pcalg/master/...). Не хватает до 3: ARGES/ARGES-skeleton (Nandy, Hauser, Maathuis) доступен только как значение параметра adaptive функции ges(), общей с обычным GES, а не как отдельная именованная функция arges()."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "pcalg",
+    "kind": "library",
+    "entrypoint": "lingam() / LINGAM()",
+    "url": "https://github.com/cran/pcalg/blob/master/man/LINGAM.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/pcalg/index.html",
+    "language": "r",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/man/LINGAM.Rd",
+      "https://cran.r-project.org/web/packages/pcalg/index.html",
+      "https://github.com/cran/pcalg/blob/master/tests/test_LINGAM.R"
+    ],
+    "last_release": "2024-09-12",
+    "notes": "pcalg (CRAN, R): версия 2.7-12 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/pcalg/DESCRIPTION), Date/Publication 2024-09-12/13. Разработка ведётся на R-Forge (SVN, pcalg.r-forge.r-project.org), а не на GitHub — история коммитов недоступна через gh api в привычном виде; зеркало github.com/cran/pcalg — это автоматический CRAN->GitHub снапшот при каждом релизе (push сразу после публикации на CRAN, не отражает промежуточную SVN-активность), поэтому отдельная 'дата последнего содержательного коммита' не может быть надёжно установлена и не выдумывается; в качестве консервативной оценки активности используется только дата публикации на CRAN. Дистрибутив — CRAN (install.packages('pcalg')). Функции и их сигнатуры проверены через NAMESPACE, .Rd-файлы документации (man/) и tests/ репозитория-зеркала github.com/cran/pcalg (прямые запросы к raw.githubusercontent.com/cran/pcalg/master/...)."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "das",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "images",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/pcalg/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
   }
 ]
