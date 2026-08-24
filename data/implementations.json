@@ -6586,5 +6586,1333 @@
     ],
     "last_release": null,
     "notes": "Проверены: дерево dodiscover/ (cd, ci, constraint, context, replearning, toporder) и полное дерево tests/unit_tests и tests/integration_tests репозитория py-why/dodiscover (через gh api repos/py-why/dodiscover/git/trees/main?recursive=true), а также pywhy.org/dodiscover. dodiscover реализует только PC, FCI, PsiFCI, GIN и семейство topological-order методов (CAM, SCORE, DAS, NoGAM) плюс библиотеку CI/CD-тестов (kernel_test, bregman и т.п.) как строительные блоки, а не отдельные алгоритмы каталога."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_fges",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_boss",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_sp",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_grasp",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_pc",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_pc(stable_fas=True)",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad. Не отдельный метод: stable_fas=True — параметр по умолчанию run_pc(), как и в causal-learn/gcastle."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_pc_max",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_cpc",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_fci",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_rfci",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_gfci",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_lingam",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad. Java-реализация ICA-LiNGAM (метод run_lingam использует FastICA + пороговую очистку B-матрицы)."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_lingd",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_fask",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_ccd",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_svar_fci",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_direct_lingam",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_dagma",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "py-tetrad",
+    "kind": "library",
+    "entrypoint": "pytetrad.tools.TetradSearch.TetradSearch.run_fges + set_pool_data_sets(True)/add_data_set(df)",
+    "url": "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+    "docs_url": "https://tetrad-manual.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py",
+      "https://github.com/cmu-phil/py-tetrad/blob/main/README.md",
+      "https://tetrad-manual.readthedocs.io/en/latest/"
+    ],
+    "last_release": null,
+    "notes": "py-tetrad (cmu-phil/py-tetrad): не публикуется на PyPI (устанавливается 'pip install git+https://github.com/cmu-phil/py-tetrad', подтверждено README и HTTP 404 на pypi.org/pypi/pytetrad/json). GitHub Releases: последний тег v0.2.0 от 2023-10-31 — теги релизов не отражают текущее состояние. Последний содержательный коммит: 2026-08-24 (jdramsey, 'Add pooled data sets support to TetradSearch, enabling IMaGES-style score and test pooling'; разработка идёт практически ежедневно, ботов не найдено). ВАЖНО: README прямо требует установленный JDK 21+ для работы всего пакета (мост JPype к Java-коду Tetrad) — по определению уровня из 02-implementations.md это 'обёртка над внешней средой (требует установленной Java)', поэтому даже хорошо документированные и протестированные (через compare_projects_*.py, сверяющие результат с causal-learn) методы ограничены уровнем 1, а не 3. Класс-обёртка tools/TetradSearch.py экспонирует ~35 методов run_*() с осмысленными именами, покрывающих большую часть алгоритмов Tetrad; методы, не обёрнутые в TetradSearch и доступные только через сырые Java-классы edu.cmu.tetrad.* (JPype), в этом сплошном проходе не засчитывались библиотеке py-tetrad — они будут учтены отдельно при проходе по Java Tetrad. Поддержка pooled data sets (IMaGES-style score/test pooling) добавлена только 2026-08-24 (последний коммит на момент проверки) — это не отдельный именованный метод run_images(), а комбинация set_pool_data_sets()+add_data_set() поверх run_fges(); очень свежая, потенциально нестабильная функциональность."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены все ~35 методов run_*() в pytetrad/tools/TetradSearch.py и README.md репозитория cmu-phil/py-tetrad. Метод либо отсутствует как обёрнутый run_*() метод (доступен не через py-tetrad, а требует прямого JPype-доступа к сырым классам edu.cmu.tetrad.* — учитывается отдельно в проходе по Java Tetrad), либо отсутствует в Tetrad вовсе."
   }
 ]
