@@ -29,7 +29,8 @@
       "cam-uv"
     ],
     "sources": [
-      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
     ],
     "notes": "Presented at NeurIPS/NIPS 2008 conference, published in the 2009 proceedings volume (NeurIPS numbering convention)."
   },
@@ -227,6 +228,37 @@
     "notes": "JMLR version extends an earlier IJCAI 2017 paper by a subset of the same authors on the same method."
   },
   {
+    "id": "corl",
+    "name": "CORL",
+    "full_name": "Ordering-based Causal discovery with Reinforcement Learning",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "search over topological orderings via reinforcement learning",
+      "decomposable score for edge selection given an ordering"
+    ],
+    "year": 2021,
+    "paper": {
+      "title": "Ordering-Based Causal Discovery with Reinforcement Learning",
+      "authors": "Xiaoqiang Wang, Yali Du, Shengyu Zhu, Liangjun Ke, Zhitang Chen, Jianye Hao, Jun Wang",
+      "venue": "Proceedings of the 30th International Joint Conference on Artificial Intelligence (IJCAI 2021)",
+      "year": 2021,
+      "arxiv": "2105.06631",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2105.06631",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+    ],
+    "notes": ""
+  },
+  {
     "id": "cpc",
     "name": "CPC",
     "full_name": "Conservative PC",
@@ -256,6 +288,37 @@
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
     ],
     "notes": "Called 'Conservative Collider Orientation' in the Tetrad manual index."
+  },
+  {
+    "id": "dag-gnn",
+    "name": "DAG-GNN",
+    "full_name": "DAG Structure Learning with Graph Neural Networks",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "weighted DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "nonlinear structural model via a graph-neural-network VAE",
+      "smooth acyclicity constraint"
+    ],
+    "year": 2019,
+    "paper": {
+      "title": "DAG-GNN: DAG Structure Learning with Graph Neural Networks",
+      "authors": "Yue Yu, Jie Chen, Tian Gao, Mo Yu",
+      "venue": "Proceedings of the 36th International Conference on Machine Learning (ICML 2019), PMLR vol. 97",
+      "year": 2019,
+      "arxiv": "1904.10098",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1904.10098",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+    ],
+    "notes": "Uses a variational-autoencoder-style graph neural network to allow nonlinear and vector-valued/discrete variables under the NOTEARS-style acyclicity constraint."
   },
   {
     "id": "dagma",
@@ -315,7 +378,8 @@
     "pdf": null,
     "successors": [],
     "sources": [
-      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
     ],
     "notes": "Non-iterative alternative to the original ICA-based LiNGAM, using repeated regression and independence testing to find the causal order directly."
   },
@@ -516,6 +580,37 @@
     "notes": "Springer publisher page repeatedly redirected to a login wall during fetch attempts, so DBLP record used as the verified URL instead of the constructed publisher link."
   },
   {
+    "id": "gae-causal",
+    "name": "GAE",
+    "full_name": "Graph Autoencoder Approach to Causal Structure Learning",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "nonlinear SEM via graph-autoencoder",
+      "smooth acyclicity constraint"
+    ],
+    "year": 2019,
+    "paper": {
+      "title": "A Graph Autoencoder Approach to Causal Structure Learning",
+      "authors": "Ignavier Ng, Shengyu Zhu, Zhitang Chen, Zhuangyan Fang",
+      "venue": "NeurIPS 2019 Workshop on Causal Machine Learning",
+      "year": 2019,
+      "arxiv": "1911.07420",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1911.07420",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+    ],
+    "notes": "id 'gae-causal' used to avoid collision with the unrelated generic term 'GAE' (graph autoencoder) used elsewhere in ML."
+  },
+  {
     "id": "ges",
     "name": "GES",
     "full_name": "Greedy Equivalence Search",
@@ -547,7 +642,8 @@
       "arges"
     ],
     "sources": [
-      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
     ],
     "notes": "Two-phase (forward/backward) greedy search over the space of CPDAGs; proves Meek's conjecture. FGES is the parallelized/optimized successor."
   },
@@ -609,6 +705,68 @@
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "golem",
+    "name": "GOLEM",
+    "full_name": "Gradient-based Optimization of dag-penalized Likelihood for learning linEar dag Models",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "weighted DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "linear SEM",
+      "soft (penalized) rather than hard acyclicity constraint"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "On the Role of Sparsity and DAG Constraints for Learning Linear DAGs",
+      "authors": "Ignavier Ng, AmirEmad Ghassami, Kun Zhang",
+      "venue": "Advances in Neural Information Processing Systems 33 (NeurIPS 2020)",
+      "year": 2020,
+      "arxiv": "2006.10201",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2006.10201",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+    ],
+    "notes": "Replaces NOTEARS's hard acyclicity constraint with a likelihood-based soft penalty, arguing this is asymptotically sufficient."
+  },
+  {
+    "id": "gran-dag",
+    "name": "GraN-DAG",
+    "full_name": "Gradient-Based Neural DAG Learning",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "nonlinear SEM parameterized by per-variable neural networks",
+      "smooth acyclicity constraint generalized to neural-network path products"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "Gradient-Based Neural DAG Learning",
+      "authors": "Sebastien Lachapelle, Philippe Brouillard, Tristan Deleu, Simon Lacoste-Julien",
+      "venue": "8th International Conference on Learning Representations (ICLR 2020)",
+      "year": 2020,
+      "arxiv": "1906.02226",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1906.02226",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
     ],
     "notes": ""
   },
@@ -709,7 +867,8 @@
       "ling-d"
     ],
     "sources": [
-      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
     ],
     "notes": "The original LiNGAM algorithm, uses FastICA to estimate a mixing matrix and infer causal order; superseded in practice by DirectLiNGAM."
   },
@@ -777,6 +936,136 @@
     "notes": "Listed in Tetrad as 'ICA LingD'; generalizes LiNGAM to allow feedback (cyclic) structural equation models."
   },
   {
+    "id": "mcsl",
+    "name": "MCSL",
+    "full_name": "Masked Gradient-Based Causal Structure Learning",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "additive-noise SEM",
+      "binary adjacency approximated via Gumbel-Softmax masking"
+    ],
+    "year": 2019,
+    "paper": {
+      "title": "Masked Gradient-Based Causal Structure Learning",
+      "authors": "Ignavier Ng, Shengyu Zhu, Zhuangyan Fang, Haoyang Li, Zhitang Chen, Jun Wang",
+      "venue": "SIAM International Conference on Data Mining (SDM 2022); arXiv preprint 2019",
+      "year": 2019,
+      "arxiv": "1910.08527",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1910.08527",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "notears",
+    "name": "NOTEARS",
+    "full_name": "DAGs with NO TEARS: Continuous Optimization for Structure Learning",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "weighted DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "linear SEM",
+      "smooth acyclicity characterization (trace of matrix exponential)"
+    ],
+    "year": 2018,
+    "paper": {
+      "title": "DAGs with NO TEARS: Continuous Optimization for Structure Learning",
+      "authors": "Xun Zheng, Bryon Aragam, Pradeep Ravikumar, Eric P. Xing",
+      "venue": "Advances in Neural Information Processing Systems 31 (NeurIPS 2018)",
+      "year": 2018,
+      "arxiv": "1803.01422",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1803.01422",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "notears-mlp",
+      "notears-sob",
+      "dagma",
+      "golem",
+      "dynotears"
+    ],
+    "sources": [
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+    ],
+    "notes": "Recasts combinatorial DAG search as continuous optimization via the h(W)=tr(e^{W∘W})-d acyclicity constraint."
+  },
+  {
+    "id": "notears-mlp",
+    "name": "NOTEARS-MLP",
+    "full_name": "Learning Sparse Nonparametric DAGs (MLP variant)",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "nonparametric additive structural model via MLPs",
+      "smooth acyclicity characterization"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "Learning Sparse Nonparametric DAGs",
+      "authors": "Xun Zheng, Chen Dan, Bryon Aragam, Pradeep Ravikumar, Eric Xing",
+      "venue": "Proceedings of the 23rd International Conference on Artificial Intelligence and Statistics (AISTATS 2020), PMLR vol. 108",
+      "year": 2020,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v108/zheng20a.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+    ],
+    "notes": "Same paper also introduces NOTEARS-Sob (Sobolev-space variant); both extend NOTEARS to nonparametric/nonlinear SEMs."
+  },
+  {
+    "id": "notears-sob",
+    "name": "NOTEARS-Sob",
+    "full_name": "Learning Sparse Nonparametric DAGs (Sobolev-space variant)",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "additive model in a Sobolev function space",
+      "smooth acyclicity characterization"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "Learning Sparse Nonparametric DAGs",
+      "authors": "Xun Zheng, Chen Dan, Bryon Aragam, Pradeep Ravikumar, Eric Xing",
+      "venue": "Proceedings of the 23rd International Conference on Artificial Intelligence and Statistics (AISTATS 2020), PMLR vol. 108",
+      "year": 2020,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v108/zheng20a.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+    ],
+    "notes": "Same source paper as NOTEARS-MLP; uses a basis expansion in a Sobolev space instead of an MLP for the nonparametric structural functions."
+  },
+  {
     "id": "pc",
     "name": "PC",
     "full_name": "Peter-Clark algorithm",
@@ -809,7 +1098,8 @@
     ],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
-      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
     ],
     "notes": "Publisher page returns 200 but article is paywalled; no free PDF located during library-list pass."
   },
@@ -870,7 +1160,8 @@
     "pdf": null,
     "successors": [],
     "sources": [
-      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
     ],
     "notes": ""
   },
@@ -937,6 +1228,39 @@
     "notes": "Skips some adjacency checks relative to FCI in exchange for speed; output is a slightly less informative PAG-like object but asymptotically correct causal information."
   },
   {
+    "id": "rl-bic",
+    "name": "RL-BIC",
+    "full_name": "Causal Discovery with Reinforcement Learning",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "search over DAGs framed as a reinforcement-learning reward-maximization problem (BIC-based reward)",
+      "acyclicity enforced via penalty"
+    ],
+    "year": 2019,
+    "paper": {
+      "title": "Causal Discovery with Reinforcement Learning",
+      "authors": "Shengyu Zhu, Ignavier Ng, Zhitang Chen",
+      "venue": "8th International Conference on Learning Representations (ICLR 2020)",
+      "year": 2019,
+      "arxiv": "1906.04477",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1906.04477",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "corl"
+    ],
+    "sources": [
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+    ],
+    "notes": "gCastle names this algorithm 'RL'; commonly cited in the literature as RL-BIC after its BIC-based reward."
+  },
+  {
     "id": "rlcd",
     "name": "RLCD",
     "full_name": "Rank-based Latent Causal Discovery",
@@ -999,6 +1323,37 @@
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
     ],
     "notes": "Exhaustive over permutations in the worst case; GRaSP and BOSS are practical relaxations."
+  },
+  {
+    "id": "ttpm",
+    "name": "TTPM",
+    "full_name": "Topological Hawkes Process for causal structure on event sequences",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "directed causal graph over event types",
+    "handles_latent": false,
+    "key_assumptions": [
+      "events follow a (topological) Hawkes process",
+      "an auxiliary topological/spatial adjacency graph over event sources is known",
+      "Granger-style precedence implies causal influence"
+    ],
+    "year": 2021,
+    "paper": {
+      "title": "THP: Topological Hawkes Processes for Learning Causal Structure on Event Sequences",
+      "authors": "Ruichu Cai, Siyu Wu, Jie Qiao, Zhifeng Hao, Keli Zhang, Xi Zhang",
+      "venue": "arXiv preprint / IEEE Transactions on Neural Networks and Learning Systems (2022)",
+      "year": 2021,
+      "arxiv": "2105.10884",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2105.10884",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+    ],
+    "notes": "gCastle's README lists the TTPM implementation as citing this THP paper directly (arXiv:2105.10884)."
   },
   {
     "id": "var-lingam",
