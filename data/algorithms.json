@@ -1163,6 +1163,38 @@
     "notes": "ScienceDirect publisher page returned HTTP 403 to automated fetch; DBLP record used as verified URL instead. IMaGES applies a GES-style score summed over multiple datasets assumed to share structure."
   },
   {
+    "id": "jpcmci-plus",
+    "name": "J-PCMCI+",
+    "full_name": "Joint PCMCI+ for multiple time series datasets with latent contexts",
+    "family": "time-series",
+    "data_regime": "heterogeneous",
+    "output": "joint time-series causal graph over system and context variables",
+    "handles_latent": true,
+    "key_assumptions": [
+      "faithfulness",
+      "stationarity within each dataset",
+      "shared system-variable causal structure across datasets",
+      "context variables may be partially unobserved"
+    ],
+    "year": 2023,
+    "paper": {
+      "title": "Causal discovery for time series from multiple datasets with latent contexts",
+      "authors": "Wiebke Gunther, Urmi Ninad, Jakob Runge",
+      "venue": "Proceedings of the 39th Conference on Uncertainty in Artificial Intelligence (UAI 2023), PMLR vol. 216",
+      "year": 2023,
+      "arxiv": "2306.12896",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2306.12896",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "notes": "Handles several datasets of the same system sharing time-dependent and dataset-specific (spatial) contexts, some of which may be latent."
+  },
+  {
     "id": "ling-d",
     "name": "LiNG-D",
     "full_name": "Linear Non-Gaussian discovery for cyclic models (ICA LingD)",
@@ -1193,6 +1225,37 @@
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
     ],
     "notes": "Listed in Tetrad as 'ICA LingD'; generalizes LiNGAM to allow feedback (cyclic) structural equation models."
+  },
+  {
+    "id": "lpcmci",
+    "name": "LPCMCI",
+    "full_name": "Latent PCMCI",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "time-series PAG",
+    "handles_latent": true,
+    "key_assumptions": [
+      "faithfulness",
+      "stationarity",
+      "no assumption of causal sufficiency (allows latent confounders)"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "High-recall causal discovery for autocorrelated time series with latent confounders",
+      "authors": "Andreas Gerhardus, Jakob Runge",
+      "venue": "Advances in Neural Information Processing Systems 33 (NeurIPS 2020)",
+      "year": 2020,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://proceedings.neurips.cc/paper/2020/hash/94e70705efae423efda1088614128d0b-Abstract.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "notes": "FCI-style extension of PCMCI+ that tolerates latent confounders while retaining high recall under strong autocorrelation by including causal parents in conditioning sets."
   },
   {
     "id": "mcsl",
@@ -1457,6 +1520,73 @@
     "notes": "Removes the skeleton-phase order-dependence of the original PC algorithm by deferring edge removal until all tests of a given conditioning-set size are performed."
   },
   {
+    "id": "pcmci",
+    "name": "PCMCI",
+    "full_name": "PC + Momentary Conditional Independence for time series",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "lagged causal graph",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "stationarity"
+    ],
+    "year": 2019,
+    "paper": {
+      "title": "Detecting and quantifying causal associations in large nonlinear time series datasets",
+      "authors": "Jakob Runge, Peer Nowack, Marlene Kretschmer, Seth Flaxman, Dino Sejdinovic",
+      "venue": "Science Advances 5(11), eaau4996",
+      "year": 2019,
+      "arxiv": "1702.07007",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1702.07007",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "pcmci-plus",
+    "name": "PCMCI+",
+    "full_name": "PCMCI+ (contemporaneous and lagged causal discovery for time series)",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "time-series CPDAG (lagged + contemporaneous graph)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "stationarity",
+      "no contemporaneous cycles"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "Discovering contemporaneous and lagged causal relations in autocorrelated nonlinear time series datasets",
+      "authors": "Jakob Runge",
+      "venue": "Proceedings of the 36th Conference on Uncertainty in Artificial Intelligence (UAI 2020), PMLR vol. 124",
+      "year": 2020,
+      "arxiv": "2003.03685",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2003.03685",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "lpcmci",
+      "rpcmci",
+      "jpcmci-plus"
+    ],
+    "sources": [
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "notes": "Extends PCMCI to also orient contemporaneous (zero-lag) links via a PC-style skeleton phase combined with momentary conditional independence (MCI) tests."
+  },
+  {
     "id": "pnl",
     "name": "PNL",
     "full_name": "Post-Nonlinear causal model",
@@ -1613,6 +1743,37 @@
       "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
     ],
     "notes": ""
+  },
+  {
+    "id": "rpcmci",
+    "name": "RPCMCI",
+    "full_name": "Regime-PCMCI",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "set of regime-specific time-series causal graphs plus regime assignment",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "a small number of discrete, persistent unobserved regimes each with stationary causal structure"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "Reconstructing regime-dependent causal relationships from observational time series",
+      "authors": "Elena Saggioro, Jana de Wiljes, Marlene Kretschmer, Jakob Runge",
+      "venue": "Chaos: An Interdisciplinary Journal of Nonlinear Science 30(11), 113115",
+      "year": 2020,
+      "arxiv": "2007.00267",
+      "doi": "10.1063/5.0020538",
+      "url": "https://arxiv.org/abs/2007.00267",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "notes": "Alternates between an optimization step that learns the regime assignment and a PCMCI-based causal discovery step within each regime."
   },
   {
     "id": "sp",
