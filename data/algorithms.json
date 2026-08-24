@@ -222,7 +222,8 @@
     "pdf": null,
     "successors": [],
     "sources": [
-      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
+      "https://github.com/cdt15/lingam"
     ],
     "notes": "Extends CAM (Buhlmann/Peters/Ernest) to tolerate unobserved confounding."
   },
@@ -472,7 +473,8 @@
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
       "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle",
-      "https://www.bnlearn.com/documentation/man/structure.learning.html"
+      "https://www.bnlearn.com/documentation/man/structure.learning.html",
+      "https://github.com/cdt15/lingam"
     ],
     "notes": "Non-iterative alternative to the original ICA-based LiNGAM, using repeated regression and independence testing to find the causal order directly."
   },
@@ -1127,9 +1129,41 @@
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
       "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle",
-      "https://cran.r-project.org/web/packages/pcalg/index.html"
+      "https://cran.r-project.org/web/packages/pcalg/index.html",
+      "https://github.com/cdt15/lingam"
     ],
     "notes": "The original LiNGAM algorithm, uses FastICA to estimate a mixing matrix and infer causal order; superseded in practice by DirectLiNGAM."
+  },
+  {
+    "id": "igci",
+    "name": "IGCI",
+    "full_name": "Information-Geometric Causal Inference",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "pairwise causal direction",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "deterministic or near-deterministic invertible relation between cause and effect",
+      "independence of cause's density and the causal mechanism (independence-of-mechanisms postulate)"
+    ],
+    "year": 2012,
+    "paper": {
+      "title": "Information-geometric approach to inferring causal directions",
+      "authors": "Dominik Janzing, Joris Mooij, Kun Zhang, Jan Lemeire, Jakob Zscheischler, Povilas Daniusis, Bastian Steudel, Bernhard Scholkopf",
+      "venue": "Artificial Intelligence 182-183, 1-31",
+      "year": 2012,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://staff.fnwi.uva.nl/j.m.mooij/articles/ai2012.pdf",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/cdt15/lingam"
+    ],
+    "notes": "ScienceDirect publisher page not directly fetchable by automated tooling; an author's own hosted copy (J. Mooij's page) was used as the verified URL instead. Not part of the LiNGAM family per se but referenced from the same Shimizu-lab causal-discovery method survey that documents the lingam package."
   },
   {
     "id": "images",
@@ -1193,6 +1227,37 @@
       "https://jakobrunge.github.io/tigramite/"
     ],
     "notes": "Handles several datasets of the same system sharing time-dependent and dataset-specific (spatial) contexts, some of which may be latent."
+  },
+  {
+    "id": "lim",
+    "name": "LiM",
+    "full_name": "Linear Mixed causal model",
+    "family": "functional-causal-model",
+    "data_regime": "mixed",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "linear (LiNGAM-style) model for continuous variables",
+      "logistic-type model for discrete variables"
+    ],
+    "year": 2022,
+    "paper": {
+      "title": "Causal Discovery for Linear Mixed Data",
+      "authors": "Yan Zeng, Shohei Shimizu, Hidetoshi Matsui, Fuchun Sun",
+      "venue": "Proceedings of the First Conference on Causal Learning and Reasoning (CLeaR 2022), PMLR vol. 177",
+      "year": 2022,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v177/zeng22a.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/cdt15/lingam"
+    ],
+    "notes": "Combines LiNGAM (continuous) and a logistic-type model (discrete) to handle datasets with mixed variable types."
   },
   {
     "id": "ling-d",
@@ -1644,9 +1709,41 @@
     "pdf": null,
     "successors": [],
     "sources": [
-      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
+      "https://github.com/cdt15/lingam"
     ],
     "notes": ""
+  },
+  {
+    "id": "resit",
+    "name": "RESIT",
+    "full_name": "Regression with Subsequent Independence Test",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "nonlinear additive noise model",
+      "acyclicity"
+    ],
+    "year": 2014,
+    "paper": {
+      "title": "Causal Discovery with Continuous Additive Noise Models",
+      "authors": "Jonas Peters, Joris M. Mooij, Dominik Janzing, Bernhard Scholkopf",
+      "venue": "Journal of Machine Learning Research 15, 2009-2053",
+      "year": 2014,
+      "arxiv": "1309.6779",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1309.6779",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/cdt15/lingam"
+    ],
+    "notes": "Iteratively regresses out each variable's best-predicted parent and tests residual independence; generalizes bivariate ANM identifiability results to the multivariate DAG case."
   },
   {
     "id": "rfci",
@@ -1899,8 +1996,42 @@
       "varma-lingam"
     ],
     "sources": [
-      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
+      "https://github.com/cdt15/lingam"
     ],
     "notes": "Combines LiNGAM's non-Gaussian instantaneous-effects model with autoregressive lagged effects."
+  },
+  {
+    "id": "varma-lingam",
+    "name": "VARMA-LiNGAM",
+    "full_name": "VARMA process analysis based on non-Gaussianity of external influences",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "structural VARMA (instantaneous + lagged DAG with moving-average noise)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "linearity",
+      "non-Gaussian noise",
+      "stationarity",
+      "vector ARMA process"
+    ],
+    "year": 2011,
+    "paper": {
+      "title": "Analyzing relationships among ARMA processes based on non-Gaussianity of external influences",
+      "authors": "Yoshinobu Kawahara, Shohei Shimizu, Takashi Washio",
+      "venue": "Neurocomputing 74(12-13), 2212-2221",
+      "year": 2011,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://lingam.readthedocs.io/en/latest/tutorial/varma.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/cdt15/lingam"
+    ],
+    "notes": "Publisher (ScienceDirect/Neurocomputing) page not fetched directly; citation cross-checked via the lingam package's own documentation page, which reproduces the exact reference."
   }
 ]
