@@ -2797,5 +2797,37 @@
       "https://github.com/microsoft/causica/tree/main/src/causica/lightning/modules/deci_module.py"
     ],
     "notes": "Stage-2 gap-fill: found as the flagship/core algorithm of microsoft/causica during the library sweep, missing from stage-1 catalog. Combines causal discovery (variational graph posterior) with downstream causal-effect estimation in one model. PDF not yet downloaded (pdf: null)."
+  },
+  {
+    "id": "icp",
+    "name": "ICP",
+    "full_name": "Invariant Causal Prediction",
+    "family": "interventional",
+    "data_regime": "heterogeneous",
+    "output": "set of plausible causal parents of a target variable (with confidence intervals), not a full graph",
+    "handles_latent": false,
+    "key_assumptions": [
+      "target variable's conditional distribution given its true causal parents is invariant across environments/interventions",
+      "linear (or specified) structural equation for the target",
+      "environments differ by interventions not affecting the target's mechanism"
+    ],
+    "year": 2016,
+    "paper": {
+      "title": "Causal inference using invariant prediction: identification and confidence intervals",
+      "authors": "Jonas Peters, Peter Buhlmann, Nicolai Meinshausen",
+      "venue": "Journal of the Royal Statistical Society, Series B (with discussion), 78(5), 947-1012",
+      "year": 2016,
+      "arxiv": "1501.01332",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1501.01332",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://cran.r-project.org/web/packages/InvariantCausalPrediction/index.html",
+      "https://github.com/christinaheinze/CompareCausalNetworks"
+    ],
+    "notes": "Stage-2 gap-fill: ICP is one of the R libraries explicitly named for the stage-2 sweep (02-implementations.md: InvariantCausalPrediction) but was missing from the stage-1 catalog itself. Unlike most catalog entries it targets a single variable's parent set (with hypothesis-testing confidence intervals) rather than a full graph. PDF not yet downloaded (pdf: null)."
   }
 ]

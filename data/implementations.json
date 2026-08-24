@@ -16131,5 +16131,2844 @@
     ],
     "last_release": null,
     "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — ICP (Invariant Causal Prediction) отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "gcastle",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://github.com/huawei-noah/trustworthyAI/blob/master/gcastle/castle/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — ICP (Invariant Causal Prediction) отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — ICP (Invariant Causal Prediction) отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — ICP (Invariant Causal Prediction) отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — ICP (Invariant Causal Prediction) отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — ICP (Invariant Causal Prediction) отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — ICP (Invariant Causal Prediction) отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — ICP (Invariant Causal Prediction) отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — ICP (Invariant Causal Prediction) отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — ICP (Invariant Causal Prediction) отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "pcalg",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/pcalg/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — ICP (Invariant Causal Prediction) отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — ICP (Invariant Causal Prediction) отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "InvariantCausalPrediction",
+    "kind": "library",
+    "entrypoint": "ICP()",
+    "url": "https://github.com/cran/InvariantCausalPrediction/blob/master/man/ICP.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/InvariantCausalPrediction/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/man/ICP.Rd",
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/InvariantCausalPrediction/index.html"
+    ],
+    "last_release": "2019-11-10",
+    "notes": "InvariantCausalPrediction (CRAN, R, Nicolai Meinshausen): версия 0.8 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/InvariantCausalPrediction/DESCRIPTION), Date 2019-10-10, Packaged/Publication 2019-11-10 — пакет не обновлялся более 6 лет (последний CRAN-релиз намного старше даты этого отчёта, 2026-08-25), но остаётся на CRAN (не архивирован, подтверждено HTTP 200 на index.html). GitHub-репозиторий разработки не найден (автор публикует напрямую на CRAN) — даты 'последнего содержательного коммита' нет, используется дата CRAN-публикации как единственная доступная консервативная оценка. Дистрибутив — CRAN. В CRAN source tarball (зеркало github.com/cran/InvariantCausalPrediction) не найдена директория tests/ — автотесты не подтверждены. Не хватает до 3: посвящённая страница документации (ICP.Rd) и полноценные S3-методы (print/summary/plot.InvariantCausalPrediction) есть, но тест не подтверждён (нет tests/ в CRAN tarball) — иначе полностью соответствовал бы критерию 3."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "InvariantCausalPrediction",
+    "kind": "library",
+    "entrypoint": "hiddenICP()",
+    "url": "https://github.com/cran/InvariantCausalPrediction/blob/master/man/hiddenICP.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/InvariantCausalPrediction/index.html",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/man/hiddenICP.Rd",
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/InvariantCausalPrediction/index.html"
+    ],
+    "last_release": "2019-11-10",
+    "notes": "InvariantCausalPrediction (CRAN, R, Nicolai Meinshausen): версия 0.8 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/InvariantCausalPrediction/DESCRIPTION), Date 2019-10-10, Packaged/Publication 2019-11-10 — пакет не обновлялся более 6 лет (последний CRAN-релиз намного старше даты этого отчёта, 2026-08-25), но остаётся на CRAN (не архивирован, подтверждено HTTP 200 на index.html). GitHub-репозиторий разработки не найден (автор публикует напрямую на CRAN) — даты 'последнего содержательного коммита' нет, используется дата CRAN-публикации как единственная доступная консервативная оценка. Дистрибутив — CRAN. В CRAN source tarball (зеркало github.com/cran/InvariantCausalPrediction) не найдена директория tests/ — автотесты не подтверждены. Это дополнительный вариант hiddenICP (учитывает скрытые переменные), не имеющий отдельной записи в каталоге — записан как дополнительное свидетельство под тем же algorithm_id 'icp'; сам по себе это другой, более узкоспециализированный метод, поэтому уровень ниже."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "InvariantCausalPrediction",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/InvariantCausalPrediction/blob/master/NAMESPACE"
+    ],
+    "last_release": null,
+    "notes": "Проверены экспортируемые функции NAMESPACE пакета InvariantCausalPrediction (ICP, hiddenICP) — это узкоспециализированный пакет, реализующий только (hidden)ICP; других алгоритмов каталога в нём нет по построению."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='pc')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runPC.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runPC.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). Обёртка над pcalg::pc(), требует установленного pcalg (Suggests, не Depends)."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='pc')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runPC.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runPC.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). См. pc — та же R-функция runPC делегирует в pcalg::pc(skel.method='stable') по умолчанию."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='fci')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runFCI.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runFCI.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). Обёртка над pcalg::fci(), требует pcalg."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='fciplus')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runFCIPlus.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runFCIPlus.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). Обёртка над pcalg::fciPlus(), требует pcalg."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='rfci')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runFCI.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runFCI.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). Обёртка над pcalg::rfci() (в том же файле runFCI.R), требует pcalg."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='ges')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runGES.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runGES.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). Обёртка над pcalg::ges(), требует pcalg."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='arges')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runARGES.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runARGES.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). Обёртка над pcalg::ges(adaptive=...), требует pcalg; есть также runNonparaARGES.R для непараметрического варианта."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='gies')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runGIES.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runGIES.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). Обёртка над pcalg::gies(), требует pcalg."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='LINGAM')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runLINGAM.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runLINGAM.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). Обёртка над pcalg::lingam(), требует pcalg."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='CAM')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runCAM.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runCAM.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). Обёртка над R-пакетом CAM, который сам временно недоступен на CRAN (см. DESCRIPTION: 'the package is temporarily unavailable on the CRAN repository')."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='RESIT')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runRESIT.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runRESIT.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). Собственная (не делегированная) реализация RESIT внутри CompareCausalNetworks (RESIT.R, RESIT_fitting.R, RESIT_indtests.R)."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='mmhc')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runMMHC.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runMMHC.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). Обёртка над bnlearn::mmhc(), требует bnlearn."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "CompareCausalNetworks",
+    "kind": "library",
+    "entrypoint": "getParents(method='ICP')",
+    "url": "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runICP.R",
+    "docs_url": "https://github.com/christinaheinze/CompareCausalNetworks",
+    "language": "r",
+    "level": 1,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/R/runICP.R"
+    ],
+    "last_release": "2020-02-17",
+    "notes": "CompareCausalNetworks (Christina Heinze-Deml, изначально CRAN, ныне только GitHub): последняя версия на CRAN — 0.2.6.2 (2020-02-17), после чего пакет был снят с CRAN и перемещён в архив (подтверждено: cran.r-project.org/web/packages/CompareCausalNetworks/index.html -> HTTP 404, а cran.r-project.org/src/contrib/Archive/CompareCausalNetworks/ содержит только старые версии до 0.2.6.2 включительно). Сейчас пакет доступен ТОЛЬКО через GitHub (christinaheinze/CompareCausalNetworks, devtools::install_github), kind='library' сохранён, так как это по-прежнему пакетированный R-пакет с DESCRIPTION/NAMESPACE, просто вне реестра CRAN. Последний коммит в репозитории: 2020-02-17 (совпадает с последней версией на CRAN) — более шести лет без единого коммита, проект фактически заброшен. Пакет представляет собой унифицированную обёртку, делегирующую в pcalg (PC/PC-stable/FCI/FCI+/RFCI/GES/GIES/ARGES), CAM, InvariantCausalPrediction (ICP/hiddenICP), backShift и bnlearn (MMHC) — то есть не реализует алгоритмы сама, а маршрутизирует вызовы в уже установленные библиотеки по имени метода (аналогично dowhy.graph_learners в Python). Обёртка над InvariantCausalPrediction::ICP(), требует InvariantCausalPrediction; есть также runHiddenICP.R для hiddenICP."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "das",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "images",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "CompareCausalNetworks",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/christinaheinze/CompareCausalNetworks/blob/master/DESCRIPTION"
+    ],
+    "last_release": null,
+    "notes": "Проверены файлы R/ репозитория christinaheinze/CompareCausalNetworks и DESCRIPTION (список поддерживаемых методов: backShift, bivariateANM, bivariateCAM, CAM, hiddenICP, ICP, GES, GIES, ARGES, LINGAM, PC, FCI, RFCI, MMHC, RESIT, regression — плюс Nonpara-варианты PC/FCI/GES/GIES/ARGES). Метод отсутствует / не поддерживается CompareCausalNetworks. (bivariateANM/bivariateCAM/backShift не входят в каталог отдельными записями и не патчились ввиду ограничения по времени — отмечены в итоговом отчёте.)"
   }
 ]
