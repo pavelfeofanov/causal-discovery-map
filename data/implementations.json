@@ -10590,5 +10590,1435 @@
     ],
     "last_release": null,
     "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — DECI (microsoft/causica) отсутствует."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "gcastle",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/huawei-noah/trustworthyAI/blob/master/gcastle/castle/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — DECI (microsoft/causica) отсутствует."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — DECI (microsoft/causica) отсутствует."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — DECI (microsoft/causica) отсутствует."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "dodiscover",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dodiscover/blob/main/dodiscover/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — DECI (microsoft/causica) отсутствует."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "py-tetrad",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/tools/TetradSearch.py"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — DECI (microsoft/causica) отсутствует."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "CDT",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/FenTechSolutions/CausalDiscoveryToolbox/blob/master/cdt/causality"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — DECI (microsoft/causica) отсутствует."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверено при сплошном проходе библиотеки — DECI (microsoft/causica) отсутствует."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "causica",
+    "kind": "library",
+    "entrypoint": "causica.lightning.modules.deci_module (DECI)",
+    "url": "https://github.com/microsoft/causica/blob/main/src/causica/lightning/modules/deci_module.py",
+    "docs_url": "https://github.com/microsoft/causica/blob/main/README.md",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica/lightning/modules/deci_module.py",
+      "https://github.com/microsoft/causica/blob/main/README.md"
+    ],
+    "last_release": "2024-12-16",
+    "notes": "causica (microsoft/causica): версия 0.4.5 (PyPI, verified via pypi.org/pypi/causica/json), опубликована 2024-12-16, совпадает с тегом GitHub Release v0.4.5 — расхождений нет. Последний содержательный коммит: 2024-12-16 (meyerscetbon, 'add cond-fip (#114)'); коммит от 2026-08-24 ('Pin GitHub Actions to full-length commit SHAs') — чисто CI/security-обвязка, не засчитан как содержательная активность; после декабря 2024 в основной кодовой базе содержательных изменений не найдено (проект фактически в состоянии низкой активности почти два года). Распространяется через PyPI (causica). ВАЖНО (пример на 'не доверять README без проверки кода'): README репозитория прямо говорит: 'For now, we have removed Rhino and DDECI from the codebase but they will be added back' — и это подтверждено просмотром дерева src/causica: отдельного класса/конфигурации Rhino в текущей версии нет (только более старый тег v0.0.0), при этом notebook examples/rhino_ecoli_example.ipynb в репозитории остался и может не соответствовать текущему коду. Основной, флагманский алгоритм пакета: собственный README-раздел, пример examples/csuite_example.ipynb, покрыт тестами (test/ дерево), активно используется как база для FiP/cond-fip. Уровень 3 несмотря на общую низкую активность репозитория — код/документация/тесты качественные."
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "causica",
+    "kind": "library",
+    "entrypoint": "research_experiments/fip/src/fip (не входит в основной пакет causica)",
+    "url": "https://github.com/microsoft/causica/blob/main/research_experiments/fip/README.md",
+    "docs_url": "https://github.com/microsoft/causica/blob/main/README.md",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/research_experiments/fip/README.md",
+      "https://github.com/microsoft/causica/blob/main/README.md"
+    ],
+    "last_release": "2024-12-16",
+    "notes": "causica (microsoft/causica): версия 0.4.5 (PyPI, verified via pypi.org/pypi/causica/json), опубликована 2024-12-16, совпадает с тегом GitHub Release v0.4.5 — расхождений нет. Последний содержательный коммит: 2024-12-16 (meyerscetbon, 'add cond-fip (#114)'); коммит от 2026-08-24 ('Pin GitHub Actions to full-length commit SHAs') — чисто CI/security-обвязка, не засчитан как содержательная активность; после декабря 2024 в основной кодовой базе содержательных изменений не найдено (проект фактически в состоянии низкой активности почти два года). Распространяется через PyPI (causica). ВАЖНО (пример на 'не доверять README без проверки кода'): README репозитория прямо говорит: 'For now, we have removed Rhino and DDECI from the codebase but they will be added back' — и это подтверждено просмотром дерева src/causica: отдельного класса/конфигурации Rhino в текущей версии нет (только более старый тег v0.0.0), при этом notebook examples/rhino_ecoli_example.ipynb в репозитории остался и может не соответствовать текущему коду. Не хватает до 3: FiP лежит в research_experiments/fip как отдельный Poetry-проект (свой pyproject.toml/poetry.lock), НЕ являясь частью пакета causica, устанавливаемого через pip install causica — это непакетированный код при статье (ICML 2024, arXiv:2404.06969) внутри монорепозитория."
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "causica",
+    "kind": "library",
+    "entrypoint": "temporal SEM building blocks (temporal_functional_relationships.py, temporal_adjacency_distributions.py); dedicated Rhino model removed",
+    "url": "https://github.com/microsoft/causica/blob/main/src/causica/distributions/adjacency/temporal_adjacency_distributions.py",
+    "docs_url": "https://github.com/microsoft/causica/blob/main/README.md",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica/distributions/adjacency/temporal_adjacency_distributions.py",
+      "https://github.com/microsoft/causica/blob/main/README.md"
+    ],
+    "last_release": "2024-12-16",
+    "notes": "causica (microsoft/causica): версия 0.4.5 (PyPI, verified via pypi.org/pypi/causica/json), опубликована 2024-12-16, совпадает с тегом GitHub Release v0.4.5 — расхождений нет. Последний содержательный коммит: 2024-12-16 (meyerscetbon, 'add cond-fip (#114)'); коммит от 2026-08-24 ('Pin GitHub Actions to full-length commit SHAs') — чисто CI/security-обвязка, не засчитан как содержательная активность; после декабря 2024 в основной кодовой базе содержательных изменений не найдено (проект фактически в состоянии низкой активности почти два года). Распространяется через PyPI (causica). ВАЖНО (пример на 'не доверять README без проверки кода'): README репозитория прямо говорит: 'For now, we have removed Rhino and DDECI from the codebase but they will be added back' — и это подтверждено просмотром дерева src/causica: отдельного класса/конфигурации Rhino в текущей версии нет (только более старый тег v0.0.0), при этом notebook examples/rhino_ecoli_example.ipynb в репозитории остался и может не соответствовать текущему коду. Не хватает до 3: по признанию самого README, выделенная модель/конфигурация Rhino была УДАЛЕНА из текущей кодовой базы ('we have removed Rhino ... they will be added back'), подтверждено просмотром дерева src/causica — отдельного класса Rhino нет. Остались только временные (temporal) строительные блоки SEM, из которых Rhino теоретически можно собрать вручную; актуальная Rhino-реализация доступна только в устаревшем теге v0.0.0. examples/rhino_ecoli_example.ipynb в репозитории остался, но может не соответствовать текущему коду — README сам предупреждает об этом несоответствии."
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "causica",
+    "kind": "library",
+    "entrypoint": "causica.nn.fip.avici_encoder.AmortizedEncoder (реализация архитектуры энкодера AVICI на PyTorch)",
+    "url": "https://github.com/microsoft/causica/blob/main/src/causica/nn/fip/avici_encoder.py",
+    "docs_url": "https://github.com/microsoft/causica/blob/main/README.md",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica/nn/fip/avici_encoder.py",
+      "https://github.com/microsoft/causica/blob/main/README.md"
+    ],
+    "last_release": "2024-12-16",
+    "notes": "causica (microsoft/causica): версия 0.4.5 (PyPI, verified via pypi.org/pypi/causica/json), опубликована 2024-12-16, совпадает с тегом GitHub Release v0.4.5 — расхождений нет. Последний содержательный коммит: 2024-12-16 (meyerscetbon, 'add cond-fip (#114)'); коммит от 2026-08-24 ('Pin GitHub Actions to full-length commit SHAs') — чисто CI/security-обвязка, не засчитан как содержательная активность; после декабря 2024 в основной кодовой базе содержательных изменений не найдено (проект фактически в состоянии низкой активности почти два года). Распространяется через PyPI (causica). ВАЖНО (пример на 'не доверять README без проверки кода'): README репозитория прямо говорит: 'For now, we have removed Rhino and DDECI from the codebase but they will be added back' — и это подтверждено просмотром дерева src/causica: отдельного класса/конфигурации Rhino в текущей версии нет (только более старый тег v0.0.0), при этом notebook examples/rhino_ecoli_example.ipynb в репозитории остался и может не соответствовать текущему коду. Не хватает до 3: файл прямо называет себя 'a reinterpretation of the AVICI model in PyTorch' — это переиспользование архитектуры энкодера AVICI как строительного блока внутри FiP/cond-fip, а не самостоятельный воспроизводимый пайплайн AVICI (оригинал на JAX, github.com/larslorch/avici) со своим обучением/инференсом, документацией и примером."
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "causica",
+    "kind": "library",
+    "entrypoint": "causica.distributions.adjacency.enco.ENCOAdjacencyDistribution",
+    "url": "https://github.com/microsoft/causica/blob/main/src/causica/distributions/adjacency/enco.py",
+    "docs_url": "https://github.com/microsoft/causica/blob/main/README.md",
+    "language": "python",
+    "level": 2,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica/distributions/adjacency/enco.py",
+      "https://github.com/microsoft/causica/blob/main/README.md"
+    ],
+    "last_release": "2024-12-16",
+    "notes": "causica (microsoft/causica): версия 0.4.5 (PyPI, verified via pypi.org/pypi/causica/json), опубликована 2024-12-16, совпадает с тегом GitHub Release v0.4.5 — расхождений нет. Последний содержательный коммит: 2024-12-16 (meyerscetbon, 'add cond-fip (#114)'); коммит от 2026-08-24 ('Pin GitHub Actions to full-length commit SHAs') — чисто CI/security-обвязка, не засчитан как содержательная активность; после декабря 2024 в основной кодовой базе содержательных изменений не найдено (проект фактически в состоянии низкой активности почти два года). Распространяется через PyPI (causica). ВАЖНО (пример на 'не доверять README без проверки кода'): README репозитория прямо говорит: 'For now, we have removed Rhino and DDECI from the codebase but they will be added back' — и это подтверждено просмотром дерева src/causica: отдельного класса/конфигурации Rhino в текущей версии нет (только более старый тег v0.0.0), при этом notebook examples/rhino_ecoli_example.ipynb в репозитории остался и может не соответствовать текущему коду. Не хватает до 3: класс ENCOAdjacencyDistribution явно реализует именно параметризацию рёбер (existence/orientation logits) из статьи ENCO (arXiv:2107.10483) и покрыт тестом test/distributions/adjacency/test_enco.py, но используется как переиспользуемый prior/параметризация графа внутри других моделей (DECI-стиль), а не как отдельная точка входа, воспроизводящая полную двухфазную процедуру обучения ENCO с интервенциями из оригинальной статьи."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "causica",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/microsoft/causica/blob/main/src/causica"
+    ],
+    "last_release": null,
+    "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
   }
 ]

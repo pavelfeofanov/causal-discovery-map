@@ -2762,5 +2762,40 @@
       "https://github.com/py-why/dodiscover/blob/main/dodiscover/constraint/intervention.py"
     ],
     "notes": "Stage-2 gap-fill: found implemented (class PsiFCI(FCI)) in py-why/dodiscover during the library sweep, missing from stage-1 catalog. The same class also supports the related I-FCI setting (Kocaoglu et al. 2019, known intervention targets) via a hyperparameter. PDF not yet downloaded (pdf: null)."
+  },
+  {
+    "id": "deci",
+    "name": "DECI",
+    "full_name": "Deep End-to-end Causal Inference",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "posterior distribution over DAGs (variational) + additive-noise SEM, used jointly for discovery and ATE/CATE estimation",
+    "handles_latent": false,
+    "key_assumptions": [
+      "additive noise SEM with flexible neural functional relationships",
+      "causal sufficiency",
+      "variational (mean-field) posterior over graphs optimized via ELBO",
+      "supports partially observed data"
+    ],
+    "year": 2022,
+    "paper": {
+      "title": "Deep End-to-end Causal Inference",
+      "authors": "Tomas Geffner, Javier Antoran, Adam Foster, Wenbo Gong, Chao Ma, Emre Kiciman, Amit Sharma, Angus Lamb, Martin Kukla, Nick Pawlowski, Miltiadis Allamanis, Cheng Zhang",
+      "venue": "arXiv preprint (stat.ML)",
+      "year": 2022,
+      "arxiv": "2202.02195",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2202.02195",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "rhino"
+    ],
+    "sources": [
+      "https://github.com/microsoft/causica/blob/main/README.md",
+      "https://github.com/microsoft/causica/tree/main/src/causica/lightning/modules/deci_module.py"
+    ],
+    "notes": "Stage-2 gap-fill: found as the flagship/core algorithm of microsoft/causica during the library sweep, missing from stage-1 catalog. Combines causal discovery (variational graph posterior) with downstream causal-effect estimation in one model. PDF not yet downloaded (pdf: null)."
   }
 ]
