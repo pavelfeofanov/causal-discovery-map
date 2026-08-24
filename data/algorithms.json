@@ -1,1 +1,740 @@
-[]
+[
+  {
+    "id": "boss",
+    "name": "BOSS",
+    "full_name": "Best Order Score Search",
+    "family": "permutation-based",
+    "data_regime": "iid",
+    "output": "CPDAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "decomposable score"
+    ],
+    "year": 2023,
+    "paper": {
+      "title": "Fast Scalable and Accurate Discovery of DAGs Using the Best Order Score Search and Grow-Shrink Trees",
+      "authors": "Bryan Andrews, Joseph Ramsey, Ruben Sanchez-Romero, Jazmin Camchong, Erich Kummerfeld",
+      "venue": "Advances in Neural Information Processing Systems 36 (NeurIPS 2023)",
+      "year": 2023,
+      "arxiv": "2310.17679",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2310.17679",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Tetrad also offers BOSS-FCI (BOSS + FCI-style latent-variable refinement) as a pipeline combination rather than a separately published algorithm."
+  },
+  {
+    "id": "bpc",
+    "name": "BPC",
+    "full_name": "Build Pure Clusters",
+    "family": "latent-variable",
+    "data_regime": "iid",
+    "output": "measurement-model clusters + latent structure",
+    "handles_latent": true,
+    "key_assumptions": [
+      "linearity",
+      "each latent has at least 3 pure indicators (tetrad constraints)",
+      "faithfulness"
+    ],
+    "year": 2006,
+    "paper": {
+      "title": "Learning the Structure of Linear Latent Variable Models",
+      "authors": "Ricardo Silva, Richard Scheines, Clark Glymour, Peter Spirtes",
+      "venue": "Journal of Machine Learning Research 7, 191-246",
+      "year": 2006,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://jmlr.org/papers/v7/silva06a.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "fofc",
+      "ftfc"
+    ],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Uses vanishing-tetrad constraints to find disjoint pure clusters of indicators sharing a single latent cause."
+  },
+  {
+    "id": "cam",
+    "name": "CAM",
+    "full_name": "Causal Additive Model",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "additive noise",
+      "nonlinear additive structural equations"
+    ],
+    "year": 2014,
+    "paper": {
+      "title": "CAM: Causal additive models, high-dimensional order search and penalized regression",
+      "authors": "Peter Buhlmann, Jonas Peters, Jan Ernest",
+      "venue": "The Annals of Statistics 42(6), 2526-2556",
+      "year": 2014,
+      "arxiv": null,
+      "doi": "10.1214/14-AOS1260",
+      "url": "https://projecteuclid.org/journals/annals-of-statistics/volume-42/issue-6/CAM--Causal-additive-models-high-dimensional-order-search-and-penalized-regression/10.1214/14-AOS1260.full",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "cam-uv"
+    ],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Open access on Project Euclid; decouples causal order search from edge selection via sparse regression."
+  },
+  {
+    "id": "ccd",
+    "name": "CCD",
+    "full_name": "Cyclic Causal Discovery",
+    "family": "constraint-based",
+    "data_regime": "iid",
+    "output": "PAG (cyclic)",
+    "handles_latent": true,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "linearity (equilibrium of a possibly cyclic linear SEM)"
+    ],
+    "year": 1996,
+    "paper": {
+      "title": "A Discovery Algorithm for Directed Cyclic Graphs",
+      "authors": "Thomas Richardson",
+      "venue": "Proceedings of the 12th Conference on Uncertainty in Artificial Intelligence (UAI 1996)",
+      "year": 1996,
+      "arxiv": "1302.3599",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1302.3599",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "arXiv:1302.3599 is a retroactively posted copy of the 1996 UAI paper."
+  },
+  {
+    "id": "cd-nod",
+    "name": "CD-NOD",
+    "full_name": "Causal Discovery from Nonstationary/heterogeneous Data",
+    "family": "constraint-based",
+    "data_regime": "heterogeneous",
+    "output": "CPDAG with mechanism-change annotations",
+    "handles_latent": false,
+    "key_assumptions": [
+      "faithfulness",
+      "causal sufficiency given an explicit surrogate 'domain/time' variable",
+      "distribution shift is exploited as an extra source of independence information"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "Causal Discovery from Heterogeneous/Nonstationary Data",
+      "authors": "Biwei Huang, Kun Zhang, Jiji Zhang, Joseph Ramsey, Ruben Sanchez-Romero, Clark Glymour, Bernhard Scholkopf",
+      "venue": "Journal of Machine Learning Research 21(89), 1-53",
+      "year": 2020,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://www.jmlr.org/papers/v21/19-232.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "JMLR version extends an earlier IJCAI 2017 paper by a subset of the same authors on the same method."
+  },
+  {
+    "id": "cpc",
+    "name": "CPC",
+    "full_name": "Conservative PC",
+    "family": "constraint-based",
+    "data_regime": "iid",
+    "output": "CPDAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "adjacency-faithfulness (weaker than full faithfulness)",
+      "acyclicity"
+    ],
+    "year": 2006,
+    "paper": {
+      "title": "Adjacency-Faithfulness and Conservative Causal Inference",
+      "authors": "Joseph Ramsey, Jiji Zhang, Peter Spirtes",
+      "venue": "Proceedings of the 22nd Conference on Uncertainty in Artificial Intelligence (UAI 2006)",
+      "year": 2006,
+      "arxiv": "1206.6843",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1206.6843",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Called 'Conservative Collider Orientation' in the Tetrad manual index."
+  },
+  {
+    "id": "dagma",
+    "name": "DAGMA",
+    "full_name": "Learning DAGs via M-matrices and a Log-Determinant Acyclicity characterization",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "weighted DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "smooth/differentiable SEM parameterization"
+    ],
+    "year": 2022,
+    "paper": {
+      "title": "DAGMA: Learning DAGs via M-matrices and a Log-Determinant Acyclicity Characterization",
+      "authors": "Kevin Bello, Bryon Aragam, Pradeep Ravikumar",
+      "venue": "Advances in Neural Information Processing Systems 35 (NeurIPS 2022)",
+      "year": 2022,
+      "arxiv": "2209.08037",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2209.08037",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Proposes a log-determinant acyclicity characterization over M-matrices as an alternative to the NOTEARS trace-exponential constraint."
+  },
+  {
+    "id": "directlingam",
+    "name": "DirectLiNGAM",
+    "full_name": "Direct Method for Learning a Linear Non-Gaussian Structural Equation Model",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "linearity",
+      "non-Gaussian noise",
+      "acyclicity"
+    ],
+    "year": 2011,
+    "paper": {
+      "title": "DirectLiNGAM: A Direct Method for Learning a Linear Non-Gaussian Structural Equation Model",
+      "authors": "Shohei Shimizu, Takanori Inazumi, Yasuhiro Sogawa, Aapo Hyvarinen, Yoshinobu Kawahara, Takashi Washio, Patrik O. Hoyer, Kenneth Bollen",
+      "venue": "Journal of Machine Learning Research 12, 1225-1248",
+      "year": 2011,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://www.jmlr.org/papers/v12/shimizu11a.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Non-iterative alternative to the original ICA-based LiNGAM, using repeated regression and independence testing to find the causal order directly."
+  },
+  {
+    "id": "fask",
+    "name": "FASK",
+    "full_name": "Fast Adjacency Skewness",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "directed graph (allows feedback/cycles)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "linearity",
+      "non-Gaussian residuals",
+      "skewness used to orient edges including feedback loops"
+    ],
+    "year": 2019,
+    "paper": {
+      "title": "Estimating feedforward and feedback effective connections from fMRI time series: Assessments of statistical methods",
+      "authors": "Ruben Sanchez-Romero, Joseph D. Ramsey, Kun Zhang, Madelyn R. Glymour, Biwei Huang, Clark Glymour",
+      "venue": "Network Neuroscience 3(2), 274-306",
+      "year": 2019,
+      "arxiv": null,
+      "doi": "10.1162/netn_a_00061",
+      "url": "https://github.com/cabal-cmu/Feedback-Discovery",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "MIT Press journal page returned HTTP 403 to automated fetch; the authors' companion GitHub repository was used as the verified URL instead."
+  },
+  {
+    "id": "fci",
+    "name": "FCI",
+    "full_name": "Fast Causal Inference",
+    "family": "constraint-based",
+    "data_regime": "iid",
+    "output": "PAG",
+    "handles_latent": true,
+    "key_assumptions": [
+      "faithfulness",
+      "acyclicity",
+      "no assumption of causal sufficiency (allows latent confounders and selection bias)"
+    ],
+    "year": 1995,
+    "paper": {
+      "title": "Causal Inference in the Presence of Latent Variables and Selection Bias",
+      "authors": "Peter Spirtes, Christopher Meek, Thomas Richardson",
+      "venue": "Proceedings of the 11th Conference on Uncertainty in Artificial Intelligence (UAI 1995)",
+      "year": 1995,
+      "arxiv": "1302.4983",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1302.4983",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "rfci",
+      "fci+",
+      "gfci",
+      "tsfci",
+      "svar-fci"
+    ],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "arXiv:1302.4983 is a retroactively posted copy of the original 1995 UAI paper."
+  },
+  {
+    "id": "fges",
+    "name": "FGES",
+    "full_name": "Fast Greedy Equivalence Search",
+    "family": "score-based",
+    "data_regime": "iid",
+    "output": "CPDAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "decomposable score"
+    ],
+    "year": 2017,
+    "paper": {
+      "title": "A million variables and more: the Fast Greedy Equivalence Search algorithm for learning high-dimensional graphical causal models, with an application to functional magnetic resonance images",
+      "authors": "Joseph Ramsey, Madelyn Glymour, Ruben Sanchez-Romero, Clark Glymour",
+      "venue": "International Journal of Data Science and Analytics 3(2), 121-129",
+      "year": 2017,
+      "arxiv": null,
+      "doi": "10.1007/s41060-016-0032-z",
+      "url": "https://www.wikidata.org/wiki/Q54868801",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "gfci",
+      "fges-mb"
+    ],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Publisher page (Springer) and PMC copy both blocked automated fetch (login wall / CAPTCHA); metadata cross-checked via Wikidata record Q54868801, PMID 28393106, PMCID PMC5380925."
+  },
+  {
+    "id": "fofc",
+    "name": "FOFC",
+    "full_name": "Find One-Factor Clusters",
+    "family": "latent-variable",
+    "data_regime": "iid",
+    "output": "one-factor measurement clusters",
+    "handles_latent": true,
+    "key_assumptions": [
+      "linearity",
+      "faithfulness",
+      "each cluster explained by a single latent factor"
+    ],
+    "year": 2016,
+    "paper": {
+      "title": "Causal Clustering for 1-Factor Measurement Models",
+      "authors": "Erich Kummerfeld, Joseph Ramsey",
+      "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2016)",
+      "year": 2016,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://www.kdd.org/kdd2016/papers/files/rpp0520-kummerfeldA.pdf",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Generalizes BPC-style tetrad tests without assuming linearity of latent-to-latent edges."
+  },
+  {
+    "id": "ftfc",
+    "name": "FTFC",
+    "full_name": "Find Two-Factor Clusters",
+    "family": "latent-variable",
+    "data_regime": "iid",
+    "output": "two-factor measurement clusters",
+    "handles_latent": true,
+    "key_assumptions": [
+      "faithfulness",
+      "each cluster explained by exactly two latent factors",
+      "no linearity assumption on latent-to-latent edges"
+    ],
+    "year": 2014,
+    "paper": {
+      "title": "Causal Clustering for 2-Factor Measurement Models",
+      "authors": "Erich Kummerfeld, Joseph Ramsey, Renjie Yang, Peter Spirtes, Richard Scheines",
+      "venue": "ECML/PKDD 2014, LNCS vol. 8725, 34-49",
+      "year": 2014,
+      "arxiv": null,
+      "doi": "10.1007/978-3-662-44851-9_3",
+      "url": "https://dblp.org/rec/conf/pkdd/KummerfeldRYSS14.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Springer publisher page repeatedly redirected to a login wall during fetch attempts, so DBLP record used as the verified URL instead of the constructed publisher link."
+  },
+  {
+    "id": "gfci",
+    "name": "GFCI",
+    "full_name": "Greedy Fast Causal Inference",
+    "family": "hybrid",
+    "data_regime": "iid",
+    "output": "PAG",
+    "handles_latent": true,
+    "key_assumptions": [
+      "faithfulness",
+      "acyclicity",
+      "no assumption of causal sufficiency"
+    ],
+    "year": 2016,
+    "paper": {
+      "title": "A Hybrid Causal Search Algorithm for Latent Variable Models",
+      "authors": "Juan Miguel Ogarrio, Peter Spirtes, Joseph Ramsey",
+      "venue": "Proceedings of the 8th International Conference on Probabilistic Graphical Models (PGM 2016), PMLR vol. 52",
+      "year": 2016,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v52/ogarrio16.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Combines FGES score-based search with an FCI-style constraint-based refinement step."
+  },
+  {
+    "id": "gin",
+    "name": "GIN",
+    "full_name": "Generalized Independent Noise condition",
+    "family": "latent-variable",
+    "data_regime": "iid",
+    "output": "causal clusters and structure over latent variables",
+    "handles_latent": true,
+    "key_assumptions": [
+      "linear non-Gaussian latent variable model (LiNGLaM)",
+      "causal sufficiency not assumed for latents"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "Generalized Independent Noise Condition for Estimating Latent Variable Causal Graphs",
+      "authors": "Feng Xie, Ruichu Cai, Biwei Huang, Clark Glymour, Zhifeng Hao, Kun Zhang",
+      "venue": "Advances in Neural Information Processing Systems 33 (NeurIPS 2020)",
+      "year": 2020,
+      "arxiv": "2010.04917",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2010.04917",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "grasp",
+    "name": "GRaSP",
+    "full_name": "Greedy Relaxations of the Sparsest Permutation algorithm",
+    "family": "permutation-based",
+    "data_regime": "iid",
+    "output": "CPDAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "weaker-than-faithfulness conditions depending on relaxation depth"
+    ],
+    "year": 2022,
+    "paper": {
+      "title": "Greedy Relaxations of the Sparsest Permutation Algorithm",
+      "authors": "Wai-Yin Lam, Bryan Andrews, Joseph Ramsey",
+      "venue": "Proceedings of the 38th Conference on Uncertainty in Artificial Intelligence (UAI 2022), PMLR vol. 180",
+      "year": 2022,
+      "arxiv": "2206.05421",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2206.05421",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Extends the Sparsest Permutation (SP) algorithm with a 'tuck' operation for tractable greedy search."
+  },
+  {
+    "id": "ica-lingam",
+    "name": "ICA-LiNGAM",
+    "full_name": "Linear Non-Gaussian Acyclic Model (ICA-based)",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "linearity",
+      "non-Gaussian noise",
+      "acyclicity"
+    ],
+    "year": 2006,
+    "paper": {
+      "title": "A Linear Non-Gaussian Acyclic Model for Causal Discovery",
+      "authors": "Shohei Shimizu, Patrik O. Hoyer, Aapo Hyvarinen, Antti Kerminen",
+      "venue": "Journal of Machine Learning Research 7, 2003-2030",
+      "year": 2006,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://jmlr.org/papers/v7/shimizu06a.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "directlingam",
+      "var-lingam",
+      "ling-d"
+    ],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "The original LiNGAM algorithm, uses FastICA to estimate a mixing matrix and infer causal order; superseded in practice by DirectLiNGAM."
+  },
+  {
+    "id": "images",
+    "name": "IMaGES",
+    "full_name": "Independent Multiple-sample Greedy Equivalence Search",
+    "family": "score-based",
+    "data_regime": "heterogeneous",
+    "output": "CPDAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "shared causal structure across multiple datasets/subjects with dataset-specific parameters"
+    ],
+    "year": 2010,
+    "paper": {
+      "title": "Six problems for causal inference from fMRI",
+      "authors": "Joseph D. Ramsey, Stephen Jose Hanson, Catherine Hanson, Yaroslav O. Halchenko, Russell A. Poldrack, Clark Glymour",
+      "venue": "NeuroImage 49(2), 1545-1558",
+      "year": 2010,
+      "arxiv": null,
+      "doi": "10.1016/j.neuroimage.2009.08.065",
+      "url": "https://dblp.org/rec/journals/neuroimage/RamseyHHHPG10.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "ScienceDirect publisher page returned HTTP 403 to automated fetch; DBLP record used as verified URL instead. IMaGES applies a GES-style score summed over multiple datasets assumed to share structure."
+  },
+  {
+    "id": "ling-d",
+    "name": "LiNG-D",
+    "full_name": "Linear Non-Gaussian discovery for cyclic models (ICA LingD)",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "SEM (possibly cyclic), equivalence class",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "linearity",
+      "non-Gaussian noise",
+      "allows cycles (no acyclicity assumption)"
+    ],
+    "year": 2008,
+    "paper": {
+      "title": "Discovering Cyclic Causal Models by Independent Components Analysis",
+      "authors": "Gustavo Lacerda, Peter L. Spirtes, Joseph Ramsey, Patrik O. Hoyer",
+      "venue": "Proceedings of the 24th Conference on Uncertainty in Artificial Intelligence (UAI 2008)",
+      "year": 2008,
+      "arxiv": "1206.3273",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1206.3273",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Listed in Tetrad as 'ICA LingD'; generalizes LiNGAM to allow feedback (cyclic) structural equation models."
+  },
+  {
+    "id": "pc",
+    "name": "PC",
+    "full_name": "Peter-Clark algorithm",
+    "family": "constraint-based",
+    "data_regime": "iid",
+    "output": "CPDAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "acyclicity"
+    ],
+    "year": 1991,
+    "paper": {
+      "title": "An Algorithm for Fast Recovery of Sparse Causal Graphs",
+      "authors": "Peter Spirtes, Clark Glymour",
+      "venue": "Social Science Computer Review 9(1)",
+      "year": 1991,
+      "arxiv": null,
+      "doi": "10.1177/089443939100900106",
+      "url": "https://journals.sagepub.com/doi/10.1177/089443939100900106",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "fci",
+      "pc-stable",
+      "cpc",
+      "pc-max"
+    ],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Publisher page returns 200 but article is paywalled; no free PDF located during library-list pass."
+  },
+  {
+    "id": "pc-max",
+    "name": "PC-Max",
+    "full_name": "PC with Maximum-p-value Collider Orientation",
+    "family": "constraint-based",
+    "data_regime": "iid",
+    "output": "CPDAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "acyclicity"
+    ],
+    "year": 2016,
+    "paper": {
+      "title": "Improving Accuracy and Scalability of the PC Algorithm by Maximizing P-value",
+      "authors": "Joseph Ramsey",
+      "venue": "arXiv preprint",
+      "year": 2016,
+      "arxiv": "1610.00378",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1610.00378",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Same adjacency search as PC; differs only in the collider-orientation rule (chooses the separating set that maximizes p-value instead of CPC's voting rule)."
+  },
+  {
+    "id": "rfci",
+    "name": "RFCI",
+    "full_name": "Really Fast Causal Inference",
+    "family": "constraint-based",
+    "data_regime": "iid",
+    "output": "PAG",
+    "handles_latent": true,
+    "key_assumptions": [
+      "faithfulness",
+      "acyclicity",
+      "no assumption of causal sufficiency"
+    ],
+    "year": 2012,
+    "paper": {
+      "title": "Learning high-dimensional directed acyclic graphs with latent and selection variables",
+      "authors": "Diego Colombo, Marloes H. Maathuis, Markus Kalisch, Thomas S. Richardson",
+      "venue": "The Annals of Statistics 40(1), 294-321",
+      "year": 2012,
+      "arxiv": "1104.5617",
+      "doi": "10.1214/11-AOS940",
+      "url": "https://arxiv.org/abs/1104.5617",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Skips some adjacency checks relative to FCI in exchange for speed; output is a slightly less informative PAG-like object but asymptotically correct causal information."
+  },
+  {
+    "id": "sp",
+    "name": "SP",
+    "full_name": "Sparsest Permutation",
+    "family": "permutation-based",
+    "data_regime": "iid",
+    "output": "DAG / CPDAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "restricted faithfulness (strictly weaker than full faithfulness)"
+    ],
+    "year": 2018,
+    "paper": {
+      "title": "Learning directed acyclic graph models based on sparsest permutations",
+      "authors": "Garvesh Raskutti, Caroline Uhler",
+      "venue": "Stat 7(1), e183",
+      "year": 2018,
+      "arxiv": "1307.0366",
+      "doi": "10.1002/sta4.183",
+      "url": "https://arxiv.org/abs/1307.0366",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "grasp",
+      "boss"
+    ],
+    "sources": [
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+    ],
+    "notes": "Exhaustive over permutations in the worst case; GRaSP and BOSS are practical relaxations."
+  }
+]
