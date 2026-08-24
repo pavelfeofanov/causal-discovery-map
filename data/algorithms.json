@@ -97,6 +97,68 @@
     "notes": "Restricts the GES search neighborhood using a preliminary skeleton (e.g. from PC) to gain high-dimensional consistency guarantees; available via pcalg's ges()/gies() adaptive-restriction options."
   },
   {
+    "id": "astar-bn",
+    "name": "A* search (exact BN structure learning)",
+    "full_name": "Learning Optimal Bayesian Networks Using A* Search",
+    "family": "score-based",
+    "data_regime": "iid",
+    "output": "DAG (globally score-optimal)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "decomposable score",
+      "admissible heuristic for A*",
+      "exponential worst-case time/space"
+    ],
+    "year": 2011,
+    "paper": {
+      "title": "Learning Optimal Bayesian Networks Using A* Search",
+      "authors": "Changhe Yuan, Brandon Malone, Xiaojian Wu",
+      "venue": "Proceedings of the 22nd International Joint Conference on Artificial Intelligence (IJCAI 2011)",
+      "year": 2011,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://www.ijcai.org/Proceedings/11/Papers/364.pdf",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://www.ijcai.org/Proceedings/11/Papers/364.pdf"
+    ],
+    "notes": "Frames exact BN structure learning as a shortest-path problem and applies A* with an admissible heuristic; complements the dynamic-programming exact-search approach of Silander & Myllymaki."
+  },
+  {
+    "id": "avici",
+    "name": "AVICI",
+    "full_name": "Amortized Variational Inference for Causal discovery",
+    "family": "foundation-model",
+    "data_regime": "mixed",
+    "output": "posterior over causal graphs, amortized across datasets",
+    "handles_latent": false,
+    "key_assumptions": [
+      "a simulator/prior over data-generating processes is available to train the amortized model",
+      "test-time data assumed drawn from a distribution compatible with the training simulator"
+    ],
+    "year": 2022,
+    "paper": {
+      "title": "Amortized Inference for Causal Structure Learning",
+      "authors": "Lars Lorch, Scott Sussex, Jonas Rothfuss, Andreas Krause, Bernhard Scholkopf",
+      "venue": "Advances in Neural Information Processing Systems 35 (NeurIPS 2022)",
+      "year": 2022,
+      "arxiv": "2205.12934",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2205.12934",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://arxiv.org/abs/2205.12934"
+    ],
+    "notes": "Trains a variational-inference model on simulator-generated data to directly predict causal structure at test time from observational or interventional data, without per-dataset search."
+  },
+  {
     "id": "boss",
     "name": "BOSS",
     "full_name": "Best Order Score Search",
@@ -383,6 +445,36 @@
     "notes": "Called 'Conservative Collider Orientation' in the Tetrad manual index."
   },
   {
+    "id": "csiva",
+    "name": "CSIvA",
+    "full_name": "Causal Structure Induction via Attention",
+    "family": "foundation-model",
+    "data_regime": "mixed",
+    "output": "predicted causal graph, amortized across datasets",
+    "handles_latent": false,
+    "key_assumptions": [
+      "supervised training on a distribution of synthetic graphs/datasets",
+      "the mapping from data to graph structure is learnable by a neural (attention-based) architecture"
+    ],
+    "year": 2022,
+    "paper": {
+      "title": "Learning to Induce Causal Structure",
+      "authors": "Nan Rosemary Ke, Silvia Chiappa, Jane Wang, Anirudh Goyal, Jorg Bornschein, Melanie Rey, Theophane Weber, Matthew Botvinick, Michael Curtis Mozer, Danilo Jimenez Rezende",
+      "venue": "International Conference on Learning Representations (ICLR 2023)",
+      "year": 2022,
+      "arxiv": "2204.04875",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2204.04875",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://arxiv.org/abs/2204.04875"
+    ],
+    "notes": "Treats causal graph inference as a supervised sequence/set prediction problem, learning the observational+interventional-data-to-graph mapping end to end via an attention-based network trained on synthetic graphs."
+  },
+  {
     "id": "dag-gnn",
     "name": "DAG-GNN",
     "full_name": "DAG Structure Learning with Graph Neural Networks",
@@ -444,6 +536,37 @@
     "notes": "Proposes a log-determinant acyclicity characterization over M-matrices as an alternative to the NOTEARS trace-exponential constraint."
   },
   {
+    "id": "dcdi",
+    "name": "DCDI",
+    "full_name": "Differentiable Causal Discovery from Interventional data",
+    "family": "interventional",
+    "data_regime": "interventional",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "continuous optimization with a smooth acyclicity constraint",
+      "known or unknown intervention targets (variants DCDI-G / DCDI-DSF)"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "Differentiable Causal Discovery from Interventional Data",
+      "authors": "Philippe Brouillard, Sebastien Lachapelle, Alexandre Lacoste, Simon Lacoste-Julien, Alexandre Drouin",
+      "venue": "Advances in Neural Information Processing Systems 33 (NeurIPS 2020)",
+      "year": 2020,
+      "arxiv": "2007.01754",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2007.01754",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://arxiv.org/abs/2007.01754"
+    ],
+    "notes": "Reformulates DAG learning as continuous optimization (augmented Lagrangian on a NOTEARS-style acyclicity constraint) using neural network structural equations, leveraging interventional data for identifiability."
+  },
+  {
     "id": "directlingam",
     "name": "DirectLiNGAM",
     "full_name": "Direct Method for Learning a Linear Non-Gaussian Structural Equation Model",
@@ -477,6 +600,69 @@
       "https://github.com/cdt15/lingam"
     ],
     "notes": "Non-iterative alternative to the original ICA-based LiNGAM, using repeated regression and independence testing to find the causal order directly."
+  },
+  {
+    "id": "dynotears",
+    "name": "DYNOTEARS",
+    "full_name": "DYNOTEARS: Structure Learning from Time-Series Data",
+    "family": "continuous-optimization",
+    "data_regime": "time-series",
+    "output": "dynamic Bayesian network (intra-slice + inter-slice weighted DAG)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "linear SEM per time slice",
+      "stationarity",
+      "smooth acyclicity constraint on the intra-slice graph"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "DYNOTEARS: Structure Learning from Time-Series Data",
+      "authors": "Roxana Pamfil, Nisara Sriwattanaworachai, Shaan Desai, Philip Pilgerstorfer, Paul Beaumont, Konstantinos Georgatzis, Bryon Aragam",
+      "venue": "Proceedings of the 23rd International Conference on Artificial Intelligence and Statistics (AISTATS 2020), PMLR vol. 108",
+      "year": 2020,
+      "arxiv": "2002.00498",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2002.00498",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://arxiv.org/abs/2002.00498"
+    ],
+    "notes": "Extends NOTEARS to dynamic Bayesian networks, jointly estimating contemporaneous and time-lagged edges."
+  },
+  {
+    "id": "enco",
+    "name": "ENCO",
+    "full_name": "Efficient Neural Causal Discovery without Acyclicity Constraints",
+    "family": "interventional",
+    "data_regime": "interventional",
+    "output": "DAG",
+    "handles_latent": true,
+    "key_assumptions": [
+      "independent edge-likelihood optimization with separate orientation parameters",
+      "interventional data available for at least a subset of variables",
+      "convergence guarantees under stated mild conditions, without an explicit acyclicity penalty"
+    ],
+    "year": 2021,
+    "paper": {
+      "title": "Efficient Neural Causal Discovery without Acyclicity Constraints",
+      "authors": "Phillip Lippe, Taco Cohen, Efstratios Gavves",
+      "venue": "International Conference on Learning Representations (ICLR 2022)",
+      "year": 2021,
+      "arxiv": "2107.10483",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2107.10483",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://arxiv.org/abs/2107.10483"
+    ],
+    "notes": "Scales to graphs with hundreds of nodes; handles deterministic variables and latent confounders without imposing a differentiable acyclicity constraint on the score."
   },
   {
     "id": "exact-search-dp",
@@ -644,6 +830,37 @@
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
     ],
     "notes": "Publisher page (Springer) and PMC copy both blocked automated fetch (login wall / CAPTCHA); metadata cross-checked via Wikidata record Q54868801, PMID 28393106, PMCID PMC5380925."
+  },
+  {
+    "id": "fip",
+    "name": "FiP",
+    "full_name": "Fixed-Point approach for causal generative modeling",
+    "family": "foundation-model",
+    "data_regime": "mixed",
+    "output": "structural causal model (topological order + functional mechanisms), amortized",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "SCM reformulated as a fixed-point problem over causally ordered variables",
+      "amortized/zero-shot topological-order inference trained on generated data"
+    ],
+    "year": 2024,
+    "paper": {
+      "title": "FiP: a Fixed-Point Approach for Causal Generative Modeling",
+      "authors": "Meyer Scetbon, Joel Jennings, Agrin Hilmkil, Cheng Zhang, Chao Ma",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv": "2404.06969",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2404.06969",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://arxiv.org/abs/2404.06969"
+    ],
+    "notes": "Avoids instantiating an explicit DAG by formulating the SCM as a fixed-point problem on causally-ordered variables, with an attention architecture and amortized (zero-shot) topological-order inference; representative of the 2024-2026 foundation-model line for causal discovery."
   },
   {
     "id": "fofc",
@@ -1166,6 +1383,39 @@
     "notes": "ScienceDirect publisher page not directly fetchable by automated tooling; an author's own hosted copy (J. Mooij's page) was used as the verified URL instead. Not part of the LiNGAM family per se but referenced from the same Shimizu-lab causal-discovery method survey that documents the lingam package."
   },
   {
+    "id": "igsp",
+    "name": "IGSP",
+    "full_name": "Interventional Greedy Sparsest Permutation",
+    "family": "interventional",
+    "data_regime": "interventional",
+    "output": "interventional Markov equivalence class / DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "faithfulness (restricted, permutation-based)",
+      "known intervention targets",
+      "combines observational and interventional data"
+    ],
+    "year": 2017,
+    "paper": {
+      "title": "Permutation-based Causal Inference Algorithms with Interventions",
+      "authors": "Yuhao Wang, Liam Solus, Karren Dai Yang, Caroline Uhler",
+      "venue": "Advances in Neural Information Processing Systems 30 (NIPS 2017)",
+      "year": 2017,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://papers.neurips.cc/paper/7164-permutation-based-causal-inference-algorithms-with-interventions",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "ut-igsp"
+    ],
+    "sources": [
+      "https://papers.neurips.cc/paper/7164-permutation-based-causal-inference-algorithms-with-interventions"
+    ],
+    "notes": "Same paper also introduces UT-IGSP (Unknown-Target IGSP), which relaxes the requirement of knowing which variables were intervened on; UT-IGSP recorded as a successor rather than a separate entry since it comes from this same publication."
+  },
+  {
     "id": "images",
     "name": "IMaGES",
     "full_name": "Independent Multiple-sample Greedy Equivalence Search",
@@ -1195,6 +1445,37 @@
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
     ],
     "notes": "ScienceDirect publisher page returned HTTP 403 to automated fetch; DBLP record used as verified URL instead. IMaGES applies a GES-style score summed over multiple datasets assumed to share structure."
+  },
+  {
+    "id": "jci",
+    "name": "JCI",
+    "full_name": "Joint Causal Inference",
+    "family": "interventional",
+    "data_regime": "heterogeneous",
+    "output": "causal graph augmented with context/regime nodes",
+    "handles_latent": true,
+    "key_assumptions": [
+      "faithfulness",
+      "context/intervention variables can be encoded as extra nodes with background-knowledge restrictions",
+      "no specific parametric form assumed (framework, not a single test)"
+    ],
+    "year": 2016,
+    "paper": {
+      "title": "Joint Causal Inference from Multiple Contexts",
+      "authors": "Joris M. Mooij, Sara Magliacane, Tom Claassen",
+      "venue": "Journal of Machine Learning Research 21(99), 1-108 (arXiv preprint 2016)",
+      "year": 2016,
+      "arxiv": "1611.10351",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1611.10351",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://arxiv.org/abs/1611.10351"
+    ],
+    "notes": "A modeling framework (encode context/intervention indicators as additional 'context' nodes with appropriate background-knowledge constraints) rather than a single fixed algorithm; can be instantiated with FCI-style or score-based search."
   },
   {
     "id": "jpcmci-plus",
@@ -1778,6 +2059,37 @@
     "notes": "Skips some adjacency checks relative to FCI in exchange for speed; output is a slightly less informative PAG-like object but asymptotically correct causal information."
   },
   {
+    "id": "rhino",
+    "name": "Rhino",
+    "full_name": "Deep Causal Temporal Relationship Learning with History-dependent Noise",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "time-series causal graph (instantaneous + lagged) with a generative noise model",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "nonlinear structural relations with history-dependent (non-stationary) noise",
+      "structural identifiability under stated conditions"
+    ],
+    "year": 2022,
+    "paper": {
+      "title": "Rhino: Deep Causal Temporal Relationship Learning With History-dependent Noise",
+      "authors": "Wenbo Gong, Joel Jennings, Cheng Zhang, Nick Pawlowski",
+      "venue": "International Conference on Learning Representations (ICLR 2023)",
+      "year": 2022,
+      "arxiv": "2210.14706",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2210.14706",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://arxiv.org/abs/2210.14706"
+    ],
+    "notes": "Combines a VAR-style structural backbone with deep/variational components to model nonlinear instantaneous effects and noise whose distribution depends on history."
+  },
+  {
     "id": "rl-bic",
     "name": "RL-BIC",
     "full_name": "Causal Discovery with Reinforcement Learning",
@@ -1906,6 +2218,38 @@
     "notes": "Exhaustive over permutations in the worst case; GRaSP and BOSS are practical relaxations."
   },
   {
+    "id": "svar-fci",
+    "name": "SVAR-FCI",
+    "full_name": "Structural Vector Autoregressive FCI",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "time-series PAG",
+    "handles_latent": true,
+    "key_assumptions": [
+      "faithfulness",
+      "stationarity",
+      "structural VAR representation",
+      "no assumption of causal sufficiency"
+    ],
+    "year": 2018,
+    "paper": {
+      "title": "Causal Structure Learning from Multivariate Time Series in Settings with Unmeasured Confounding",
+      "authors": "Daniel Malinsky, Peter Spirtes",
+      "venue": "Proceedings of the 2018 ACM SIGKDD Workshop on Causal Discovery, PMLR vol. 92",
+      "year": 2018,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v92/malinsky18a.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://proceedings.mlr.press/v92/malinsky18a.html"
+    ],
+    "notes": "Constraint-based/hybrid algorithm for structural VAR time-series causal discovery allowing arbitrary unmeasured confounding processes."
+  },
+  {
     "id": "tabu",
     "name": "Tabu Search (BN structure learning)",
     "full_name": "Tabu-search greedy structure learning for Bayesian networks",
@@ -1934,6 +2278,39 @@
       "https://www.bnlearn.com/documentation/man/structure.learning.html"
     ],
     "notes": "Tabu search is a general local-search metaheuristic (Glover, 1989) applied to the same score-and-search BN structure learning setting as hill-climbing, allowing temporarily score-worsening moves to escape local optima; bnlearn's tabu() adds a tabu list on top of the same hc() move set. No single dedicated 'tabu for BNs' paper was located distinct from the generic hill-climbing/score-search literature."
+  },
+  {
+    "id": "tsfci",
+    "name": "tsFCI",
+    "full_name": "Time-series FCI",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "time-series PAG",
+    "handles_latent": true,
+    "key_assumptions": [
+      "faithfulness",
+      "causal stationarity (same causal relations across time steps)",
+      "no assumption of causal sufficiency"
+    ],
+    "year": 2010,
+    "paper": {
+      "title": "On Causal Discovery from Time Series Data using FCI",
+      "authors": "Doris Entner, Patrik O. Hoyer",
+      "venue": "Proceedings of the 5th European Workshop on Probabilistic Graphical Models (PGM 2010)",
+      "year": 2010,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://sites.google.com/site/dorisentner/publications/tsfci",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "svar-fci"
+    ],
+    "sources": [
+      "https://sites.google.com/site/dorisentner/publications/tsfci"
+    ],
+    "notes": "Adapts FCI to stationary time series by applying default temporal-precedence orientations to lagged edges while still allowing latent confounding."
   },
   {
     "id": "ttpm",
