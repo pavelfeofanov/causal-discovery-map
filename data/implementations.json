@@ -9214,5 +9214,1381 @@
     ],
     "last_release": null,
     "notes": "Проверены: cdt/causality/graph/* (CAM, CCDr, CGNN, GES, GIES, LiNGAM, PC, SAM, SAMv1, bnlearn.py -> GS/IAMB/Fast_IAMB/Inter_IAMB/MMPC), cdt/causality/pairwise/* (ANM, Bivariate_fit, CDS, GNN, IGCI, Jarfo, NCC, RCC, RECI), cdt/timeseries/graph/VARLiNGAM.py и cdt/timeseries/pairwise (пусто). Метод отсутствует в CDT. (Примечание: CCDr — R-пакет sparsebn 'Concave penalized Coordinate Descent for sparse DAGs' — это не то же самое, что каталожный CCD/Richardson Cyclic Causal Discovery, поэтому не засчитан как совпадение; CGNN/SAM/Bivariate_fit/CDS/GNN/Jarfo/NCC/RCC/RECI/CCDr/Fast_IAMB/Inter_IAMB/MMPC — дополнительные методы CDT, не входящие в каталог 78/86 отдельными записями, см. итоговый отчёт.)"
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "DoWhy",
+    "kind": "library",
+    "entrypoint": "dowhy.graph_learners.GES",
+    "url": "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners/ges.py",
+    "docs_url": "https://www.pywhy.org/dowhy/v0.14/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners/ges.py",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners/__init__.py"
+    ],
+    "last_release": "2025-11-08",
+    "notes": "DoWhy (py-why/dowhy), модуль gcm + graph_learners: версия 0.14 (PyPI, verified via pypi.org/pypi/dowhy/json, release date совпадает с GitHub Releases API — 2025-11-08, расхождений нет). Последний содержательный (не бот) коммит: 2026-08-22 (Imran Ahamed, 'Fix gcm Shapley least-squares estimation on scikit-learn 1.9'); отфильтрованы dependabot[bot] коммиты (bump actions/*). Отдельно отмечены автоматические PR от github-actions[bot] с реальными правками кода ('[Repo Assist] fix(cit): ...', 'perf(gcm): vectorise inner loops...') — они пограничны между ботом и содержательной активностью, в качестве консервативной оценки не засчитаны как последний человеческий коммит. ВАЖНО: dowhy.gcm (Graphical Causal Models) — это модуль для оценки эффектов, атрибуции аномалий и root-cause анализа НА ИЗВЕСТНОМ графе; он не содержит алгоритмов структурного обучения (causal discovery) вообще. Discovery-функциональность целиком вынесена в отдельный, гораздо более скромный модуль dowhy.graph_learners, который представляет собой универсальные тонкие фабрики-обёртки: graph_learners.CDT делегирует в уже установленный пакет CDT (причём метод CDT выбирается пользователем по имени класса), graph_learners.LINGAM аналогично делегирует в уже установленный пакет `lingam` (cdt15/lingam) по имени класса, а graph_learners.GES делегирует в отдельный сторонний PyPI-пакет `ges` (не связан с CDT/causal-learn/gcastle). Поскольку CDT.py и LINGAM.py — это generic pass-through без жёстко прописанного алгоритма (могут дернуть любой класс целевой библиотеки по строковому имени), они не создают самостоятельного покрытия сверх того, что уже учтено в сплошных проходах по CDT и lingam — отдельные положительные записи по каждому такому алгоритму здесь не заводятся во избежание задвоения; учтён только прямой, специфичный для DoWhy случай — GES через сторонний пакет `ges`. Не хватает до 3: generic factory-обёртка над сторонним пакетом `ges` (https://pypi.org/project/ges/), а не собственная реализация DoWhy; требует отдельной установки этого стороннего пакета; нет посвящённого теста/примера именно для этой обёртки в репозитории dowhy."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "DoWhy",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/dowhy/blob/main/dowhy/gcm",
+      "https://github.com/py-why/dowhy/blob/main/dowhy/graph_learners"
+    ],
+    "last_release": null,
+    "notes": "Проверены: dowhy/gcm/* (полностью — оценка эффектов/атрибуция/аномалии на известном графе, без discovery-алгоритмов) и dowhy/graph_learners/* (cdt.py, ges.py, lingam.py — generic pass-through фабрики, см. заметку в первой записи по DoWhy). Собственных, специфичных для DoWhy реализаций каких-либо discovery-алгоритмов не найдено."
   }
 ]
