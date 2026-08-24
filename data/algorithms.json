@@ -2504,5 +2504,37 @@
       "https://github.com/cdt15/lingam"
     ],
     "notes": "Publisher (ScienceDirect/Neurocomputing) page not fetched directly; citation cross-checked via the lingam package's own documentation page, which reproduces the exact reference."
+  },
+  {
+    "id": "dges",
+    "name": "DGES",
+    "full_name": "Determinism-aware Greedy Equivalence Search",
+    "family": "score-based",
+    "data_regime": "iid",
+    "output": "CPDAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "allows deterministic (zero-noise) relations among a subset of variables, unlike standard GES",
+      "faithfulness (relaxed for deterministic clusters)"
+    ],
+    "year": 2024,
+    "paper": {
+      "title": "On Causal Discovery in the Presence of Deterministic Relations",
+      "authors": "Loka Li, Haoyue Dai, Hanin Al Ghothani, Biwei Huang, Jiji Zhang, Shahar Harel, Isaac Bentwich, Guangyi Chen, Kun Zhang",
+      "venue": "Advances in Neural Information Processing Systems 37 (NeurIPS 2024)",
+      "year": 2024,
+      "arxiv": null,
+      "doi": "10.52202/079017-4161",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ec52572b9e16b91edff5dc70e2642240-Abstract-Conference.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased/DGES.py",
+      "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ec52572b9e16b91edff5dc70e2642240-Abstract-Conference.html"
+    ],
+    "notes": "Stage-2 gap-fill: found implemented in causal-learn (causallearn/search/ScoreBased/DGES.py) during the library sweep but was missing from the stage-1 catalog. Added retroactively; PDF not yet downloaded (pdf: null)."
   }
 ]

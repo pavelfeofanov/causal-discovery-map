@@ -1,1 +1,1229 @@
-[]
+[
+  {
+    "algorithm_id": "anm",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.FCMBased.ANM.ANM.ANM",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/ANM/ANM.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/anm.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/ANM/ANM.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestANM.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/anm.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Проверен полный список директорий causallearn/search (ConstraintBased, FCMBased, Granger, HiddenCausal, PermutationBased, ScoreBased) — ARACNE (mutual-information сеть) отсутствует."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "Проверена директория ScoreBased (CALM, DGES, ExactSearch, GES) — ARGES (adaptively restricted GES) отсутствует."
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.ScoreBased.ExactSearch.bic_exact_search(search_method='astar')",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased/ExactSearch.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Score-based causal discovery methods/ExactSearch.html",
+    "language": "python",
+    "level": 2,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased/ExactSearch.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestExactSearch.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Score-based causal discovery methods/ExactSearch.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "Не хватает до 3: A* — не отдельная точка входа, а значение параметра search_method='astar' общей функции bic_exact_search, разделяемой с DP-поиском (exact-search-dp); отдельного документированного класса/примера именно для A* нет."
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Просмотрены все директории search/*, amortized/foundation-model методов (AVICI) нет — causal-learn не включает предобученные модели."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.PermutationBased.BOSS.boss",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/PermutationBased/BOSS.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Permutation-based causal discovery methods/BOSS.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/PermutationBased/BOSS.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestBOSS.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Permutation-based causal discovery methods/BOSS.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/HiddenCausal"
+    ],
+    "last_release": null,
+    "notes": "Директория HiddenCausal содержит только GIN и RLCD; Build Pure Clusters (BPC) отсутствует."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased"
+    ],
+    "last_release": null,
+    "notes": "В FCMBased есть ANM, PNL и lingam/CAMUV (вариант для скрытых переменных), но базового CAM (Causal Additive Model, Bühlmann et al.) нет."
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.FCMBased.lingam.CAMUV.execute",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam/CAMUV.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/lingam.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam/CAMUV.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestCAMUV.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/lingam.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased"
+    ],
+    "last_release": null,
+    "notes": "ConstraintBased содержит только PC, FCI, CDNOD — Cyclic Causal Discovery (CCD) отсутствует."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.ConstraintBased.CDNOD.cdnod",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/CDNOD.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Constraint-based causal discovery methods/CDNOD.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/CDNOD.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestCDNOD.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Constraint-based causal discovery methods/CDNOD.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "Chow-Liu tree отсутствует в ScoreBased (CALM, DGES, ExactSearch, GES)."
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "CORL (RL-based ordering) отсутствует; RL-методы в causal-learn не представлены."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/PC.py"
+    ],
+    "last_release": null,
+    "notes": "Открыт исходник PC.py: параметр uc_rule принимает только 0 (uc_sepset), 1 (maxP → pc-max), 2 (definiteMaxP); отдельного консервативного правила (CPC) нет."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Foundation-model методы (CSIvA) в causal-learn отсутствуют."
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "Continuous-optimization методы в causal-learn ограничены CALM; DAG-GNN отсутствует."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "DAGMA отсутствует в ScoreBased."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Интервенционные continuous-optimization методы (DCDI) отсутствуют."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.FCMBased.lingam.direct_lingam.DirectLiNGAM",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam/direct_lingam.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/lingam.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam/direct_lingam.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestDirectLiNGAM.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/lingam.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "DYNOTEARS (time-series continuous-optimization) отсутствует."
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Интервенционный метод ENCO отсутствует."
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.ScoreBased.ExactSearch.bic_exact_search(search_method='dp')",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased/ExactSearch.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Score-based causal discovery methods/ExactSearch.html",
+    "language": "python",
+    "level": 2,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased/ExactSearch.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestExactSearch.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Score-based causal discovery methods/ExactSearch.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "Не хватает до 3: DP — значение параметра search_method='dp' общей функции bic_exact_search, разделяемой с A* (astar-bn); нет отдельной документированной точки входа именно для DP-варианта."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Time-series метод FASK отсутствует (это метод py-tetrad/Tetrad)."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.ConstraintBased.FCI.fci",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/FCI.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Constraint-based causal discovery methods/FCI.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/FCI.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestFCI.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Constraint-based causal discovery methods/FCI.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/FCI.py"
+    ],
+    "last_release": null,
+    "notes": "Открыт FCI.py — реализован только базовый FCI, оптимизация FCI+ (ограничение размера conditioning set) не реализована отдельно."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "FGES — метод Tetrad/py-tetrad; в causal-learn есть только GES (не fast/parallel вариант)."
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Foundation-model метод FiP отсутствует."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/HiddenCausal"
+    ],
+    "last_release": null,
+    "notes": "Find One Factor Clusters отсутствует в HiddenCausal (только GIN, RLCD)."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/HiddenCausal"
+    ],
+    "last_release": null,
+    "notes": "Find Two Factor Clusters отсутствует в HiddenCausal."
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "GAE-based метод отсутствует."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.ScoreBased.GES.ges",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased/GES.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Score-based causal discovery methods/GES.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased/GES.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestGES.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Score-based causal discovery methods/GES.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased"
+    ],
+    "last_release": null,
+    "notes": "GFCI (GES+FCI гибрид) — метод Tetrad/py-tetrad, в causal-learn отсутствует."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Интервенционный GIES отсутствует."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.HiddenCausal.GIN.GIN.GIN",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/HiddenCausal/GIN/GIN.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Hidden causal representation learning/gin.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/HiddenCausal/GIN/GIN.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestGIN.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Hidden causal representation learning/gin.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "GOLEM отсутствует."
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "GraN-DAG отсутствует."
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.Granger.Granger.Granger",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/Granger/Granger.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Granger causality/LinearGranger.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/Granger/Granger.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestGranger.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Granger causality/LinearGranger.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.PermutationBased.GRaSP.grasp",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/PermutationBased/GRaSP.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Permutation-based causal discovery methods/GRaSP.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/PermutationBased/GRaSP.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestGRaSP.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Permutation-based causal discovery methods/GRaSP.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased"
+    ],
+    "last_release": null,
+    "notes": "Grow-Shrink markov-blanket метод отсутствует как публичная точка входа (используется built-in IAMB, не Grow-Shrink)."
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "Generic hill-climbing BN structure search отсутствует; GES — greedy equivalence search, алгоритмически иной."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.utils.MarkovNetwork.iamb.iamb_markov_network",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/utils/MarkovNetwork/iamb.py",
+    "docs_url": null,
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/utils/MarkovNetwork/iamb.py"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "Не хватает до 3: IAMB присутствует только как внутренняя утилита для оценки Markov-сети внутри CALM (causallearn.utils.MarkovNetwork.iamb), не документирован, нет отдельного теста, не экспонирован как публичный причинный метод верхнего уровня."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.FCMBased.lingam.ica_lingam.ICALiNGAM",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam/ica_lingam.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/lingam.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam/ica_lingam.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestICALiNGAM.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/lingam.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased"
+    ],
+    "last_release": null,
+    "notes": "IGCI (information-geometric causal inference, bivariate) отсутствует в FCMBased (только ANM, PNL, lingam)."
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Интервенционный IGSP отсутствует."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "IMaGES (multi-dataset GES) отсутствует; ScoreBased не содержит multi-dataset вариантов GES."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Joint Causal Inference (JCI) framework отсутствует."
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "J-PCMCI+ — метод tigramite, в causal-learn отсутствует."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/HiddenCausal"
+    ],
+    "last_release": null,
+    "notes": "Latent hierarchical structure discovery через rank-constraints отсутствует (HiddenCausal содержит только GIN, RLCD)."
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased"
+    ],
+    "last_release": null,
+    "notes": "LiM (linear mixed data model) отсутствует в FCMBased."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam"
+    ],
+    "last_release": null,
+    "notes": "Просмотрен список файлов lingam/: CAMUV, base, bootstrap, bottom_up_parce_lingam, causal_effect, direct_lingam, hsic(2), ica_lingam, longitudinal_lingam, multi_group_direct_lingam, rcd, var_lingam, varma_lingam — LiNG-D отсутствует."
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "LPCMCI — метод tigramite, отсутствует."
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "MCSL (masked conditional score learning) отсутствует."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "MMHC (гибрид) отсутствует."
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "NOTEARS отсутствует (это gCastle/оригинальный репозиторий Zheng et al.)."
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "NOTEARS-MLP отсутствует."
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "NOTEARS-Sob отсутствует."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.ConstraintBased.PC.pc",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/PC.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Constraint-based causal discovery methods/PC.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/PC.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestPC.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Constraint-based causal discovery methods/PC.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.ConstraintBased.PC.pc(uc_rule=1)",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/PC.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Constraint-based causal discovery methods/PC.html",
+    "language": "python",
+    "level": 2,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/PC.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestPC.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Constraint-based causal discovery methods/PC.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "Не хватает до 3: PC-Max доступен только как значение параметра uc_rule=1 ('maxP') общей функции pc(), без отдельного имени/точки входа и без отдельного примера в документации именно для max-версии."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.ConstraintBased.PC.pc(stable=True)",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/PC.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Constraint-based causal discovery methods/PC.html",
+    "language": "python",
+    "level": 2,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/PC.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestPC.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Constraint-based causal discovery methods/PC.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "Не хватает до 3: стабилизированный skeleton discovery включён через булев параметр stable=True (используется по умолчанию) внутри pc(), а не как отдельная документированная точка входа pc_stable()."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "PCMCI — метод tigramite, отсутствует в causal-learn."
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "PCMCI+ отсутствует в causal-learn."
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.FCMBased.PNL.PNL.PNL",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/PNL/PNL.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/pnl.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/PNL/PNL.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestPNL.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/pnl.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.FCMBased.lingam.rcd.RCD",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam/rcd.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/lingam.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam/rcd.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestRCD.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/lingam.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased"
+    ],
+    "last_release": null,
+    "notes": "RESIT (regression with subsequent independence test) отсутствует в FCMBased (ANM, PNL, lingam only)."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased"
+    ],
+    "last_release": null,
+    "notes": "RFCI (Really Fast CI) отсутствует; ConstraintBased содержит только PC, FCI, CDNOD."
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "Rhino (deep generative time-series) отсутствует."
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "RL-BIC отсутствует."
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.HiddenCausal.RLCD.RLCD_alg.RLCD",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/HiddenCausal/RLCD/RLCD_alg.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Hidden causal representation learning/rlcd.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/HiddenCausal/RLCD/RLCD_alg.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestRLCD.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Hidden causal representation learning/rlcd.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI. RLCD добавлен 2026-05-15 и активно дорабатывался вплоть до последнего релиза (PR #268, 2026-07-11)."
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "RPCMCI (regime-PCMCI) отсутствует."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "SEA (foundation-model) отсутствует."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/PermutationBased"
+    ],
+    "last_release": null,
+    "notes": "Просмотрена директория PermutationBased: только GRaSP, BOSS и внутренний gst.py; чистый Sparsest Permutation (SP) как отдельная точка входа отсутствует."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "SVAR-FCI (time-series) отсутствует."
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased"
+    ],
+    "last_release": null,
+    "notes": "Tabu search BN structure learning отсутствует."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "TCDF (temporal causal discovery framework, CNN-based) отсутствует."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "tsFCI отсутствует."
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search"
+    ],
+    "last_release": null,
+    "notes": "TTPM (topological Hawkes process) отсутствует."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.FCMBased.lingam.var_lingam.VARLiNGAM",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam/var_lingam.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/lingam.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam/var_lingam.py",
+      "https://github.com/py-why/causal-learn/blob/main/tests/TestVARLiNGAM.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/lingam.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "causal-learn: version 0.1.4.8 (PyPI, verified via pypi.org/pypi/causal-learn/json), latest GitHub release 0.1.4.8 published 2026-07-11 (verified via GitHub Releases API), last substantive commit 2026-07-11 (Bump version to 0.1.4.8 / merge of RLCD fix PR #268; no bot commits found in recent history), distributed via PyPI."
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.FCMBased.lingam.varma_lingam.VARMALiNGAM",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam/varma_lingam.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/lingam.html",
+    "language": "python",
+    "level": 2,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam/varma_lingam.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Causal discovery methods based on constrained functional causal models/lingam.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "Не хватает до 3: файл varma_lingam.py присутствует и упомянут в общем индексе документации lingam.html, но в отличие от var_lingam нет отдельного тестового файла tests/TestVARMALiNGAM.py — реализация непокрыта тестами в CI."
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "causal-learn",
+    "kind": "library",
+    "entrypoint": "causallearn.search.ScoreBased.DGES.dges",
+    "url": "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased/DGES.py",
+    "docs_url": "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Score-based causal discovery methods/DGES.html",
+    "language": "python",
+    "level": 2,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/ScoreBased/DGES.py",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/Score-based causal discovery methods/DGES.html"
+    ],
+    "last_release": "2026-07-11",
+    "notes": "Не хватает до 3: dges() имеет собственную документированную точку входа (DGES.html) с описанием трёх фаз, но в tests/ нет отдельного TestDGES.py — не покрыт автоматическими тестами в CI, в отличие от PC/FCI/GES."
+  }
+]
