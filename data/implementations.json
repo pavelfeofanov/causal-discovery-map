@@ -14730,5 +14730,1406 @@
     ],
     "last_release": null,
     "notes": "Проверены экспортируемые функции в NAMESPACE (github.com/cran/pcalg) и CRAN DESCRIPTION пакета pcalg. Пакет реализует PC/PC-stable/CPC/PC-max, FCI/RFCI/FCI+, GIES/GES/AGES/ARGES, LiNGAM (ICA-based), плюс инструменты причинного вывода (IDA, GBC/GAC) и утилиты (randomDAG, compareGraphs) — не входящие в каталог 87 отдельными записями. Метод отсутствует в pcalg. (Примечание: экспортируемая функция ages() — 'Aggregative GES', родственный, но иной алгоритм, не входит в текущий каталог отдельной записью — упомянут в итоговом отчёте как возможный дальнейший пропуск этапа 1, не патчился ввиду ограничения по времени.)"
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "bnlearn",
+    "kind": "library",
+    "entrypoint": "gs()",
+    "url": "https://github.com/cran/bnlearn/blob/master/man/constraint.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/bnlearn/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/man/constraint.Rd",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html",
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE"
+    ],
+    "last_release": "2026-07-17",
+    "notes": "bnlearn (CRAN, R, Marco Scutari): версия 5.2.1 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/bnlearn/DESCRIPTION), Packaged 2026-07-17 — очень свежий релиз. Разработка ведётся не на GitHub (официальный сайт bnlearn.com указывает, что 'development snapshots' публикуются там же, а не в публичном git-репозитории) — надёжной даты последнего коммита нет, используется только дата публикации на CRAN как консервативная оценка активности. В CRAN source tarball (зеркало github.com/cran/bnlearn) НЕ обнаружена директория tests/ на верхнем уровне — то есть автоматизированное тестовое покрытие не может быть подтверждено по доступным источникам (это не редкость для зрелых pre-testthat пакетов CRAN, но означает, что ни одна запись ниже не может быть оценена в 3 по формальному критерию 'покрыт тестами'). Документация: NAMESPACE + .Rd-файлы в man/ (bnlearn документирует функции группами: man/constraint.Rd — gs/iamb/pc.stable/mmpc/...; man/hc.Rd — hc/tabu; man/hybrid.Rd — mmhc/rsmax2/h2pc; man/mi.matrix.Rd — aracne/chow.liu; man/causal.discovery.Rd — direct.lingam, единственная функция с посвящённой лично ей страницей документации). Не хватает до 3: не подтверждён тест (см. общую заметку); документация общая с iamb/pc.stable/mmpc и др. на одной странице man/constraint.Rd."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "bnlearn",
+    "kind": "library",
+    "entrypoint": "iamb()",
+    "url": "https://github.com/cran/bnlearn/blob/master/man/constraint.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/bnlearn/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/man/constraint.Rd",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html",
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE"
+    ],
+    "last_release": "2026-07-17",
+    "notes": "bnlearn (CRAN, R, Marco Scutari): версия 5.2.1 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/bnlearn/DESCRIPTION), Packaged 2026-07-17 — очень свежий релиз. Разработка ведётся не на GitHub (официальный сайт bnlearn.com указывает, что 'development snapshots' публикуются там же, а не в публичном git-репозитории) — надёжной даты последнего коммита нет, используется только дата публикации на CRAN как консервативная оценка активности. В CRAN source tarball (зеркало github.com/cran/bnlearn) НЕ обнаружена директория tests/ на верхнем уровне — то есть автоматизированное тестовое покрытие не может быть подтверждено по доступным источникам (это не редкость для зрелых pre-testthat пакетов CRAN, но означает, что ни одна запись ниже не может быть оценена в 3 по формальному критерию 'покрыт тестами'). Документация: NAMESPACE + .Rd-файлы в man/ (bnlearn документирует функции группами: man/constraint.Rd — gs/iamb/pc.stable/mmpc/...; man/hc.Rd — hc/tabu; man/hybrid.Rd — mmhc/rsmax2/h2pc; man/mi.matrix.Rd — aracne/chow.liu; man/causal.discovery.Rd — direct.lingam, единственная функция с посвящённой лично ей страницей документации). Не хватает до 3: не подтверждён тест; документация общая с gs/pc.stable/mmpc и др."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "bnlearn",
+    "kind": "library",
+    "entrypoint": "pc.stable()",
+    "url": "https://github.com/cran/bnlearn/blob/master/man/constraint.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/bnlearn/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/man/constraint.Rd",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html",
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE"
+    ],
+    "last_release": "2026-07-17",
+    "notes": "bnlearn (CRAN, R, Marco Scutari): версия 5.2.1 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/bnlearn/DESCRIPTION), Packaged 2026-07-17 — очень свежий релиз. Разработка ведётся не на GitHub (официальный сайт bnlearn.com указывает, что 'development snapshots' публикуются там же, а не в публичном git-репозитории) — надёжной даты последнего коммита нет, используется только дата публикации на CRAN как консервативная оценка активности. В CRAN source tarball (зеркало github.com/cran/bnlearn) НЕ обнаружена директория tests/ на верхнем уровне — то есть автоматизированное тестовое покрытие не может быть подтверждено по доступным источникам (это не редкость для зрелых pre-testthat пакетов CRAN, но означает, что ни одна запись ниже не может быть оценена в 3 по формальному критерию 'покрыт тестами'). Документация: NAMESPACE + .Rd-файлы в man/ (bnlearn документирует функции группами: man/constraint.Rd — gs/iamb/pc.stable/mmpc/...; man/hc.Rd — hc/tabu; man/hybrid.Rd — mmhc/rsmax2/h2pc; man/mi.matrix.Rd — aracne/chow.liu; man/causal.discovery.Rd — direct.lingam, единственная функция с посвящённой лично ей страницей документации). Не хватает до 3: в отличие от causal-learn/gcastle/py-tetrad (где это параметр), в bnlearn это отдельная именованная функция pc.stable() — сильная заявка на уровень 3, но не подтверждён тест (нет tests/ в CRAN source tarball), и документация делит одну страницу man/constraint.Rd с gs/iamb/mmpc/...."
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "bnlearn",
+    "kind": "library",
+    "entrypoint": "chow.liu()",
+    "url": "https://github.com/cran/bnlearn/blob/master/man/mi.matrix.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/bnlearn/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/man/mi.matrix.Rd",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html",
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE"
+    ],
+    "last_release": "2026-07-17",
+    "notes": "bnlearn (CRAN, R, Marco Scutari): версия 5.2.1 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/bnlearn/DESCRIPTION), Packaged 2026-07-17 — очень свежий релиз. Разработка ведётся не на GitHub (официальный сайт bnlearn.com указывает, что 'development snapshots' публикуются там же, а не в публичном git-репозитории) — надёжной даты последнего коммита нет, используется только дата публикации на CRAN как консервативная оценка активности. В CRAN source tarball (зеркало github.com/cran/bnlearn) НЕ обнаружена директория tests/ на верхнем уровне — то есть автоматизированное тестовое покрытие не может быть подтверждено по доступным источникам (это не редкость для зрелых pre-testthat пакетов CRAN, но означает, что ни одна запись ниже не может быть оценена в 3 по формальному критерию 'покрыт тестами'). Документация: NAMESPACE + .Rd-файлы в man/ (bnlearn документирует функции группами: man/constraint.Rd — gs/iamb/pc.stable/mmpc/...; man/hc.Rd — hc/tabu; man/hybrid.Rd — mmhc/rsmax2/h2pc; man/mi.matrix.Rd — aracne/chow.liu; man/causal.discovery.Rd — direct.lingam, единственная функция с посвящённой лично ей страницей документации). Не хватает до 3: не подтверждён тест; документация общая с aracne на одной странице man/mi.matrix.Rd."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "bnlearn",
+    "kind": "library",
+    "entrypoint": "aracne()",
+    "url": "https://github.com/cran/bnlearn/blob/master/man/mi.matrix.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/bnlearn/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/man/mi.matrix.Rd",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html",
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE"
+    ],
+    "last_release": "2026-07-17",
+    "notes": "bnlearn (CRAN, R, Marco Scutari): версия 5.2.1 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/bnlearn/DESCRIPTION), Packaged 2026-07-17 — очень свежий релиз. Разработка ведётся не на GitHub (официальный сайт bnlearn.com указывает, что 'development snapshots' публикуются там же, а не в публичном git-репозитории) — надёжной даты последнего коммита нет, используется только дата публикации на CRAN как консервативная оценка активности. В CRAN source tarball (зеркало github.com/cran/bnlearn) НЕ обнаружена директория tests/ на верхнем уровне — то есть автоматизированное тестовое покрытие не может быть подтверждено по доступным источникам (это не редкость для зрелых pre-testthat пакетов CRAN, но означает, что ни одна запись ниже не может быть оценена в 3 по формальному критерию 'покрыт тестами'). Документация: NAMESPACE + .Rd-файлы в man/ (bnlearn документирует функции группами: man/constraint.Rd — gs/iamb/pc.stable/mmpc/...; man/hc.Rd — hc/tabu; man/hybrid.Rd — mmhc/rsmax2/h2pc; man/mi.matrix.Rd — aracne/chow.liu; man/causal.discovery.Rd — direct.lingam, единственная функция с посвящённой лично ей страницей документации). Не хватает до 3: не подтверждён тест; документация общая с chow.liu."
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "bnlearn",
+    "kind": "library",
+    "entrypoint": "hc()",
+    "url": "https://github.com/cran/bnlearn/blob/master/man/hc.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/bnlearn/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/man/hc.Rd",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html",
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE"
+    ],
+    "last_release": "2026-07-17",
+    "notes": "bnlearn (CRAN, R, Marco Scutari): версия 5.2.1 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/bnlearn/DESCRIPTION), Packaged 2026-07-17 — очень свежий релиз. Разработка ведётся не на GitHub (официальный сайт bnlearn.com указывает, что 'development snapshots' публикуются там же, а не в публичном git-репозитории) — надёжной даты последнего коммита нет, используется только дата публикации на CRAN как консервативная оценка активности. В CRAN source tarball (зеркало github.com/cran/bnlearn) НЕ обнаружена директория tests/ на верхнем уровне — то есть автоматизированное тестовое покрытие не может быть подтверждено по доступным источникам (это не редкость для зрелых pre-testthat пакетов CRAN, но означает, что ни одна запись ниже не может быть оценена в 3 по формальному критерию 'покрыт тестами'). Документация: NAMESPACE + .Rd-файлы в man/ (bnlearn документирует функции группами: man/constraint.Rd — gs/iamb/pc.stable/mmpc/...; man/hc.Rd — hc/tabu; man/hybrid.Rd — mmhc/rsmax2/h2pc; man/mi.matrix.Rd — aracne/chow.liu; man/causal.discovery.Rd — direct.lingam, единственная функция с посвящённой лично ей страницей документации). Не хватает до 3: не подтверждён тест; документация общая с tabu на одной странице man/hc.Rd."
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "bnlearn",
+    "kind": "library",
+    "entrypoint": "tabu()",
+    "url": "https://github.com/cran/bnlearn/blob/master/man/hc.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/bnlearn/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/man/hc.Rd",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html",
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE"
+    ],
+    "last_release": "2026-07-17",
+    "notes": "bnlearn (CRAN, R, Marco Scutari): версия 5.2.1 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/bnlearn/DESCRIPTION), Packaged 2026-07-17 — очень свежий релиз. Разработка ведётся не на GitHub (официальный сайт bnlearn.com указывает, что 'development snapshots' публикуются там же, а не в публичном git-репозитории) — надёжной даты последнего коммита нет, используется только дата публикации на CRAN как консервативная оценка активности. В CRAN source tarball (зеркало github.com/cran/bnlearn) НЕ обнаружена директория tests/ на верхнем уровне — то есть автоматизированное тестовое покрытие не может быть подтверждено по доступным источникам (это не редкость для зрелых pre-testthat пакетов CRAN, но означает, что ни одна запись ниже не может быть оценена в 3 по формальному критерию 'покрыт тестами'). Документация: NAMESPACE + .Rd-файлы в man/ (bnlearn документирует функции группами: man/constraint.Rd — gs/iamb/pc.stable/mmpc/...; man/hc.Rd — hc/tabu; man/hybrid.Rd — mmhc/rsmax2/h2pc; man/mi.matrix.Rd — aracne/chow.liu; man/causal.discovery.Rd — direct.lingam, единственная функция с посвящённой лично ей страницей документации). Не хватает до 3: не подтверждён тест; документация общая с hc."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "bnlearn",
+    "kind": "library",
+    "entrypoint": "mmhc()",
+    "url": "https://github.com/cran/bnlearn/blob/master/man/hybrid.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/bnlearn/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/man/hybrid.Rd",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html",
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE"
+    ],
+    "last_release": "2026-07-17",
+    "notes": "bnlearn (CRAN, R, Marco Scutari): версия 5.2.1 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/bnlearn/DESCRIPTION), Packaged 2026-07-17 — очень свежий релиз. Разработка ведётся не на GitHub (официальный сайт bnlearn.com указывает, что 'development snapshots' публикуются там же, а не в публичном git-репозитории) — надёжной даты последнего коммита нет, используется только дата публикации на CRAN как консервативная оценка активности. В CRAN source tarball (зеркало github.com/cran/bnlearn) НЕ обнаружена директория tests/ на верхнем уровне — то есть автоматизированное тестовое покрытие не может быть подтверждено по доступным источникам (это не редкость для зрелых pre-testthat пакетов CRAN, но означает, что ни одна запись ниже не может быть оценена в 3 по формальному критерию 'покрыт тестами'). Документация: NAMESPACE + .Rd-файлы в man/ (bnlearn документирует функции группами: man/constraint.Rd — gs/iamb/pc.stable/mmpc/...; man/hc.Rd — hc/tabu; man/hybrid.Rd — mmhc/rsmax2/h2pc; man/mi.matrix.Rd — aracne/chow.liu; man/causal.discovery.Rd — direct.lingam, единственная функция с посвящённой лично ей страницей документации). Не хватает до 3: не подтверждён тест; документация общая с rsmax2/h2pc на одной странице man/hybrid.Rd."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "bnlearn",
+    "kind": "library",
+    "entrypoint": "direct.lingam()",
+    "url": "https://github.com/cran/bnlearn/blob/master/man/causal.discovery.Rd",
+    "docs_url": "https://cran.r-project.org/web/packages/bnlearn/index.html",
+    "language": "r",
+    "level": 2,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/man/causal.discovery.Rd",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html",
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE"
+    ],
+    "last_release": "2026-07-17",
+    "notes": "bnlearn (CRAN, R, Marco Scutari): версия 5.2.1 (CRAN DESCRIPTION, verified via прямой запрос cran.r-project.org/web/packages/bnlearn/DESCRIPTION), Packaged 2026-07-17 — очень свежий релиз. Разработка ведётся не на GitHub (официальный сайт bnlearn.com указывает, что 'development snapshots' публикуются там же, а не в публичном git-репозитории) — надёжной даты последнего коммита нет, используется только дата публикации на CRAN как консервативная оценка активности. В CRAN source tarball (зеркало github.com/cran/bnlearn) НЕ обнаружена директория tests/ на верхнем уровне — то есть автоматизированное тестовое покрытие не может быть подтверждено по доступным источникам (это не редкость для зрелых pre-testthat пакетов CRAN, но означает, что ни одна запись ниже не может быть оценена в 3 по формальному критерию 'покрыт тестами'). Документация: NAMESPACE + .Rd-файлы в man/ (bnlearn документирует функции группами: man/constraint.Rd — gs/iamb/pc.stable/mmpc/...; man/hc.Rd — hc/tabu; man/hybrid.Rd — mmhc/rsmax2/h2pc; man/mi.matrix.Rd — aracne/chow.liu; man/causal.discovery.Rd — direct.lingam, единственная функция с посвящённой лично ей страницей документации). Не хватает до 3: единственная из совпадений имеет ПОСВЯЩЁННУЮ лично ей страницу документации (man/causal.discovery.Rd, без совместного использования с другими функциями) — сильнейший кандидат среди записей bnlearn, но тест не подтверждён (см. общую заметку)."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "bnlearn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "r",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cran/bnlearn/blob/master/NAMESPACE",
+      "https://cran.r-project.org/web/packages/bnlearn/index.html"
+    ],
+    "last_release": null,
+    "notes": "Проверены: экспортируемые функции в NAMESPACE (github.com/cran/bnlearn), сгруппированные по комментариям как constraint-based (gs, iamb, inter.iamb, fast.iamb, iamb.fdr, mmpc, si.hiton.pc, pc.stable, hpc), local discovery (chow.liu, aracne), score-based (hc, tabu, structural.em), hybrid (rsmax2, mmhc, h2pc), causal discovery (direct.lingam), Bayesian network classifiers (naive.bayes, tree.bayes) — не входящие в каталог 87 отдельными записями (mmpc, si.hiton.pc, hpc, inter.iamb, fast.iamb, iamb.fdr, rsmax2, h2pc, structural.em, naive.bayes, tree.bayes). Метод отсутствует в bnlearn."
   }
 ]
