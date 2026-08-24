@@ -20355,5 +20355,2762 @@
     ],
     "last_release": null,
     "notes": "Проверен полный алфавитный индекс алгоритмов Tetrad (tetrad-manual.readthedocs.io/en/latest/algorithms/index.html, ~50 пунктов) и методы pytetrad/tools/TetradSearch.py (см. проход по py-tetrad). Метод отсутствует в индексе алгоритмов Tetrad. (Примечание: в индексе также есть BOSS-FCI, FCI-IOD, FCIT, FGES-MB, GRaSP-FCI, SP-FCI, RFCI-BSC, PC-MB, PCD, LV-Heuristic, CStaR, DM, Mimbuild Bollen/PCA, TSC, StARS, Latent Clusters, Restricted BOSS, PagSamplingRfci, StabilitySelection, Pairwise (FaskPw/RSkew), Factor Analysis, FASK-Vote, GFFC — специфичные для Tetrad вариации/утилиты, не входящие в каталог 88 отдельными записями. FCI+ (FCIPlus), некогда присутствовавший в pcalg/py-tetrad-совместимой номенклатуре, в текущем индексе Tetrad НЕ найден (возможно вытеснен FCIT — 'FCI with targeted testing').)"
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "causalnex",
+    "kind": "library",
+    "entrypoint": "causalnex.structure.notears.from_numpy",
+    "url": "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure/notears.py",
+    "docs_url": "https://causalnex.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure/notears.py",
+      "https://causalnex.readthedocs.io/en/latest/",
+      "https://github.com/mckinsey/causalnex/blob/develop/tests/structure/test_notears.py",
+      "https://github.com/mckinsey/causalnex/blob/develop/README.md"
+    ],
+    "last_release": "2023-06-22",
+    "notes": "causalnex (mckinsey/causalnex) — библиотека НЕ входила в исходный список для сплошной проверки, найдена при GitHub-поиске paper-репозитория для DYNOTEARS (запись добавляется как 'и всё, что найдётся дополнительно' из 02-implementations.md). Версия 0.12.1 (PyPI, verified via pypi.org/pypi/causalnex/json), опубликована 2023-06-22. ВАЖНО: README репозитория (проверено прямым запросом) содержит явное уведомление: 'CausalNex is no longer actively maintained. As of 24th June 2026, CausalNex has reached end of life and has been discontinued' — библиотека официально прекращена McKinsey 2026-06-24 (примерно за два месяца до даты этого отчёта), архивной, без будущих обновлений/патчей безопасности. Последний содержательный коммит: 2026-08-10 (Lingyi Zhang, объединение PR по исправлению конфигурации readthedocs) — это постфактум-правки уже мёртвого проекта (документационные фиксы), не новая функциональность; последний коммит с реальными изменениями кода/тестов — 2024-02-10 (Paul Beaumont, test_requirements.txt). Требует Python >=3.8,<3.11 (не Python 2.7). Дистрибутив — PyPI (причём README теперь советует не использовать пакет для новых проектов). Несмотря на EOL-статус, код полноценен: документирован на causalnex.readthedocs.io, покрыт тестами."
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "causalnex",
+    "kind": "library",
+    "entrypoint": "causalnex.structure.dynotears.from_numpy_dynamic",
+    "url": "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure/dynotears.py",
+    "docs_url": "https://causalnex.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure/dynotears.py",
+      "https://causalnex.readthedocs.io/en/latest/",
+      "https://github.com/mckinsey/causalnex/blob/develop/tests/structure/test_dynotears.py",
+      "https://github.com/mckinsey/causalnex/blob/develop/README.md"
+    ],
+    "last_release": "2023-06-22",
+    "notes": "causalnex (mckinsey/causalnex) — библиотека НЕ входила в исходный список для сплошной проверки, найдена при GitHub-поиске paper-репозитория для DYNOTEARS (запись добавляется как 'и всё, что найдётся дополнительно' из 02-implementations.md). Версия 0.12.1 (PyPI, verified via pypi.org/pypi/causalnex/json), опубликована 2023-06-22. ВАЖНО: README репозитория (проверено прямым запросом) содержит явное уведомление: 'CausalNex is no longer actively maintained. As of 24th June 2026, CausalNex has reached end of life and has been discontinued' — библиотека официально прекращена McKinsey 2026-06-24 (примерно за два месяца до даты этого отчёта), архивной, без будущих обновлений/патчей безопасности. Последний содержательный коммит: 2026-08-10 (Lingyi Zhang, объединение PR по исправлению конфигурации readthedocs) — это постфактум-правки уже мёртвого проекта (документационные фиксы), не новая функциональность; последний коммит с реальными изменениями кода/тестов — 2024-02-10 (Paul Beaumont, test_requirements.txt). Требует Python >=3.8,<3.11 (не Python 2.7). Дистрибутив — PyPI (причём README теперь советует не использовать пакет для новых проектов). Основная причина находки — именно ради DYNOTEARS этот пакет и был найден при GitHub-поиске."
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "causalnex",
+    "kind": "library",
+    "entrypoint": "causalnex.structure.pytorch.nonlinear (LocallyConnected/NotearsMLP)",
+    "url": "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure/pytorch/nonlinear.py",
+    "docs_url": "https://causalnex.readthedocs.io/en/latest/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure/pytorch/nonlinear.py",
+      "https://causalnex.readthedocs.io/en/latest/",
+      "https://github.com/mckinsey/causalnex/blob/develop/tests/structure/test_nonlinear.py",
+      "https://github.com/mckinsey/causalnex/blob/develop/README.md"
+    ],
+    "last_release": "2023-06-22",
+    "notes": "causalnex (mckinsey/causalnex) — библиотека НЕ входила в исходный список для сплошной проверки, найдена при GitHub-поиске paper-репозитория для DYNOTEARS (запись добавляется как 'и всё, что найдётся дополнительно' из 02-implementations.md). Версия 0.12.1 (PyPI, verified via pypi.org/pypi/causalnex/json), опубликована 2023-06-22. ВАЖНО: README репозитория (проверено прямым запросом) содержит явное уведомление: 'CausalNex is no longer actively maintained. As of 24th June 2026, CausalNex has reached end of life and has been discontinued' — библиотека официально прекращена McKinsey 2026-06-24 (примерно за два месяца до даты этого отчёта), архивной, без будущих обновлений/патчей безопасности. Последний содержательный коммит: 2026-08-10 (Lingyi Zhang, объединение PR по исправлению конфигурации readthedocs) — это постфактум-правки уже мёртвого проекта (документационные фиксы), не новая функциональность; последний коммит с реальными изменениями кода/тестов — 2024-02-10 (Paul Beaumont, test_requirements.txt). Требует Python >=3.8,<3.11 (не Python 2.7). Дистрибутив — PyPI (причём README теперь советует не использовать пакет для новых проектов)."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "causalnex",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/mckinsey/causalnex/blob/develop/causalnex/structure"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево causalnex/ (структурное обучение ограничено structure/notears.py, structure/dynotears.py, structure/pytorch/{notears,nonlinear}.py; остальное — ebaybbn/estimator/inference/network — это параметрическое обучение и вывод НА готовой BN, не структурное обучение). Метод отсутствует в causalnex."
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "causaldag",
+    "kind": "library",
+    "entrypoint": "graphical_model_learning.algorithms.dag.gsp.igsp",
+    "url": "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms/dag/gsp.py",
+    "docs_url": "https://uhlerlab.github.io/causaldag/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms/dag/gsp.py",
+      "https://github.com/uhlerlab/causaldag/blob/master/tests/test_structure_learning/test_gsp.py"
+    ],
+    "last_release": "2022-12-13",
+    "notes": "causaldag + graphical_model_learning (uhlerlab) — не входили в исходный список для сплошной проверки, найдены при GitHub-поиске реализации IGSP (алгоритм из статьи с соавтором Caroline Uhler, чья лаборатория и поддерживает эти пакеты). Версии: causaldag на PyPI отсутствует стабильным релизом (только alpha 0.1a163, опубликована 2021-03-25); graphical_model_learning на PyPI версии 0.1a8, опубликована 2022-12-13 — обе альфа-качества. Ядро алгоритмов (gsp.py, igsp внутри него, resit.py) физически находится в отдельном, тоже альфа-качества, пакете graphical_model_learning (репозиторий causaldag импортирует его как зависимость, судя по коммиту 'add graphical_models/graphical_model_learning deps'), а не в самом causaldag. Последний содержательный коммит: causaldag — 2022-07-24 (Chandler Squires, README); graphical_model_learning — 2022-06-14 (Chandler, мелкая правка); более 3 лет без активности на момент этого отчёта (2026-08-25) — оба пакета фактически заброшены на альфа-стадии. Не хватает до 2: авторская, но альфа-качества (никогда не вышла из предрелизных версий 0.1aXX за 5+ лет), не покрыта отдельным тестом именно для igsp (test_gsp.py покрывает базовый GSP), заброшена (3+ года без коммитов)."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "causaldag",
+    "kind": "library",
+    "entrypoint": "graphical_model_learning.algorithms.dag.resit",
+    "url": "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms/dag/resit.py",
+    "docs_url": "https://uhlerlab.github.io/causaldag/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms/dag/resit.py"
+    ],
+    "last_release": "2022-12-13",
+    "notes": "causaldag + graphical_model_learning (uhlerlab) — не входили в исходный список для сплошной проверки, найдены при GitHub-поиске реализации IGSP (алгоритм из статьи с соавтором Caroline Uhler, чья лаборатория и поддерживает эти пакеты). Версии: causaldag на PyPI отсутствует стабильным релизом (только alpha 0.1a163, опубликована 2021-03-25); graphical_model_learning на PyPI версии 0.1a8, опубликована 2022-12-13 — обе альфа-качества. Ядро алгоритмов (gsp.py, igsp внутри него, resit.py) физически находится в отдельном, тоже альфа-качества, пакете graphical_model_learning (репозиторий causaldag импортирует его как зависимость, судя по коммиту 'add graphical_models/graphical_model_learning deps'), а не в самом causaldag. Последний содержательный коммит: causaldag — 2022-07-24 (Chandler Squires, README); graphical_model_learning — 2022-06-14 (Chandler, мелкая правка); более 3 лет без активности на момент этого отчёта (2026-08-25) — оба пакета фактически заброшены на альфа-стадии. Не хватает до 2: не найден отдельный тест для RESIT в частности; альфа-пакет, заброшен."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "icp",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "causaldag",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/uhlerlab/graphical_model_learning/blob/main/graphical_model_learning/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверено дерево пакетов causaldag и graphical_model_learning (uhlerlab): graphical_model_learning/algorithms/dag/{ges,gsp,gsp_new,pcalg,resit}.py, graphical_model_learning/algorithms/mag/gspo.py — реализованы только GSP/IGSP/GSPo, обёртки над GES и PC (снова через pcalg/собственный код), RESIT. Метод отсутствует."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "slachapelle",
+    "kind": "paper-repo",
+    "entrypoint": "dcdi/ (main.py --model DCDI-G / DCDI-DSF)",
+    "url": "https://github.com/slachapelle/dcdi",
+    "docs_url": null,
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/slachapelle/dcdi",
+      "https://github.com/slachapelle/dcdi/blob/master/LICENSE.md"
+    ],
+    "last_release": null,
+    "notes": "Репозиторий автора статьи (Sebastien Lachapelle, соавтор DCDI). 80 звёзд, лицензия присутствует (LICENSE.md), последний коммит 2022-01-31 (проверено gh api repos/slachapelle/dcdi/commits — не форк). Репозиторий также содержит baseline-реализации cam/gies/igsp/jci в отдельных поддиректориях (это benchmark-репозиторий статьи, а не только DCDI). Непакетирован (нет PyPI/setup.py с версией), нет отдельного тестового набора — код при статье, уровень 1."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "caus-am",
+    "kind": "paper-repo",
+    "entrypoint": "jci/ (repository root)",
+    "url": "https://github.com/caus-am/jci",
+    "docs_url": null,
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/caus-am/jci"
+    ],
+    "last_release": null,
+    "notes": "Репозиторий автора статьи: первый коммит сделан лично Joris Mooij (соавтор JCI). 18 звёзд, лицензия присутствует (LICENSE), последний коммит 2020-06-18 (не форк). Непакетирован, нет PyPI-релиза — код при статье (JMLR 2020), уровень 1."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "rmwu",
+    "kind": "paper-repo",
+    "entrypoint": "src/ (repository root)",
+    "url": "https://github.com/rmwu/sea-reproduce",
+    "docs_url": null,
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/rmwu/sea-reproduce"
+    ],
+    "last_release": null,
+    "notes": "Репозиторий автора статьи: коммиты и merge лично от Menghua (Rachel) Wu, первого автора SEA. 18 звёзд, ЛИЦЕНЗИЯ НЕ НАЙДЕНА (нет файла LICENSE в корне — явный минус для переиспользования), активно поддерживался вплоть до 2024-06-21 (принимал community PR), не форк. Непакетирован, нет PyPI — код при статье (2024), уровень 1."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "M-Nauta",
+    "kind": "paper-repo",
+    "entrypoint": "runTCDF.py",
+    "url": "https://github.com/M-Nauta/TCDF",
+    "docs_url": null,
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/M-Nauta/TCDF",
+      "https://github.com/M-Nauta/TCDF/blob/master/LICENSE"
+    ],
+    "last_release": null,
+    "notes": "Репозиторий автора статьи (Meike Nauta). 539 звёзд, GPLv3 (LICENSE присутствует), последний коммит 2019-10-03 (не форк). Есть демонстрационный ноутбук (TCDF Demo.ipynb) и точка входа runTCDF.py, но нет требований.txt/пиннинга Python-версии и нет автоматических тестов — код при статье, непакетирован, уровень 1. Эта запись уже присутствовала в data/algorithms.json как sources[0] стадии 1 — перепроверена напрямую через gh api, а не взята из кэша."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "jinshi201",
+    "kind": "paper-repo",
+    "entrypoint": "LaHiCaSl.py",
+    "url": "https://github.com/jinshi201/LaHiCaSl",
+    "docs_url": null,
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/jinshi201/LaHiCaSl"
+    ],
+    "last_release": null,
+    "notes": "Репозиторий, в который коммитил лично Feng Xie (соавтор статьи о Latent Hierarchical Structure Discovery). 6 звёзд, ЛИЦЕНЗИЯ НЕ НАЙДЕНА, последний коммит 2024-08-24 (не форк). Единственный файл алгоритма — LaHiCaSl.py, без тестов и без requirements-файла — код при статье, непакетирован, уровень 1."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "francescomontagna",
+    "kind": "paper-repo",
+    "entrypoint": "csiva/model/{encoder,decoder}.py",
+    "url": "https://github.com/francescomontagna/learning-to-induce",
+    "docs_url": null,
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/francescomontagna/learning-to-induce"
+    ],
+    "last_release": null,
+    "notes": "НЕ репозиторий оригинальных авторов статьи (Ke, Chiappa, Wang, Goyal и др. из DeepMind); это, по всей видимости, независимая реимплементация Francesco Montagna (известного по SCORE/DAS/NoGAM/dodiscover) для собственных сравнительных экспериментов. Всего 1 звезда, README без описания (только generic 'CausalityPaperDeepCausalDiscovery' setup), ЛИЦЕНЗИЯ НЕ НАЙДЕНА. Официального репозитория авторов статьи в поиске GitHub не найдено (запросы 'CSIvA induce causal structure attention', код-поиск 'CSIvA' — не дали других кандидатов). Низкая уверенность в полноте/корректности; уровень 1 с явной оговоркой в этой заметке."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "none",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": null,
+    "level": 0,
+    "evidence": [
+      "https://sites.google.com/site/dorisentner/publications/tsfci"
+    ],
+    "last_release": null,
+    "notes": "GitHub-поиск (gh api search/repositories, search/code) не дал отдельного репозитория авторов (Doris Entner, Patrik Hoyer) — оригинальный код распространяется только через личный сайт Doris Entner (уже зафиксирован в data/algorithms.json как sources[0] на этапе 1, MATLAB/R код). Найдены только ВЕНДОРЕННЫЕ копии tsfci.R внутри чужих benchmark-репозиториев третьих лиц (ckassaad/causal_discovery_for_time_series — 109 звёзд, без лицензии, baselines/scripts_R/tsfci.R; lcastri/causalflow; ckassaad/PCTMI) — по правилам фильтрации это не 'репозиторий авторов статьи', а сторонние копии для целей бенчмаркинга, поэтому не засчитаны как отдельная положительная запись kind='paper-repo'. Официального пакетированного или GitHub-нативного источника не существует."
   }
 ]
