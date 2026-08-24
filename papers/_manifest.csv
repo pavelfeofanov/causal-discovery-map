@@ -1,0 +1,79 @@
+id,title,year,url,pdf_path,status
+anm,Nonlinear causal discovery with additive noise models,2009,https://proceedings.neurips.cc/paper_files/paper/2008/file/f7664060cc52bc6f3d620bcedc94a4b6-Paper.pdf,papers/anm_2009.pdf,downloaded
+aracne,ARACNE: An Algorithm for the Reconstruction of Gene Regulatory Networks in a Mammalian Cellular Context,2006,https://arxiv.org/pdf/q-bio/0410037,papers/aracne_2006.pdf,downloaded
+arges,High-dimensional consistency in score-based and hybrid structure learning,2018,https://arxiv.org/pdf/1507.02608,papers/arges_2018.pdf,downloaded
+astar-bn,Learning Optimal Bayesian Networks Using A* Search,2011,https://www.ijcai.org/Proceedings/11/Papers/364.pdf,papers/astar-bn_2011.pdf,downloaded
+avici,Amortized Inference for Causal Structure Learning,2022,https://arxiv.org/pdf/2205.12934,papers/avici_2022.pdf,downloaded
+boss,Fast Scalable and Accurate Discovery of DAGs Using the Best Order Score Search and Grow-Shrink Trees,2023,https://arxiv.org/pdf/2310.17679,papers/boss_2023.pdf,downloaded
+bpc,Learning the Structure of Linear Latent Variable Models,2006,https://www.jmlr.org/papers/volume7/silva06a/silva06a.pdf,papers/bpc_2006.pdf,downloaded
+cam,"CAM: Causal additive models, high-dimensional order search and penalized regression",2014,https://projecteuclid.org/journals/annals-of-statistics/volume-42/issue-6/CAM--Causal-additive-models-high-dimensional-order-search-and-penalized-regression/10.1214/14-AOS1260.full,,no_pdf_paywalled
+cam-uv,Discovery of Causal Additive Models in the Presence of Unobserved Variables,2021,https://arxiv.org/pdf/2106.02234,papers/cam-uv_2021.pdf,downloaded
+ccd,A Discovery Algorithm for Directed Cyclic Graphs,1996,https://arxiv.org/pdf/1302.3599,papers/ccd_1996.pdf,downloaded
+cd-nod,Causal Discovery from Heterogeneous/Nonstationary Data,2020,https://www.jmlr.org/papers/volume21/19-232/19-232.pdf,papers/cd-nod_2020.pdf,downloaded
+chow-liu,Approximating discrete probability distributions with dependence trees,1968,https://handwiki.org/wiki/Chow%E2%80%93Liu_tree,,no_pdf_paywalled
+corl,Ordering-Based Causal Discovery with Reinforcement Learning,2021,https://arxiv.org/pdf/2105.06631,papers/corl_2021.pdf,downloaded
+cpc,Adjacency-Faithfulness and Conservative Causal Inference,2006,https://arxiv.org/pdf/1206.6843,papers/cpc_2006.pdf,downloaded
+csiva,Learning to Induce Causal Structure,2022,https://arxiv.org/pdf/2204.04875,papers/csiva_2022.pdf,downloaded
+dag-gnn,DAG-GNN: DAG Structure Learning with Graph Neural Networks,2019,https://arxiv.org/pdf/1904.10098,papers/dag-gnn_2019.pdf,downloaded
+dagma,DAGMA: Learning DAGs via M-matrices and a Log-Determinant Acyclicity Characterization,2022,https://arxiv.org/pdf/2209.08037,papers/dagma_2022.pdf,downloaded
+dcdi,Differentiable Causal Discovery from Interventional Data,2020,https://arxiv.org/pdf/2007.01754,papers/dcdi_2020.pdf,downloaded
+directlingam,DirectLiNGAM: A Direct Method for Learning a Linear Non-Gaussian Structural Equation Model,2011,https://www.jmlr.org/papers/volume12/shimizu11a/shimizu11a.pdf,papers/directlingam_2011.pdf,downloaded
+dynotears,DYNOTEARS: Structure Learning from Time-Series Data,2020,https://arxiv.org/pdf/2002.00498,papers/dynotears_2020.pdf,downloaded
+enco,Efficient Neural Causal Discovery without Acyclicity Constraints,2021,https://arxiv.org/pdf/2107.10483,papers/enco_2021.pdf,downloaded
+exact-search-dp,A Simple Approach for Finding the Globally Optimal Bayesian Network Structure,2006,https://arxiv.org/pdf/1206.6875,papers/exact-search-dp_2006.pdf,downloaded
+fask,Estimating feedforward and feedback effective connections from fMRI time series: Assessments of statistical methods,2019,https://github.com/cabal-cmu/Feedback-Discovery,,no_pdf_paywalled
+fci,Causal Inference in the Presence of Latent Variables and Selection Bias,1995,https://arxiv.org/pdf/1302.4983,papers/fci_1995.pdf,downloaded
+fci-plus,Learning Sparse Causal Models is not NP-hard,2013,https://arxiv.org/pdf/1309.6824,papers/fci-plus_2013.pdf,downloaded
+fges,"A million variables and more: the Fast Greedy Equivalence Search algorithm for learning high-dimensional graphical causal models, with an application to functional magnetic resonance images",2017,https://www.wikidata.org/wiki/Q54868801,,no_pdf_paywalled
+fip,FiP: a Fixed-Point Approach for Causal Generative Modeling,2024,https://arxiv.org/pdf/2404.06969,papers/fip_2024.pdf,downloaded
+fofc,Causal Clustering for 1-Factor Measurement Models,2016,https://www.kdd.org/kdd2016/papers/files/rpp0520-kummerfeldA.pdf,papers/fofc_2016.pdf,downloaded
+ftfc,Causal Clustering for 2-Factor Measurement Models,2014,https://dblp.org/rec/conf/pkdd/KummerfeldRYSS14.html,,no_pdf_paywalled
+gae-causal,A Graph Autoencoder Approach to Causal Structure Learning,2019,https://arxiv.org/pdf/1911.07420,papers/gae-causal_2019.pdf,downloaded
+ges,Optimal Structure Identification With Greedy Search,2002,http://www.jmlr.org/papers/volume3/chickering02b/chickering02b.pdf,papers/ges_2002.pdf,downloaded
+gfci,A Hybrid Causal Search Algorithm for Latent Variable Models,2016,http://proceedings.mlr.press/v52/ogarrio16.pdf,papers/gfci_2016.pdf,downloaded
+gies,Characterization and Greedy Learning of Interventional Markov Equivalence Classes of Directed Acyclic Graphs,2012,https://arxiv.org/pdf/1104.2808,papers/gies_2012.pdf,downloaded
+gin,Generalized Independent Noise Condition for Estimating Latent Variable Causal Graphs,2020,https://arxiv.org/pdf/2010.04917,papers/gin_2020.pdf,downloaded
+golem,On the Role of Sparsity and DAG Constraints for Learning Linear DAGs,2020,https://arxiv.org/pdf/2006.10201,papers/golem_2020.pdf,downloaded
+gran-dag,Gradient-Based Neural DAG Learning,2020,https://arxiv.org/pdf/1906.02226,papers/gran-dag_2020.pdf,downloaded
+granger,Investigating Causal Relations by Econometric Models and Cross-Spectral Methods,1969,https://ideas.repec.org/a/ecm/emetrp/v37y1969i3p424-38.html,,no_pdf_paywalled
+grasp,Greedy Relaxations of the Sparsest Permutation Algorithm,2022,https://arxiv.org/pdf/2206.05421,papers/grasp_2022.pdf,downloaded
+grow-shrink,Bayesian Network Induction via Local Neighborhoods,1999,https://proceedings.neurips.cc/paper_files/paper/1999/file/5d79099fcdf499f12b79770834c0164a-Paper.pdf,papers/grow-shrink_1999.pdf,downloaded
+hill-climbing,Learning Bayesian Networks: The Combination of Knowledge and Statistical Data,1995,https://arxiv.org/pdf/1302.6815,papers/hill-climbing_1995.pdf,downloaded
+iamb,Algorithms for Large Scale Markov Blanket Discovery,2003,https://aaai.org/papers/flairs-2003-073/,,no_pdf_paywalled
+ica-lingam,A Linear Non-Gaussian Acyclic Model for Causal Discovery,2006,https://www.jmlr.org/papers/volume7/shimizu06a/shimizu06a.pdf,papers/ica-lingam_2006.pdf,downloaded
+igci,Information-geometric approach to inferring causal directions,2012,https://staff.fnwi.uva.nl/j.m.mooij/articles/ai2012.pdf,papers/igci_2012.pdf,downloaded
+igsp,Permutation-based Causal Inference Algorithms with Interventions,2017,http://papers.neurips.cc/paper/7164-permutation-based-causal-inference-algorithms-with-interventions.pdf,papers/igsp_2017.pdf,downloaded
+images,Six problems for causal inference from fMRI,2010,https://dblp.org/rec/journals/neuroimage/RamseyHHHPG10.html,,no_pdf_paywalled
+jci,Joint Causal Inference from Multiple Contexts,2016,https://arxiv.org/pdf/1611.10351,papers/jci_2016.pdf,downloaded
+jpcmci-plus,Causal discovery for time series from multiple datasets with latent contexts,2023,https://arxiv.org/pdf/2306.12896,papers/jpcmci-plus_2023.pdf,downloaded
+latent-hierarchical-rank,Latent Hierarchical Causal Structure Discovery with Rank Constraints,2022,https://arxiv.org/pdf/2210.01798,papers/latent-hierarchical-rank_2022.pdf,downloaded
+lim,Causal Discovery for Linear Mixed Data,2022,https://proceedings.mlr.press/v177/zeng22a/zeng22a.pdf,papers/lim_2022.pdf,downloaded
+ling-d,Discovering Cyclic Causal Models by Independent Components Analysis,2008,https://arxiv.org/pdf/1206.3273,papers/ling-d_2008.pdf,downloaded
+lpcmci,High-recall causal discovery for autocorrelated time series with latent confounders,2020,https://proceedings.neurips.cc/paper/2020/file/94e70705efae423efda1088614128d0b-Paper.pdf,papers/lpcmci_2020.pdf,downloaded
+mcsl,Masked Gradient-Based Causal Structure Learning,2019,https://arxiv.org/pdf/1910.08527,papers/mcsl_2019.pdf,downloaded
+mmhc,The Max-Min Hill-Climbing Bayesian Network Structure Learning Algorithm,2006,https://pages.mtu.edu/~lebrown/supplements/mmhc_paper/paper_online.pdf,papers/mmhc_2006.pdf,downloaded
+notears,DAGs with NO TEARS: Continuous Optimization for Structure Learning,2018,https://arxiv.org/pdf/1803.01422,papers/notears_2018.pdf,downloaded
+notears-mlp,Learning Sparse Nonparametric DAGs,2020,https://proceedings.mlr.press/v108/zheng20a/zheng20a.pdf,papers/notears-mlp_2020.pdf,downloaded
+notears-sob,Learning Sparse Nonparametric DAGs,2020,https://proceedings.mlr.press/v108/zheng20a/zheng20a.pdf,papers/notears-sob_2020.pdf,downloaded
+pc,An Algorithm for Fast Recovery of Sparse Causal Graphs,1991,https://journals.sagepub.com/doi/10.1177/089443939100900106,,no_pdf_paywalled
+pc-max,Improving Accuracy and Scalability of the PC Algorithm by Maximizing P-value,2016,https://arxiv.org/pdf/1610.00378,papers/pc-max_2016.pdf,downloaded
+pc-stable,Order-Independent Constraint-Based Causal Structure Learning,2014,https://arxiv.org/pdf/1211.3295,papers/pc-stable_2014.pdf,downloaded
+pcmci,Detecting and quantifying causal associations in large nonlinear time series datasets,2019,https://arxiv.org/pdf/1702.07007,papers/pcmci_2019.pdf,downloaded
+pcmci-plus,Discovering contemporaneous and lagged causal relations in autocorrelated nonlinear time series datasets,2020,https://arxiv.org/pdf/2003.03685,papers/pcmci-plus_2020.pdf,downloaded
+pnl,On the Identifiability of the Post-Nonlinear Causal Model,2009,https://arxiv.org/pdf/1205.2599,papers/pnl_2009.pdf,downloaded
+rcd,RCD: Repetitive causal discovery of linear non-Gaussian acyclic models with latent confounders,2020,https://arxiv.org/pdf/2001.04197,papers/rcd_2020.pdf,downloaded
+resit,Causal Discovery with Continuous Additive Noise Models,2014,https://arxiv.org/pdf/1309.6779,papers/resit_2014.pdf,downloaded
+rfci,Learning high-dimensional directed acyclic graphs with latent and selection variables,2012,https://arxiv.org/pdf/1104.5617,papers/rfci_2012.pdf,downloaded
+rhino,Rhino: Deep Causal Temporal Relationship Learning With History-dependent Noise,2022,https://arxiv.org/pdf/2210.14706,papers/rhino_2022.pdf,downloaded
+rl-bic,Causal Discovery with Reinforcement Learning,2019,https://arxiv.org/pdf/1906.04477,papers/rl-bic_2019.pdf,downloaded
+rlcd,A Versatile Causal Discovery Framework to Allow Causally-Related Hidden Variables,2023,https://arxiv.org/pdf/2312.11001,papers/rlcd_2023.pdf,downloaded
+rpcmci,Reconstructing regime-dependent causal relationships from observational time series,2020,https://arxiv.org/pdf/2007.00267,papers/rpcmci_2020.pdf,downloaded
+sea,"Sample, estimate, aggregate: A recipe for causal discovery foundation models",2024,https://arxiv.org/pdf/2402.01929,papers/sea_2024.pdf,downloaded
+sp,Learning directed acyclic graph models based on sparsest permutations,2018,https://arxiv.org/pdf/1307.0366,papers/sp_2018.pdf,downloaded
+svar-fci,Causal Structure Learning from Multivariate Time Series in Settings with Unmeasured Confounding,2018,https://proceedings.mlr.press/v92/malinsky18a/malinsky18a.pdf,papers/svar-fci_2018.pdf,downloaded
+tabu,Learning Bayesian Networks: The Combination of Knowledge and Statistical Data,1995,https://arxiv.org/pdf/1302.6815,papers/tabu_1995.pdf,downloaded
+tcdf,Causal Discovery with Attention-Based Convolutional Neural Networks,2019,https://github.com/M-Nauta/TCDF,,no_pdf_paywalled
+tsfci,On Causal Discovery from Time Series Data using FCI,2010,https://sites.google.com/site/dorisentner/publications/tsfci,,no_pdf_paywalled
+ttpm,THP: Topological Hawkes Processes for Learning Causal Structure on Event Sequences,2021,https://arxiv.org/pdf/2105.10884,papers/ttpm_2021.pdf,downloaded
+var-lingam,Estimation of a Structural Vector Autoregression Model Using Non-Gaussianity,2010,https://www.jmlr.org/papers/volume11/hyvarinen10a/hyvarinen10a.pdf,papers/var-lingam_2010.pdf,downloaded
+varma-lingam,Analyzing relationships among ARMA processes based on non-Gaussianity of external influences,2011,https://lingam.readthedocs.io/en/latest/tutorial/varma.html,,no_pdf_paywalled

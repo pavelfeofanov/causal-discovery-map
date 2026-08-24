@@ -23,7 +23,7 @@
       "url": "https://papers.nips.cc/paper/3548-nonlinear-causal-discovery-with-additive-noise-models",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/anm_2009.pdf",
     "successors": [
       "cam",
       "cam-uv"
@@ -57,7 +57,7 @@
       "url": "https://arxiv.org/abs/q-bio/0410037",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/aracne_2006.pdf",
     "successors": [],
     "sources": [
       "https://www.bnlearn.com/documentation/man/structure.learning.html"
@@ -89,7 +89,7 @@
       "url": "https://arxiv.org/abs/1507.02608",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/arges_2018.pdf",
     "successors": [],
     "sources": [
       "https://cran.r-project.org/web/packages/pcalg/index.html"
@@ -121,7 +121,7 @@
       "url": "https://www.ijcai.org/Proceedings/11/Papers/364.pdf",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/astar-bn_2011.pdf",
     "successors": [],
     "sources": [
       "https://www.ijcai.org/Proceedings/11/Papers/364.pdf"
@@ -151,7 +151,7 @@
       "url": "https://arxiv.org/abs/2205.12934",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/avici_2022.pdf",
     "successors": [],
     "sources": [
       "https://arxiv.org/abs/2205.12934"
@@ -182,7 +182,7 @@
       "url": "https://arxiv.org/abs/2310.17679",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/boss_2023.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
@@ -214,7 +214,7 @@
       "url": "https://jmlr.org/papers/v7/silva06a.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/bpc_2006.pdf",
     "successors": [
       "fofc",
       "ftfc"
@@ -281,7 +281,7 @@
       "url": "https://arxiv.org/abs/2106.02234",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/cam-uv_2021.pdf",
     "successors": [],
     "sources": [
       "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
@@ -313,7 +313,7 @@
       "url": "https://arxiv.org/abs/1302.3599",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/ccd_1996.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
@@ -344,7 +344,7 @@
       "url": "https://www.jmlr.org/papers/v21/19-232.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/cd-nod_2020.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
@@ -406,7 +406,7 @@
       "url": "https://arxiv.org/abs/2105.06631",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/corl_2021.pdf",
     "successors": [],
     "sources": [
       "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
@@ -437,7 +437,7 @@
       "url": "https://arxiv.org/abs/1206.6843",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/cpc_2006.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
@@ -467,7 +467,7 @@
       "url": "https://arxiv.org/abs/2204.04875",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/csiva_2022.pdf",
     "successors": [],
     "sources": [
       "https://arxiv.org/abs/2204.04875"
@@ -498,7 +498,7 @@
       "url": "https://arxiv.org/abs/1904.10098",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/dag-gnn_2019.pdf",
     "successors": [],
     "sources": [
       "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
@@ -528,7 +528,7 @@
       "url": "https://arxiv.org/abs/2209.08037",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/dagma_2022.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
@@ -559,7 +559,7 @@
       "url": "https://arxiv.org/abs/2007.01754",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/dcdi_2020.pdf",
     "successors": [],
     "sources": [
       "https://arxiv.org/abs/2007.01754"
@@ -591,7 +591,7 @@
       "url": "https://www.jmlr.org/papers/v12/shimizu11a.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/directlingam_2011.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
@@ -626,7 +626,7 @@
       "url": "https://arxiv.org/abs/2002.00498",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/dynotears_2020.pdf",
     "successors": [],
     "sources": [
       "https://arxiv.org/abs/2002.00498"
@@ -657,7 +657,7 @@
       "url": "https://arxiv.org/abs/2107.10483",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/enco_2021.pdf",
     "successors": [],
     "sources": [
       "https://arxiv.org/abs/2107.10483"
@@ -688,7 +688,7 @@
       "url": "https://arxiv.org/abs/1206.6875",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/exact-search-dp_2006.pdf",
     "successors": [],
     "sources": [
       "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
@@ -750,7 +750,7 @@
       "url": "https://arxiv.org/abs/1302.4983",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/fci_1995.pdf",
     "successors": [
       "rfci",
       "fci+",
@@ -790,7 +790,7 @@
       "url": "https://arxiv.org/abs/1309.6824",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/fci-plus_2013.pdf",
     "successors": [],
     "sources": [
       "https://cran.r-project.org/web/packages/pcalg/index.html"
@@ -855,7 +855,7 @@
       "url": "https://arxiv.org/abs/2404.06969",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/fip_2024.pdf",
     "successors": [],
     "sources": [
       "https://arxiv.org/abs/2404.06969"
@@ -886,7 +886,7 @@
       "url": "https://www.kdd.org/kdd2016/papers/files/rpp0520-kummerfeldA.pdf",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/fofc_2016.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
@@ -948,7 +948,7 @@
       "url": "https://arxiv.org/abs/1911.07420",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/gae-causal_2019.pdf",
     "successors": [],
     "sources": [
       "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
@@ -979,7 +979,7 @@
       "url": "https://jmlr.org/papers/v3/chickering02b.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/ges_2002.pdf",
     "successors": [
       "fges",
       "images",
@@ -1017,7 +1017,7 @@
       "url": "https://proceedings.mlr.press/v52/ogarrio16.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/gfci_2016.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
@@ -1049,7 +1049,7 @@
       "url": "https://arxiv.org/abs/1104.2808",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/gies_2012.pdf",
     "successors": [],
     "sources": [
       "https://cran.r-project.org/web/packages/pcalg/index.html"
@@ -1079,7 +1079,7 @@
       "url": "https://arxiv.org/abs/2010.04917",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/gin_2020.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
@@ -1110,7 +1110,7 @@
       "url": "https://arxiv.org/abs/2006.10201",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/golem_2020.pdf",
     "successors": [],
     "sources": [
       "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
@@ -1141,7 +1141,7 @@
       "url": "https://arxiv.org/abs/1906.02226",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/gran-dag_2020.pdf",
     "successors": [],
     "sources": [
       "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
@@ -1205,7 +1205,7 @@
       "url": "https://arxiv.org/abs/2206.05421",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/grasp_2022.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
@@ -1236,7 +1236,7 @@
       "url": "https://proceedings.neurips.cc/paper_files/paper/1999/hash/5d79099fcdf499f12b79770834c0164a-Abstract.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/grow-shrink_1999.pdf",
     "successors": [
       "iamb"
     ],
@@ -1268,7 +1268,7 @@
       "url": "https://arxiv.org/abs/1302.6815",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/hill-climbing_1995.pdf",
     "successors": [
       "tabu",
       "mmhc",
@@ -1337,7 +1337,7 @@
       "url": "https://jmlr.org/papers/v7/shimizu06a.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/ica-lingam_2006.pdf",
     "successors": [
       "directlingam",
       "var-lingam",
@@ -1375,7 +1375,7 @@
       "url": "https://staff.fnwi.uva.nl/j.m.mooij/articles/ai2012.pdf",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/igci_2012.pdf",
     "successors": [],
     "sources": [
       "https://github.com/cdt15/lingam"
@@ -1406,7 +1406,7 @@
       "url": "https://papers.neurips.cc/paper/7164-permutation-based-causal-inference-algorithms-with-interventions",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/igsp_2017.pdf",
     "successors": [
       "ut-igsp"
     ],
@@ -1470,7 +1470,7 @@
       "url": "https://arxiv.org/abs/1611.10351",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/jci_2016.pdf",
     "successors": [],
     "sources": [
       "https://arxiv.org/abs/1611.10351"
@@ -1502,7 +1502,7 @@
       "url": "https://arxiv.org/abs/2306.12896",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/jpcmci-plus_2023.pdf",
     "successors": [],
     "sources": [
       "https://jakobrunge.github.io/tigramite/"
@@ -1533,7 +1533,7 @@
       "url": "https://arxiv.org/abs/2210.01798",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/latent-hierarchical-rank_2022.pdf",
     "successors": [
       "rlcd"
     ],
@@ -1566,7 +1566,7 @@
       "url": "https://proceedings.mlr.press/v177/zeng22a.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/lim_2022.pdf",
     "successors": [],
     "sources": [
       "https://github.com/cdt15/lingam"
@@ -1598,7 +1598,7 @@
       "url": "https://arxiv.org/abs/1206.3273",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/ling-d_2008.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
@@ -1629,7 +1629,7 @@
       "url": "https://proceedings.neurips.cc/paper/2020/hash/94e70705efae423efda1088614128d0b-Abstract.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/lpcmci_2020.pdf",
     "successors": [],
     "sources": [
       "https://jakobrunge.github.io/tigramite/"
@@ -1660,7 +1660,7 @@
       "url": "https://arxiv.org/abs/1910.08527",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/mcsl_2019.pdf",
     "successors": [],
     "sources": [
       "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
@@ -1691,7 +1691,7 @@
       "url": "https://pages.mtu.edu/~lebrown/supplements/mmhc_paper/paper_online.pdf",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/mmhc_2006.pdf",
     "successors": [],
     "sources": [
       "https://www.bnlearn.com/documentation/man/structure.learning.html"
@@ -1722,7 +1722,7 @@
       "url": "https://arxiv.org/abs/1803.01422",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/notears_2018.pdf",
     "successors": [
       "notears-mlp",
       "notears-sob",
@@ -1759,7 +1759,7 @@
       "url": "https://proceedings.mlr.press/v108/zheng20a.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/notears-mlp_2020.pdf",
     "successors": [],
     "sources": [
       "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
@@ -1790,7 +1790,7 @@
       "url": "https://proceedings.mlr.press/v108/zheng20a.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/notears-sob_2020.pdf",
     "successors": [],
     "sources": [
       "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
@@ -1860,7 +1860,7 @@
       "url": "https://arxiv.org/abs/1610.00378",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/pc-max_2016.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
@@ -1891,7 +1891,7 @@
       "url": "https://arxiv.org/abs/1211.3295",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/pc-stable_2014.pdf",
     "successors": [],
     "sources": [
       "https://www.bnlearn.com/documentation/man/structure.learning.html"
@@ -1922,7 +1922,7 @@
       "url": "https://arxiv.org/abs/1702.07007",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/pcmci_2019.pdf",
     "successors": [],
     "sources": [
       "https://jakobrunge.github.io/tigramite/"
@@ -1954,7 +1954,7 @@
       "url": "https://arxiv.org/abs/2003.03685",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/pcmci-plus_2020.pdf",
     "successors": [
       "lpcmci",
       "rpcmci",
@@ -1988,7 +1988,7 @@
       "url": "https://arxiv.org/abs/1205.2599",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/pnl_2009.pdf",
     "successors": [],
     "sources": [
       "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
@@ -2020,7 +2020,7 @@
       "url": "https://arxiv.org/abs/2001.04197",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/rcd_2020.pdf",
     "successors": [],
     "sources": [
       "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html",
@@ -2052,7 +2052,7 @@
       "url": "https://arxiv.org/abs/1309.6779",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/resit_2014.pdf",
     "successors": [],
     "sources": [
       "https://github.com/cdt15/lingam"
@@ -2083,7 +2083,7 @@
       "url": "https://arxiv.org/abs/1104.5617",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/rfci_2012.pdf",
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
@@ -2115,7 +2115,7 @@
       "url": "https://arxiv.org/abs/2210.14706",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/rhino_2022.pdf",
     "successors": [],
     "sources": [
       "https://arxiv.org/abs/2210.14706"
@@ -2146,7 +2146,7 @@
       "url": "https://arxiv.org/abs/1906.04477",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/rl-bic_2019.pdf",
     "successors": [
       "corl"
     ],
@@ -2179,7 +2179,7 @@
       "url": "https://arxiv.org/abs/2312.11001",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/rlcd_2023.pdf",
     "successors": [],
     "sources": [
       "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
@@ -2210,7 +2210,7 @@
       "url": "https://arxiv.org/abs/2007.00267",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/rpcmci_2020.pdf",
     "successors": [],
     "sources": [
       "https://jakobrunge.github.io/tigramite/"
@@ -2240,7 +2240,7 @@
       "url": "https://arxiv.org/abs/2402.01929",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/sea_2024.pdf",
     "successors": [],
     "sources": [
       "https://arxiv.org/abs/2402.01929"
@@ -2270,7 +2270,7 @@
       "url": "https://arxiv.org/abs/1307.0366",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/sp_2018.pdf",
     "successors": [
       "grasp",
       "boss"
@@ -2305,7 +2305,7 @@
       "url": "https://proceedings.mlr.press/v92/malinsky18a.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/svar-fci_2018.pdf",
     "successors": [],
     "sources": [
       "https://proceedings.mlr.press/v92/malinsky18a.html"
@@ -2335,7 +2335,7 @@
       "url": "https://arxiv.org/abs/1302.6815",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/tabu_1995.pdf",
     "successors": [],
     "sources": [
       "https://www.bnlearn.com/documentation/man/structure.learning.html"
@@ -2430,7 +2430,7 @@
       "url": "https://arxiv.org/abs/2105.10884",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/ttpm_2021.pdf",
     "successors": [],
     "sources": [
       "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
@@ -2462,7 +2462,7 @@
       "url": "https://www.jmlr.org/papers/v11/hyvarinen10a.html",
       "url_verified": true
     },
-    "pdf": null,
+    "pdf": "papers/var-lingam_2010.pdf",
     "successors": [
       "varma-lingam"
     ],
