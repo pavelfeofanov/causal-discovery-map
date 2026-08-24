@@ -1,5 +1,39 @@
 [
   {
+    "id": "anm",
+    "name": "ANM",
+    "full_name": "Additive Noise Model (nonlinear causal discovery)",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "pairwise/DAG causal direction",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "nonlinear function with additive independent noise",
+      "generic non-invertibility for identifiability"
+    ],
+    "year": 2009,
+    "paper": {
+      "title": "Nonlinear causal discovery with additive noise models",
+      "authors": "Patrik O. Hoyer, Dominik Janzing, Joris M. Mooij, Jonas Peters, Bernhard Scholkopf",
+      "venue": "Advances in Neural Information Processing Systems 21 (NIPS 2008)",
+      "year": 2009,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://papers.nips.cc/paper/3548-nonlinear-causal-discovery-with-additive-noise-models",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "cam",
+      "cam-uv"
+    ],
+    "sources": [
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+    ],
+    "notes": "Presented at NeurIPS/NIPS 2008 conference, published in the 2009 proceedings volume (NeurIPS numbering convention)."
+  },
+  {
     "id": "boss",
     "name": "BOSS",
     "full_name": "Best Order Score Search",
@@ -26,7 +60,8 @@
     "pdf": null,
     "successors": [],
     "sources": [
-      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
     ],
     "notes": "Tetrad also offers BOSS-FCI (BOSS + FCI-style latent-variable refinement) as a pipeline combination rather than a separately published algorithm."
   },
@@ -98,6 +133,37 @@
     "notes": "Open access on Project Euclid; decouples causal order search from edge selection via sparse regression."
   },
   {
+    "id": "cam-uv",
+    "name": "CAM-UV",
+    "full_name": "Causal Additive Models with Unobserved Variables",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "DAG with latent confounder indicators",
+    "handles_latent": true,
+    "key_assumptions": [
+      "additive noise",
+      "nonlinearity",
+      "allows unobserved common causes"
+    ],
+    "year": 2021,
+    "paper": {
+      "title": "Discovery of Causal Additive Models in the Presence of Unobserved Variables",
+      "authors": "Takashi Nicholas Maeda, Shohei Shimizu",
+      "venue": "Proceedings of the 37th Conference on Uncertainty in Artificial Intelligence (UAI 2021), PMLR vol. 161",
+      "year": 2021,
+      "arxiv": "2106.02234",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2106.02234",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+    ],
+    "notes": "Extends CAM (Buhlmann/Peters/Ernest) to tolerate unobserved confounding."
+  },
+  {
     "id": "ccd",
     "name": "CCD",
     "full_name": "Cyclic Causal Discovery",
@@ -155,7 +221,8 @@
     "pdf": null,
     "successors": [],
     "sources": [
-      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
     ],
     "notes": "JMLR version extends an earlier IJCAI 2017 paper by a subset of the same authors on the same method."
   },
@@ -253,6 +320,37 @@
     "notes": "Non-iterative alternative to the original ICA-based LiNGAM, using repeated regression and independence testing to find the causal order directly."
   },
   {
+    "id": "exact-search-dp",
+    "name": "Exact Search (DP)",
+    "full_name": "Dynamic-programming exact search for globally optimal Bayesian network structure",
+    "family": "score-based",
+    "data_regime": "iid",
+    "output": "DAG (globally score-optimal)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "decomposable score",
+      "exponential time/space in number of variables"
+    ],
+    "year": 2006,
+    "paper": {
+      "title": "A Simple Approach for Finding the Globally Optimal Bayesian Network Structure",
+      "authors": "Tomi Silander, Petri Myllymaki",
+      "venue": "Proceedings of the 22nd Conference on Uncertainty in Artificial Intelligence (UAI 2006)",
+      "year": 2006,
+      "arxiv": "1206.6875",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1206.6875",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+    ],
+    "notes": "Dynamic-programming exact search over all node subsets; causal-learn's 'Exact Search' module implements both this DP approach and an A*-based variant."
+  },
+  {
     "id": "fask",
     "name": "FASK",
     "full_name": "Fast Adjacency Skewness",
@@ -316,7 +414,8 @@
       "svar-fci"
     ],
     "sources": [
-      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
     ],
     "notes": "arXiv:1302.4983 is a retroactively posted copy of the original 1995 UAI paper."
   },
@@ -417,6 +516,42 @@
     "notes": "Springer publisher page repeatedly redirected to a login wall during fetch attempts, so DBLP record used as the verified URL instead of the constructed publisher link."
   },
   {
+    "id": "ges",
+    "name": "GES",
+    "full_name": "Greedy Equivalence Search",
+    "family": "score-based",
+    "data_regime": "iid",
+    "output": "CPDAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "decomposable score"
+    ],
+    "year": 2002,
+    "paper": {
+      "title": "Optimal Structure Identification With Greedy Search",
+      "authors": "David Maxwell Chickering",
+      "venue": "Journal of Machine Learning Research 3, 507-554",
+      "year": 2002,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://jmlr.org/papers/v3/chickering02b.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "fges",
+      "images",
+      "gies",
+      "arges"
+    ],
+    "sources": [
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+    ],
+    "notes": "Two-phase (forward/backward) greedy search over the space of CPDAGs; proves Meek's conjecture. FGES is the parallelized/optimized successor."
+  },
+  {
     "id": "gfci",
     "name": "GFCI",
     "full_name": "Greedy Fast Causal Inference",
@@ -478,6 +613,40 @@
     "notes": ""
   },
   {
+    "id": "granger",
+    "name": "Granger causality",
+    "full_name": "Granger causality (econometric/cross-spectral test)",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "pairwise directed lagged-causal relations",
+    "handles_latent": false,
+    "key_assumptions": [
+      "stationarity",
+      "linearity (in the original formulation)",
+      "no unmeasured common driver of both series",
+      "predictive precedence implies causal influence"
+    ],
+    "year": 1969,
+    "paper": {
+      "title": "Investigating Causal Relations by Econometric Models and Cross-Spectral Methods",
+      "authors": "Clive W. J. Granger",
+      "venue": "Econometrica 37(3), 424-438",
+      "year": 1969,
+      "arxiv": null,
+      "doi": "10.2307/1912791",
+      "url": "https://ideas.repec.org/a/ecm/emetrp/v37y1969i3p424-38.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "pcmci"
+    ],
+    "sources": [
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+    ],
+    "notes": "Not a graph-discovery algorithm per se but the foundational pairwise time-series causality test that the field's 'Granger and its nonlinear variants' descend from. JSTOR/Econometrica publisher pages blocked automated fetch; RePEc bibliographic page used as verified URL."
+  },
+  {
     "id": "grasp",
     "name": "GRaSP",
     "full_name": "Greedy Relaxations of the Sparsest Permutation algorithm",
@@ -503,7 +672,8 @@
     "pdf": null,
     "successors": [],
     "sources": [
-      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
     ],
     "notes": "Extends the Sparsest Permutation (SP) algorithm with a 'tuck' operation for tractable greedy search."
   },
@@ -638,7 +808,8 @@
       "pc-max"
     ],
     "sources": [
-      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
+      "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
     ],
     "notes": "Publisher page returns 200 but article is paywalled; no free PDF located during library-list pass."
   },
@@ -674,6 +845,67 @@
     "notes": "Same adjacency search as PC; differs only in the collider-orientation rule (chooses the separating set that maximizes p-value instead of CPC's voting rule)."
   },
   {
+    "id": "pnl",
+    "name": "PNL",
+    "full_name": "Post-Nonlinear causal model",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "pairwise/DAG causal direction",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "post-nonlinear functional form (nonlinear cause effect, then monotonic distortion, plus additive noise)"
+    ],
+    "year": 2009,
+    "paper": {
+      "title": "On the Identifiability of the Post-Nonlinear Causal Model",
+      "authors": "Kun Zhang, Aapo Hyvarinen",
+      "venue": "Proceedings of the 25th Conference on Uncertainty in Artificial Intelligence (UAI 2009)",
+      "year": 2009,
+      "arxiv": "1205.2599",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1205.2599",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "rcd",
+    "name": "RCD",
+    "full_name": "Repetitive Causal Discovery",
+    "family": "functional-causal-model",
+    "data_regime": "iid",
+    "output": "graph with directed and bidirected edges (latent confounders marked)",
+    "handles_latent": true,
+    "key_assumptions": [
+      "linearity",
+      "non-Gaussian noise",
+      "allows latent confounders (not causal sufficiency)"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "RCD: Repetitive causal discovery of linear non-Gaussian acyclic models with latent confounders",
+      "authors": "Takashi Nicholas Maeda, Shohei Shimizu",
+      "venue": "Proceedings of the 23rd International Conference on Artificial Intelligence and Statistics (AISTATS 2020), PMLR vol. 108",
+      "year": 2020,
+      "arxiv": "2001.04197",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2001.04197",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+    ],
+    "notes": ""
+  },
+  {
     "id": "rfci",
     "name": "RFCI",
     "full_name": "Really Fast Causal Inference",
@@ -703,6 +935,37 @@
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
     ],
     "notes": "Skips some adjacency checks relative to FCI in exchange for speed; output is a slightly less informative PAG-like object but asymptotically correct causal information."
+  },
+  {
+    "id": "rlcd",
+    "name": "RLCD",
+    "full_name": "Rank-based Latent Causal Discovery",
+    "family": "latent-variable",
+    "data_regime": "iid",
+    "output": "causal graph over measured and latent variables with cardinalities",
+    "handles_latent": true,
+    "key_assumptions": [
+      "linearity",
+      "rank-deficiency of covariance sub-blocks reveals latent structure",
+      "latents may be causally related to each other"
+    ],
+    "year": 2023,
+    "paper": {
+      "title": "A Versatile Causal Discovery Framework to Allow Causally-Related Hidden Variables",
+      "authors": "Xinshuai Dong, Biwei Huang, Ignavier Ng, Xiangchen Song, Yujia Zheng, Songyao Jin, Roberto Legaspi, Peter Spirtes, Kun Zhang",
+      "venue": "arXiv preprint (ICLR 2024)",
+      "year": 2023,
+      "arxiv": "2312.11001",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2312.11001",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+    ],
+    "notes": ""
   },
   {
     "id": "sp",
@@ -736,5 +999,39 @@
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
     ],
     "notes": "Exhaustive over permutations in the worst case; GRaSP and BOSS are practical relaxations."
+  },
+  {
+    "id": "var-lingam",
+    "name": "VAR-LiNGAM",
+    "full_name": "Structural Vector Autoregression Model estimation using Non-Gaussianity",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "structural VAR (instantaneous + lagged DAG)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "linearity",
+      "non-Gaussian noise",
+      "stationarity"
+    ],
+    "year": 2010,
+    "paper": {
+      "title": "Estimation of a Structural Vector Autoregression Model Using Non-Gaussianity",
+      "authors": "Aapo Hyvarinen, Kun Zhang, Shohei Shimizu, Patrik O. Hoyer",
+      "venue": "Journal of Machine Learning Research 11, 1709-1731",
+      "year": 2010,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://www.jmlr.org/papers/v11/hyvarinen10a.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "varma-lingam"
+    ],
+    "sources": [
+      "https://causal-learn.readthedocs.io/en/latest/search_methods_index/index.html"
+    ],
+    "notes": "Combines LiNGAM's non-Gaussian instantaneous-effects model with autoregressive lagged effects."
   }
 ]
