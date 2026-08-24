@@ -1510,6 +1510,39 @@
     "notes": "Handles several datasets of the same system sharing time-dependent and dataset-specific (spatial) contexts, some of which may be latent."
   },
   {
+    "id": "latent-hierarchical-rank",
+    "name": "Latent Hierarchical Structure Discovery (rank-constraint)",
+    "full_name": "Latent Hierarchical Causal Structure Discovery with Rank Constraints",
+    "family": "latent-variable",
+    "data_regime": "iid",
+    "output": "hierarchical causal graph over measured and latent variables, with latent cardinalities",
+    "handles_latent": true,
+    "key_assumptions": [
+      "linearity",
+      "rank deficiency of covariance sub-matrices reveals hierarchical latent structure",
+      "latents may form a multi-layer hierarchy (not just a single layer of factors)"
+    ],
+    "year": 2022,
+    "paper": {
+      "title": "Latent Hierarchical Causal Structure Discovery with Rank Constraints",
+      "authors": "Biwei Huang, Charles Jia Han Low, Feng Xie, Clark Glymour, Kun Zhang",
+      "venue": "Advances in Neural Information Processing Systems 35 (NeurIPS 2022)",
+      "year": 2022,
+      "arxiv": "2210.01798",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2210.01798",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "rlcd"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2210.01798"
+    ],
+    "notes": "Represents the 'hierarchical models' checklist item for the latent-variable family; generalizes single-layer latent-factor discovery (BPC/FOFC/FTFC) to multi-layer latent hierarchies using rank constraints. RLCD (already catalogued) is a later, more versatile method from an overlapping author group."
+  },
+  {
     "id": "lim",
     "name": "LiM",
     "full_name": "Linear Mixed causal model",
@@ -2308,6 +2341,37 @@
       "https://www.bnlearn.com/documentation/man/structure.learning.html"
     ],
     "notes": "Tabu search is a general local-search metaheuristic (Glover, 1989) applied to the same score-and-search BN structure learning setting as hill-climbing, allowing temporarily score-worsening moves to escape local optima; bnlearn's tabu() adds a tabu list on top of the same hc() move set. No single dedicated 'tabu for BNs' paper was located distinct from the generic hill-climbing/score-search literature."
+  },
+  {
+    "id": "tcdf",
+    "name": "TCDF",
+    "full_name": "Temporal Causal Discovery Framework",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "time-lagged causal graph with estimated delays",
+    "handles_latent": false,
+    "key_assumptions": [
+      "stationarity",
+      "causal relations expressed as learnable temporal convolutional dependencies",
+      "attention weights used as an interpretable proxy for causal influence, validated by a post-hoc causal-validation step"
+    ],
+    "year": 2019,
+    "paper": {
+      "title": "Causal Discovery with Attention-Based Convolutional Neural Networks",
+      "authors": "Meike Nauta, Doina Bucur, Christin Seifert",
+      "venue": "Machine Learning and Knowledge Extraction 1(1), 312-340",
+      "year": 2019,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://github.com/M-Nauta/TCDF",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/M-Nauta/TCDF"
+    ],
+    "notes": "Nonlinear/deep-learning variant in the Granger-causality tradition, representing the 'Granger and its nonlinear variants' checklist item. MDPI publisher page returned HTTP 403 to automated fetch; the paper's own open-source GitHub repository (which reproduces the exact citation) was used as the verified URL instead."
   },
   {
     "id": "tsfci",
