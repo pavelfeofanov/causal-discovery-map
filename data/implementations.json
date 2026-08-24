@@ -12020,5 +12020,1313 @@
     ],
     "last_release": null,
     "notes": "Проверены: полное дерево репозитория microsoft/causica (src/causica/*, research_experiments/*, examples/*, README.md) через gh api repos/microsoft/causica/git/trees/main?recursive=true. causica сфокусирован на DECI и его расширениях (FiP, cond-fip, ранее Rhino/DDECI) плюс исследовательские поддиректории (scotch, avid — не входят в каталог отдельными записями, не относятся к структурному обучению в классическом смысле). Метод отсутствует."
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "avici",
+    "kind": "library",
+    "entrypoint": "avici.load_pretrained / avici.AVICIModel",
+    "url": "https://github.com/larslorch/avici/blob/main/avici/pretrain.py",
+    "docs_url": "https://github.com/larslorch/avici/blob/main/README.md",
+    "language": "python",
+    "level": 2,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici/pretrain.py",
+      "https://github.com/larslorch/avici/blob/main/avici/__init__.py",
+      "https://github.com/larslorch/avici/blob/main/README.md",
+      "https://github.com/larslorch/avici/blob/main/example-pretrained/example.py"
+    ],
+    "last_release": "2025-01-03",
+    "notes": "avici (larslorch/avici, авторская референсная реализация): версия 1.0.7 (PyPI, verified via pypi.org/pypi/avici/json), опубликована 2025-01-03. GitHub Releases пуст (тегов нет). Последний содержательный коммит: 2025-02-11 (Lars Lorch, merge PR #6 'restricted python version'; ботов не найдено). Распространяется через PyPI (avici). Библиотека — JAX-реализация авторов статьи (NeurIPS 2022), с собственными точками входа (avici.load_pretrained, AVICIModel, simulate_data), README с инструкциями и example-pretrained/example.ipynb, example-custom/ для обучения на своих данных. Не хватает до 3: не найдено формальной директории tests/ или юнит-тестов в репозитории (проверено полное дерево репозитория) — при этом документация и примеры (README, example-pretrained/example.ipynb, example-custom/) полноценные."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "das",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "deci",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "nogam",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "psi-fci",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "score-topo",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "avici",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/larslorch/avici/blob/main/avici"
+    ],
+    "last_release": null,
+    "notes": "avici (larslorch/avici) — узкоспециализированная библиотека, реализующая только сам алгоритм AVICI (amortized/foundation-model инференс структуры); других алгоритмов каталога в ней нет по построению."
   }
 ]
