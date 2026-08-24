@@ -3647,5 +3647,1320 @@
     ],
     "last_release": null,
     "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "tigramite",
+    "kind": "library",
+    "entrypoint": "tigramite.pcmci.PCMCI.run_pcmci",
+    "url": "https://github.com/jakobrunge/tigramite/blob/master/tigramite/pcmci.py",
+    "docs_url": "https://jakobrunge.github.io/tigramite/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/pcmci.py",
+      "https://jakobrunge.github.io/tigramite/",
+      "https://github.com/jakobrunge/tigramite/blob/master/tests/test_pcmci_calculations.py"
+    ],
+    "last_release": "2026-01-14",
+    "notes": "tigramite (jakobrunge/tigramite): версия 5.2.10.1 (PyPI, verified via pypi.org/pypi/tigramite/json), опубликована 2026-01-14T22:43:23Z. ВАЖНО: GitHub Releases показывает только тег 5.2.1.25 (2023-03-17) — релизные теги на GitHub не синхронизированы с фактическими выпусками на PyPI, дата релиза взята из PyPI API напрямую. Последний содержательный коммит: 2026-01-14 (Jakob Runge, 'updated pval computation in ParCorr and variants when doing a shuffle test, fixed test suites'; проверено через gh api repos/jakobrunge/tigramite/commits, ботов не найдено). Распространяется через PyPI (tigramite). Список классов и их статус сверены с jakobrunge.github.io/tigramite/."
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "tigramite",
+    "kind": "library",
+    "entrypoint": "tigramite.pcmci.PCMCI.run_pcmciplus",
+    "url": "https://github.com/jakobrunge/tigramite/blob/master/tigramite/pcmci.py",
+    "docs_url": "https://jakobrunge.github.io/tigramite/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/pcmci.py",
+      "https://jakobrunge.github.io/tigramite/",
+      "https://github.com/jakobrunge/tigramite/blob/master/tests/test_pcmci_calculations.py"
+    ],
+    "last_release": "2026-01-14",
+    "notes": "tigramite (jakobrunge/tigramite): версия 5.2.10.1 (PyPI, verified via pypi.org/pypi/tigramite/json), опубликована 2026-01-14T22:43:23Z. ВАЖНО: GitHub Releases показывает только тег 5.2.1.25 (2023-03-17) — релизные теги на GitHub не синхронизированы с фактическими выпусками на PyPI, дата релиза взята из PyPI API напрямую. Последний содержательный коммит: 2026-01-14 (Jakob Runge, 'updated pval computation in ParCorr and variants when doing a shuffle test, fixed test suites'; проверено через gh api repos/jakobrunge/tigramite/commits, ботов не найдено). Распространяется через PyPI (tigramite). Список классов и их статус сверены с jakobrunge.github.io/tigramite/. run_pcmciplus() — отдельный документированный метод (не просто параметр) того же класса PCMCI, покрыт тестами."
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "tigramite",
+    "kind": "library",
+    "entrypoint": "tigramite.lpcmci.LPCMCI.run_lpcmci",
+    "url": "https://github.com/jakobrunge/tigramite/blob/master/tigramite/lpcmci.py",
+    "docs_url": "https://jakobrunge.github.io/tigramite/",
+    "language": "python",
+    "level": 1,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/lpcmci.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": "2026-01-14",
+    "notes": "tigramite (jakobrunge/tigramite): версия 5.2.10.1 (PyPI, verified via pypi.org/pypi/tigramite/json), опубликована 2026-01-14T22:43:23Z. ВАЖНО: GitHub Releases показывает только тег 5.2.1.25 (2023-03-17) — релизные теги на GitHub не синхронизированы с фактическими выпусками на PyPI, дата релиза взята из PyPI API напрямую. Последний содержательный коммит: 2026-01-14 (Jakob Runge, 'updated pval computation in ParCorr and variants when doing a shuffle test, fixed test suites'; проверено через gh api repos/jakobrunge/tigramite/commits, ботов не найдено). Распространяется через PyPI (tigramite). Список классов и их статус сверены с jakobrunge.github.io/tigramite/. Не хватает до 3: официальная документация сама помечает LPCMCI как 'Experimental (default settings still being tuned)' (jakobrunge.github.io/tigramite/); в tests/ нет отдельного test_lpcmci*.py."
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "tigramite",
+    "kind": "library",
+    "entrypoint": "tigramite.rpcmci.RPCMCI.run_rpcmci",
+    "url": "https://github.com/jakobrunge/tigramite/blob/master/tigramite/rpcmci.py",
+    "docs_url": "https://jakobrunge.github.io/tigramite/",
+    "language": "python",
+    "level": 2,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/rpcmci.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": "2026-01-14",
+    "notes": "tigramite (jakobrunge/tigramite): версия 5.2.10.1 (PyPI, verified via pypi.org/pypi/tigramite/json), опубликована 2026-01-14T22:43:23Z. ВАЖНО: GitHub Releases показывает только тег 5.2.1.25 (2023-03-17) — релизные теги на GitHub не синхронизированы с фактическими выпусками на PyPI, дата релиза взята из PyPI API напрямую. Последний содержательный коммит: 2026-01-14 (Jakob Runge, 'updated pval computation in ParCorr and variants when doing a shuffle test, fixed test suites'; проверено через gh api repos/jakobrunge/tigramite/commits, ботов не найдено). Распространяется через PyPI (tigramite). Список классов и их статус сверены с jakobrunge.github.io/tigramite/. Не хватает до 3: класс и метод документированы (со ссылкой на Saggioro et al. 2020, Chaos), в repo есть активная поддержка (коммит 'updated error handling in RPCMCI'), но в tests/ нет отдельного test_rpcmci*.py — не покрыт юнит-тестами."
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "tigramite",
+    "kind": "library",
+    "entrypoint": "tigramite.jpcmciplus.JPCMCIplus.run_jpcmciplus",
+    "url": "https://github.com/jakobrunge/tigramite/blob/master/tigramite/jpcmciplus.py",
+    "docs_url": "https://jakobrunge.github.io/tigramite/",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/jpcmciplus.py",
+      "https://jakobrunge.github.io/tigramite/",
+      "https://github.com/jakobrunge/tigramite/blob/master/tests/test_jpcmciplus_calculations.py"
+    ],
+    "last_release": "2026-01-14",
+    "notes": "tigramite (jakobrunge/tigramite): версия 5.2.10.1 (PyPI, verified via pypi.org/pypi/tigramite/json), опубликована 2026-01-14T22:43:23Z. ВАЖНО: GitHub Releases показывает только тег 5.2.1.25 (2023-03-17) — релизные теги на GitHub не синхронизированы с фактическими выпусками на PyPI, дата релиза взята из PyPI API напрямую. Последний содержательный коммит: 2026-01-14 (Jakob Runge, 'updated pval computation in ParCorr and variants when doing a shuffle test, fixed test suites'; проверено через gh api repos/jakobrunge/tigramite/commits, ботов не найдено). Распространяется через PyPI (tigramite). Список классов и их статус сверены с jakobrunge.github.io/tigramite/."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "tigramite",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/jakobrunge/tigramite/blob/master/tigramite/__init__.py",
+      "https://jakobrunge.github.io/tigramite/"
+    ],
+    "last_release": null,
+    "notes": "Проверены: список файлов tigramite/ (causal_effects, causal_mediation, data_processing, graphs, independence_tests, jpcmciplus, lpcmci, models, pcmci, pcmci_base, plotting, rpcmci, toymodels) и обзор классов на jakobrunge.github.io/tigramite/. tigramite сфокусирован на time-series constraint-based методах семейства (P)CMCI(+); Granger causality, tsFCI, SVAR-FCI, TCDF, Rhino и iid-методы (PC/FCI/GES/LiNGAM/NOTEARS/...) в нём не реализованы."
   }
 ]
