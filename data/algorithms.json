@@ -35,6 +35,36 @@
     "notes": "Presented at NeurIPS/NIPS 2008 conference, published in the 2009 proceedings volume (NeurIPS numbering convention)."
   },
   {
+    "id": "aracne",
+    "name": "ARACNE",
+    "full_name": "Algorithm for the Reconstruction of Accurate Cellular Networks",
+    "family": "other",
+    "data_regime": "iid",
+    "output": "undirected mutual-information network (regulatory network)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "pairwise mutual information above threshold implies interaction",
+      "data processing inequality used to prune indirect edges"
+    ],
+    "year": 2006,
+    "paper": {
+      "title": "ARACNE: An Algorithm for the Reconstruction of Gene Regulatory Networks in a Mammalian Cellular Context",
+      "authors": "Adam A. Margolin, Ilya Nemenman, Katia Basso, Ulf Klein, Chris Wiggins, Gustavo Stolovitzky, Riccardo Dalla Favera, Andrea Califano",
+      "venue": "BMC Bioinformatics 7(Suppl 1), S7",
+      "year": 2006,
+      "arxiv": "q-bio/0410037",
+      "doi": "10.1186/1471-2105-7-S1-S7",
+      "url": "https://arxiv.org/abs/q-bio/0410037",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://www.bnlearn.com/documentation/man/structure.learning.html"
+    ],
+    "notes": "Network-reconstruction method from computational biology (uses the data-processing inequality to prune indirect mutual-information edges); does not orient edges into a causal DAG, included because bnlearn documents it alongside its causal structure-learning algorithms."
+  },
+  {
     "id": "arges",
     "name": "ARGES",
     "full_name": "Adaptively Restricted Greedy Equivalence Search",
@@ -260,6 +290,36 @@
     "notes": "JMLR version extends an earlier IJCAI 2017 paper by a subset of the same authors on the same method."
   },
   {
+    "id": "chow-liu",
+    "name": "Chow-Liu",
+    "full_name": "Chow-Liu tree approximation",
+    "family": "other",
+    "data_regime": "iid",
+    "output": "undirected/directed tree (dependence tree)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "true distribution is well approximated by a first-order dependence tree",
+      "pairwise mutual information as edge weight"
+    ],
+    "year": 1968,
+    "paper": {
+      "title": "Approximating discrete probability distributions with dependence trees",
+      "authors": "C. K. Chow, C. N. Liu",
+      "venue": "IEEE Transactions on Information Theory IT-14(3), 462-467",
+      "year": 1968,
+      "arxiv": null,
+      "doi": "10.1109/TIT.1968.1054142",
+      "url": "https://handwiki.org/wiki/Chow%E2%80%93Liu_tree",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://www.bnlearn.com/documentation/man/structure.learning.html"
+    ],
+    "notes": "Predates modern causal-discovery framing; produces a maximum-weight spanning tree of pairwise mutual informations rather than a general DAG/PAG. IEEE Xplore publisher page did not return readable content to automated fetch; HandWiki mirror used as verified URL for the citation."
+  },
+  {
     "id": "corl",
     "name": "CORL",
     "full_name": "Ordering-based Causal discovery with Reinforcement Learning",
@@ -411,7 +471,8 @@
     "successors": [],
     "sources": [
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html",
-      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
+      "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle",
+      "https://www.bnlearn.com/documentation/man/structure.learning.html"
     ],
     "notes": "Non-iterative alternative to the original ICA-based LiNGAM, using repeated regression and independence testing to find the causal order directly."
   },
@@ -934,6 +995,105 @@
     "notes": "Extends the Sparsest Permutation (SP) algorithm with a 'tuck' operation for tractable greedy search."
   },
   {
+    "id": "grow-shrink",
+    "name": "Grow-Shrink",
+    "full_name": "Grow-Shrink Markov blanket algorithm",
+    "family": "constraint-based",
+    "data_regime": "iid",
+    "output": "Bayesian network structure (via Markov blankets)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness"
+    ],
+    "year": 1999,
+    "paper": {
+      "title": "Bayesian Network Induction via Local Neighborhoods",
+      "authors": "Dimitris Margaritis, Sebastian Thrun",
+      "venue": "Advances in Neural Information Processing Systems 12 (NIPS 1999)",
+      "year": 1999,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://proceedings.neurips.cc/paper_files/paper/1999/hash/5d79099fcdf499f12b79770834c0164a-Abstract.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "iamb"
+    ],
+    "sources": [
+      "https://www.bnlearn.com/documentation/man/structure.learning.html"
+    ],
+    "notes": "First algorithm to use the Markov blanket concept to cut down the number of conditional-independence tests needed for structure learning."
+  },
+  {
+    "id": "hill-climbing",
+    "name": "Hill-Climbing",
+    "full_name": "Greedy hill-climbing search for Bayesian network structure",
+    "family": "score-based",
+    "data_regime": "iid",
+    "output": "DAG (locally score-optimal)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "decomposable score"
+    ],
+    "year": 1995,
+    "paper": {
+      "title": "Learning Bayesian Networks: The Combination of Knowledge and Statistical Data",
+      "authors": "David Heckerman, Dan Geiger, David Maxwell Chickering",
+      "venue": "Machine Learning 20(3), 197-243 (also UAI 1994)",
+      "year": 1995,
+      "arxiv": "1302.6815",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1302.6815",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "tabu",
+      "mmhc",
+      "fges"
+    ],
+    "sources": [
+      "https://www.bnlearn.com/documentation/man/structure.learning.html"
+    ],
+    "notes": "Greedy single-edge-addition/removal/reversal search maximizing a Bayesian-network score (e.g. BDeu, BIC); this Heckerman/Geiger/Chickering paper is the standard citation for the score-and-search formulation bnlearn's hc() implements. Not a single-paper 'invention' so much as the canonical reference for the method."
+  },
+  {
+    "id": "iamb",
+    "name": "IAMB",
+    "full_name": "Incremental Association Markov Blanket",
+    "family": "constraint-based",
+    "data_regime": "iid",
+    "output": "Bayesian network structure (via Markov blankets)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness"
+    ],
+    "year": 2003,
+    "paper": {
+      "title": "Algorithms for Large Scale Markov Blanket Discovery",
+      "authors": "Ioannis Tsamardinos, Constantin F. Aliferis, Alexander Statnikov",
+      "venue": "Proceedings of the 16th International FLAIRS Conference (FLAIRS 2003)",
+      "year": 2003,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://aaai.org/papers/flairs-2003-073/",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [
+      "fast-iamb",
+      "inter-iamb"
+    ],
+    "sources": [
+      "https://www.bnlearn.com/documentation/man/structure.learning.html"
+    ],
+    "notes": "Same paper also introduces the MMPC local-discovery method used inside MMHC; bnlearn additionally offers fast.iamb and inter.iamb variants not separately catalogued here."
+  },
+  {
     "id": "ica-lingam",
     "name": "ICA-LiNGAM",
     "full_name": "Linear Non-Gaussian Acyclic Model (ICA-based)",
@@ -1064,6 +1224,37 @@
       "https://github.com/huawei-noah/trustworthyAI/tree/master/gcastle"
     ],
     "notes": ""
+  },
+  {
+    "id": "mmhc",
+    "name": "MMHC",
+    "full_name": "Max-Min Hill-Climbing",
+    "family": "hybrid",
+    "data_regime": "iid",
+    "output": "DAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "decomposable score"
+    ],
+    "year": 2006,
+    "paper": {
+      "title": "The Max-Min Hill-Climbing Bayesian Network Structure Learning Algorithm",
+      "authors": "Ioannis Tsamardinos, Laura E. Brown, Constantin F. Aliferis",
+      "venue": "Machine Learning 65(1), 31-78",
+      "year": 2006,
+      "arxiv": null,
+      "doi": "10.1007/s10994-006-6889-7",
+      "url": "https://pages.mtu.edu/~lebrown/supplements/mmhc_paper/paper_online.pdf",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://www.bnlearn.com/documentation/man/structure.learning.html"
+    ],
+    "notes": "Combines a constraint-based skeleton restriction (Max-Min Parents-and-Children, MMPC) with greedy score-based hill-climbing for edge orientation."
   },
   {
     "id": "notears",
@@ -1233,6 +1424,37 @@
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
     ],
     "notes": "Same adjacency search as PC; differs only in the collider-orientation rule (chooses the separating set that maximizes p-value instead of CPC's voting rule)."
+  },
+  {
+    "id": "pc-stable",
+    "name": "PC-stable",
+    "full_name": "Order-independent PC algorithm",
+    "family": "constraint-based",
+    "data_regime": "iid",
+    "output": "CPDAG",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "faithfulness",
+      "acyclicity"
+    ],
+    "year": 2014,
+    "paper": {
+      "title": "Order-Independent Constraint-Based Causal Structure Learning",
+      "authors": "Diego Colombo, Marloes H. Maathuis",
+      "venue": "Journal of Machine Learning Research 15, 3741-3782",
+      "year": 2014,
+      "arxiv": "1211.3295",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1211.3295",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://www.bnlearn.com/documentation/man/structure.learning.html"
+    ],
+    "notes": "Removes the skeleton-phase order-dependence of the original PC algorithm by deferring edge removal until all tests of a given conditioning-set size are performed."
   },
   {
     "id": "pnl",
@@ -1424,6 +1646,36 @@
       "https://tetrad-manual.readthedocs.io/en/latest/algorithms/index.html"
     ],
     "notes": "Exhaustive over permutations in the worst case; GRaSP and BOSS are practical relaxations."
+  },
+  {
+    "id": "tabu",
+    "name": "Tabu Search (BN structure learning)",
+    "full_name": "Tabu-search greedy structure learning for Bayesian networks",
+    "family": "score-based",
+    "data_regime": "iid",
+    "output": "DAG (locally score-optimal)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "decomposable score"
+    ],
+    "year": 1995,
+    "paper": {
+      "title": "Learning Bayesian Networks: The Combination of Knowledge and Statistical Data",
+      "authors": "David Heckerman, Dan Geiger, David Maxwell Chickering",
+      "venue": "Machine Learning 20(3), 197-243 (also UAI 1994)",
+      "year": 1995,
+      "arxiv": "1302.6815",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1302.6815",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://www.bnlearn.com/documentation/man/structure.learning.html"
+    ],
+    "notes": "Tabu search is a general local-search metaheuristic (Glover, 1989) applied to the same score-and-search BN structure learning setting as hill-climbing, allowing temporarily score-worsening moves to escape local optima; bnlearn's tabu() adds a tabu list on top of the same hc() move set. No single dedicated 'tabu for BNs' paper was located distinct from the generic hill-climbing/score-search literature."
   },
   {
     "id": "ttpm",
