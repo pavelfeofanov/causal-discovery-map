@@ -2536,5 +2536,37 @@
       "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ec52572b9e16b91edff5dc70e2642240-Abstract-Conference.html"
     ],
     "notes": "Stage-2 gap-fill: found implemented in causal-learn (causallearn/search/ScoreBased/DGES.py) during the library sweep but was missing from the stage-1 catalog. Added retroactively; PDF not yet downloaded (pdf: null)."
+  },
+  {
+    "id": "notears-low-rank",
+    "name": "NOTEARS-Low-Rank",
+    "full_name": "Low-Rank NOTEARS for causal structure learning",
+    "family": "continuous-optimization",
+    "data_regime": "iid",
+    "output": "DAG (weighted adjacency matrix)",
+    "handles_latent": false,
+    "key_assumptions": [
+      "causal sufficiency",
+      "linear SEM",
+      "true DAG adjacency matrix has low rank (related to hub structure / scale-free networks)"
+    ],
+    "year": 2020,
+    "paper": {
+      "title": "On Low Rank Directed Acyclic Graphs and Causal Structure Learning",
+      "authors": "Zhuangyan Fang, Shengyu Zhu, Jiji Zhang, Yue Liu, Zhitang Chen, Yangbo He",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems (preprint arXiv:2006.05691)",
+      "year": 2020,
+      "arxiv": "2006.05691",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2006.05691",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://gcastle.readthedocs.io/en/latest/",
+      "https://github.com/huawei-noah/trustworthyAI/blob/master/gcastle/castle/algorithms/gradient/notears/low_rank.py"
+    ],
+    "notes": "Stage-2 gap-fill: found implemented (NotearsLowRank class, with dedicated test test_notears_low_rank.py) and documented in gCastle during the library sweep but was missing from the stage-1 catalog. Added retroactively; PDF not yet downloaded (pdf: null)."
   }
 ]
