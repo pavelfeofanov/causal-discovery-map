@@ -2568,5 +2568,69 @@
       "https://github.com/huawei-noah/trustworthyAI/blob/master/gcastle/castle/algorithms/gradient/notears/low_rank.py"
     ],
     "notes": "Stage-2 gap-fill: found implemented (NotearsLowRank class, with dedicated test test_notears_low_rank.py) and documented in gCastle during the library sweep but was missing from the stage-1 catalog. Added retroactively; PDF not yet downloaded (pdf: null)."
+  },
+  {
+    "id": "parcelingam",
+    "name": "ParceLiNGAM",
+    "full_name": "ParceLiNGAM: causal ordering method robust against latent confounders (incl. Bottom-Up ParceLiNGAM)",
+    "family": "latent-variable",
+    "data_regime": "iid",
+    "output": "partial causal order / DAG on parcels robust to latent confounders",
+    "handles_latent": true,
+    "key_assumptions": [
+      "linear non-Gaussian acyclic model (LiNGAM)",
+      "robust to a subset of variables affected by latent confounders",
+      "independence of external influences on unconfounded 'parcels'"
+    ],
+    "year": 2014,
+    "paper": {
+      "title": "ParceLiNGAM: A causal ordering method robust against latent confounders",
+      "authors": "Tatsuya Tashiro, Shohei Shimizu, Aapo Hyvarinen, Takashi Washio",
+      "venue": "Neural Computation 26(1), 57-83",
+      "year": 2014,
+      "arxiv": "1303.7410",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1303.7410",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/bottom_up_parce_lingam.py",
+      "https://lingam.readthedocs.io/en/latest/tutorial/bottom_up_parce.html"
+    ],
+    "notes": "Stage-2 gap-fill: found implemented as BottomUpParceLiNGAM in the `lingam` package during the library sweep, missing from stage-1 catalog. PDF not yet downloaded (pdf: null)."
+  },
+  {
+    "id": "longitudinal-lingam",
+    "name": "Longitudinal LiNGAM",
+    "full_name": "Estimation of causal structures in longitudinal (panel) data using non-Gaussianity",
+    "family": "time-series",
+    "data_regime": "time-series",
+    "output": "DAG per time point (possibly time-varying causal order) on paired longitudinal samples",
+    "handles_latent": false,
+    "key_assumptions": [
+      "linear non-Gaussian acyclic model (LiNGAM) applied to paired/panel longitudinal samples",
+      "causal sufficiency",
+      "causal structure may change over time points"
+    ],
+    "year": 2013,
+    "paper": {
+      "title": "Estimation of causal structures in longitudinal data using non-Gaussianity",
+      "authors": "K. Kadowaki, S. Shimizu, T. Washio",
+      "venue": "Proc. 23rd IEEE International Workshop on Machine Learning for Signal Processing (MLSP2013), pp. 1-6",
+      "year": 2013,
+      "arxiv": null,
+      "doi": null,
+      "url": "https://lingam.readthedocs.io/en/latest/tutorial/longitudinal.html",
+      "url_verified": true
+    },
+    "pdf": null,
+    "successors": [],
+    "sources": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/longitudinal_lingam.py",
+      "https://lingam.readthedocs.io/en/latest/tutorial/longitudinal.html"
+    ],
+    "notes": "Stage-2 gap-fill: found implemented as LongitudinalLiNGAM in the `lingam` package during the library sweep, missing from stage-1 catalog. Original paper is an IEEE MLSP2013 proceedings paper without a public arXiv preprint or DOI found; url points to the package's tutorial page which cites it in full (verified by direct fetch), not to a constructed publisher URL. PDF not yet downloaded (pdf: null)."
   }
 ]

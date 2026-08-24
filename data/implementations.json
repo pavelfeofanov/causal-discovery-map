@@ -2337,5 +2337,1315 @@
     "evidence": [],
     "last_release": null,
     "notes": "Проверены: дерево директорий gcastle/castle/algorithms/* (anm, ges, gradient/{corl,dag_gnn,gae,gran_dag,mcsl,notears,pnl,rl}, lingam, pc, ttpm), __all__ в castle/algorithms/__init__.py, экспорт castle/backend/pytorch/__init__.py и список алгоритмов на gcastle.readthedocs.io. Метод отсутствует в gcastle."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam"
+    ],
+    "last_release": null,
+    "notes": "Проверена директория causallearn/search/FCMBased/lingam (CAMUV, base, bootstrap, bottom_up_parce_lingam отсутствует, causal_effect, direct_lingam, hsic(2), ica_lingam, longitudinal_lingam отсутствует, multi_group_direct_lingam, rcd, var_lingam, varma_lingam) — ParceLiNGAM/BottomUpParceLiNGAM отсутствует в causal-learn."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "causal-learn",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/py-why/causal-learn/blob/main/causallearn/search/FCMBased/lingam"
+    ],
+    "last_release": null,
+    "notes": "Проверена директория causallearn/search/FCMBased/lingam — Longitudinal LiNGAM отсутствует в causal-learn."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "gcastle",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/huawei-noah/trustworthyAI/blob/master/gcastle/castle/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево директорий gcastle/castle/algorithms/* (anm, ges, gradient/{corl,dag_gnn,gae,gran_dag,mcsl,notears,pnl,rl}, lingam, pc, ttpm), __all__ в castle/algorithms/__init__.py, экспорт castle/backend/pytorch/__init__.py и список алгоритмов на gcastle.readthedocs.io. Метод отсутствует в gcastle."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "gcastle",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/huawei-noah/trustworthyAI/blob/master/gcastle/castle/algorithms"
+    ],
+    "last_release": null,
+    "notes": "Проверены: дерево директорий gcastle/castle/algorithms/* (anm, ges, gradient/{corl,dag_gnn,gae,gran_dag,mcsl,notears,pnl,rl}, lingam, pc, ttpm), __all__ в castle/algorithms/__init__.py, экспорт castle/backend/pytorch/__init__.py и список алгоритмов на gcastle.readthedocs.io. Метод отсутствует в gcastle."
+  },
+  {
+    "algorithm_id": "directlingam",
+    "library": "lingam",
+    "kind": "library",
+    "entrypoint": "lingam.DirectLiNGAM",
+    "url": "https://github.com/cdt15/lingam/blob/master/lingam/direct_lingam.py",
+    "docs_url": "https://lingam.readthedocs.io/en/latest/tutorial/lingam.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/direct_lingam.py",
+      "https://lingam.readthedocs.io/en/latest/tutorial/lingam.html",
+      "https://github.com/cdt15/lingam/blob/master/tests/test_direct_lingam.py"
+    ],
+    "last_release": "2026-07-22",
+    "notes": "lingam (cdt15/lingam): версия 1.13.0 (PyPI, verified via pypi.org/pypi/lingam/json и совпадает с __version__ в lingam/__init__.py), релиз v1.13.0 опубликован 2026-07-22 (GitHub Releases API, тег и PyPI совпадают). Последний содержательный коммит: 2026-08-24 (Takashi Ikeuchi / ikeuchi-screen, GPU-enabled DirectLiNGAM; проверено через gh api repos/cdt15/lingam/commits, ботов не найдено). Распространяется через PyPI (lingam). Библиотека исключительно широко покрыта тестами и readthedocs-документацией: у каждого публичного класса из __all__ есть отдельный test_*.py и отдельная страница tutorial/*.html."
+  },
+  {
+    "algorithm_id": "ica-lingam",
+    "library": "lingam",
+    "kind": "library",
+    "entrypoint": "lingam.ICALiNGAM",
+    "url": "https://github.com/cdt15/lingam/blob/master/lingam/ica_lingam.py",
+    "docs_url": "https://lingam.readthedocs.io/en/latest/tutorial/lingam.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/ica_lingam.py",
+      "https://lingam.readthedocs.io/en/latest/tutorial/lingam.html",
+      "https://github.com/cdt15/lingam/blob/master/tests/test_ica_lingam.py"
+    ],
+    "last_release": "2026-07-22",
+    "notes": "lingam (cdt15/lingam): версия 1.13.0 (PyPI, verified via pypi.org/pypi/lingam/json и совпадает с __version__ в lingam/__init__.py), релиз v1.13.0 опубликован 2026-07-22 (GitHub Releases API, тег и PyPI совпадают). Последний содержательный коммит: 2026-08-24 (Takashi Ikeuchi / ikeuchi-screen, GPU-enabled DirectLiNGAM; проверено через gh api repos/cdt15/lingam/commits, ботов не найдено). Распространяется через PyPI (lingam). Библиотека исключительно широко покрыта тестами и readthedocs-документацией: у каждого публичного класса из __all__ есть отдельный test_*.py и отдельная страница tutorial/*.html."
+  },
+  {
+    "algorithm_id": "var-lingam",
+    "library": "lingam",
+    "kind": "library",
+    "entrypoint": "lingam.VARLiNGAM",
+    "url": "https://github.com/cdt15/lingam/blob/master/lingam/var_lingam.py",
+    "docs_url": "https://lingam.readthedocs.io/en/latest/tutorial/var.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/var_lingam.py",
+      "https://lingam.readthedocs.io/en/latest/tutorial/var.html",
+      "https://github.com/cdt15/lingam/blob/master/tests/test_var_lingam.py"
+    ],
+    "last_release": "2026-07-22",
+    "notes": "lingam (cdt15/lingam): версия 1.13.0 (PyPI, verified via pypi.org/pypi/lingam/json и совпадает с __version__ в lingam/__init__.py), релиз v1.13.0 опубликован 2026-07-22 (GitHub Releases API, тег и PyPI совпадают). Последний содержательный коммит: 2026-08-24 (Takashi Ikeuchi / ikeuchi-screen, GPU-enabled DirectLiNGAM; проверено через gh api repos/cdt15/lingam/commits, ботов не найдено). Распространяется через PyPI (lingam). Библиотека исключительно широко покрыта тестами и readthedocs-документацией: у каждого публичного класса из __all__ есть отдельный test_*.py и отдельная страница tutorial/*.html."
+  },
+  {
+    "algorithm_id": "varma-lingam",
+    "library": "lingam",
+    "kind": "library",
+    "entrypoint": "lingam.VARMALiNGAM",
+    "url": "https://github.com/cdt15/lingam/blob/master/lingam/varma_lingam.py",
+    "docs_url": "https://lingam.readthedocs.io/en/latest/tutorial/varma.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/varma_lingam.py",
+      "https://lingam.readthedocs.io/en/latest/tutorial/varma.html",
+      "https://github.com/cdt15/lingam/blob/master/tests/test_varma_lingam.py"
+    ],
+    "last_release": "2026-07-22",
+    "notes": "lingam (cdt15/lingam): версия 1.13.0 (PyPI, verified via pypi.org/pypi/lingam/json и совпадает с __version__ в lingam/__init__.py), релиз v1.13.0 опубликован 2026-07-22 (GitHub Releases API, тег и PyPI совпадают). Последний содержательный коммит: 2026-08-24 (Takashi Ikeuchi / ikeuchi-screen, GPU-enabled DirectLiNGAM; проверено через gh api repos/cdt15/lingam/commits, ботов не найдено). Распространяется через PyPI (lingam). Библиотека исключительно широко покрыта тестами и readthedocs-документацией: у каждого публичного класса из __all__ есть отдельный test_*.py и отдельная страница tutorial/*.html."
+  },
+  {
+    "algorithm_id": "cam-uv",
+    "library": "lingam",
+    "kind": "library",
+    "entrypoint": "lingam.CAMUV",
+    "url": "https://github.com/cdt15/lingam/blob/master/lingam/camuv.py",
+    "docs_url": "https://lingam.readthedocs.io/en/latest/tutorial/camuv.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/camuv.py",
+      "https://lingam.readthedocs.io/en/latest/tutorial/camuv.html",
+      "https://github.com/cdt15/lingam/blob/master/tests/test_camuv.py"
+    ],
+    "last_release": "2026-07-22",
+    "notes": "lingam (cdt15/lingam): версия 1.13.0 (PyPI, verified via pypi.org/pypi/lingam/json и совпадает с __version__ в lingam/__init__.py), релиз v1.13.0 опубликован 2026-07-22 (GitHub Releases API, тег и PyPI совпадают). Последний содержательный коммит: 2026-08-24 (Takashi Ikeuchi / ikeuchi-screen, GPU-enabled DirectLiNGAM; проверено через gh api repos/cdt15/lingam/commits, ботов не найдено). Распространяется через PyPI (lingam). Библиотека исключительно широко покрыта тестами и readthedocs-документацией: у каждого публичного класса из __all__ есть отдельный test_*.py и отдельная страница tutorial/*.html."
+  },
+  {
+    "algorithm_id": "rcd",
+    "library": "lingam",
+    "kind": "library",
+    "entrypoint": "lingam.RCD",
+    "url": "https://github.com/cdt15/lingam/blob/master/lingam/rcd.py",
+    "docs_url": "https://lingam.readthedocs.io/en/latest/tutorial/rcd.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/rcd.py",
+      "https://lingam.readthedocs.io/en/latest/tutorial/rcd.html",
+      "https://github.com/cdt15/lingam/blob/master/tests/test_rcd.py"
+    ],
+    "last_release": "2026-07-22",
+    "notes": "lingam (cdt15/lingam): версия 1.13.0 (PyPI, verified via pypi.org/pypi/lingam/json и совпадает с __version__ в lingam/__init__.py), релиз v1.13.0 опубликован 2026-07-22 (GitHub Releases API, тег и PyPI совпадают). Последний содержательный коммит: 2026-08-24 (Takashi Ikeuchi / ikeuchi-screen, GPU-enabled DirectLiNGAM; проверено через gh api repos/cdt15/lingam/commits, ботов не найдено). Распространяется через PyPI (lingam). Библиотека исключительно широко покрыта тестами и readthedocs-документацией: у каждого публичного класса из __all__ есть отдельный test_*.py и отдельная страница tutorial/*.html."
+  },
+  {
+    "algorithm_id": "resit",
+    "library": "lingam",
+    "kind": "library",
+    "entrypoint": "lingam.RESIT",
+    "url": "https://github.com/cdt15/lingam/blob/master/lingam/resit.py",
+    "docs_url": "https://lingam.readthedocs.io/en/latest/tutorial/resit.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/resit.py",
+      "https://lingam.readthedocs.io/en/latest/tutorial/resit.html",
+      "https://github.com/cdt15/lingam/blob/master/tests/test_resit.py"
+    ],
+    "last_release": "2026-07-22",
+    "notes": "lingam (cdt15/lingam): версия 1.13.0 (PyPI, verified via pypi.org/pypi/lingam/json и совпадает с __version__ в lingam/__init__.py), релиз v1.13.0 опубликован 2026-07-22 (GitHub Releases API, тег и PyPI совпадают). Последний содержательный коммит: 2026-08-24 (Takashi Ikeuchi / ikeuchi-screen, GPU-enabled DirectLiNGAM; проверено через gh api repos/cdt15/lingam/commits, ботов не найдено). Распространяется через PyPI (lingam). Библиотека исключительно широко покрыта тестами и readthedocs-документацией: у каждого публичного класса из __all__ есть отдельный test_*.py и отдельная страница tutorial/*.html."
+  },
+  {
+    "algorithm_id": "lim",
+    "library": "lingam",
+    "kind": "library",
+    "entrypoint": "lingam.LiM",
+    "url": "https://github.com/cdt15/lingam/blob/master/lingam/lim.py",
+    "docs_url": "https://lingam.readthedocs.io/en/latest/tutorial/lim.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/lim.py",
+      "https://lingam.readthedocs.io/en/latest/tutorial/lim.html",
+      "https://github.com/cdt15/lingam/blob/master/tests/test_lim.py"
+    ],
+    "last_release": "2026-07-22",
+    "notes": "lingam (cdt15/lingam): версия 1.13.0 (PyPI, verified via pypi.org/pypi/lingam/json и совпадает с __version__ в lingam/__init__.py), релиз v1.13.0 опубликован 2026-07-22 (GitHub Releases API, тег и PyPI совпадают). Последний содержательный коммит: 2026-08-24 (Takashi Ikeuchi / ikeuchi-screen, GPU-enabled DirectLiNGAM; проверено через gh api repos/cdt15/lingam/commits, ботов не найдено). Распространяется через PyPI (lingam). Библиотека исключительно широко покрыта тестами и readthedocs-документацией: у каждого публичного класса из __all__ есть отдельный test_*.py и отдельная страница tutorial/*.html."
+  },
+  {
+    "algorithm_id": "parcelingam",
+    "library": "lingam",
+    "kind": "library",
+    "entrypoint": "lingam.BottomUpParceLiNGAM",
+    "url": "https://github.com/cdt15/lingam/blob/master/lingam/bottom_up_parce_lingam.py",
+    "docs_url": "https://lingam.readthedocs.io/en/latest/tutorial/bottom_up_parce.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/bottom_up_parce_lingam.py",
+      "https://lingam.readthedocs.io/en/latest/tutorial/bottom_up_parce.html",
+      "https://github.com/cdt15/lingam/blob/master/tests/test_bottom_up_parce_lingam.py"
+    ],
+    "last_release": "2026-07-22",
+    "notes": "lingam (cdt15/lingam): версия 1.13.0 (PyPI, verified via pypi.org/pypi/lingam/json и совпадает с __version__ в lingam/__init__.py), релиз v1.13.0 опубликован 2026-07-22 (GitHub Releases API, тег и PyPI совпадают). Последний содержательный коммит: 2026-08-24 (Takashi Ikeuchi / ikeuchi-screen, GPU-enabled DirectLiNGAM; проверено через gh api repos/cdt15/lingam/commits, ботов не найдено). Распространяется через PyPI (lingam). Библиотека исключительно широко покрыта тестами и readthedocs-документацией: у каждого публичного класса из __all__ есть отдельный test_*.py и отдельная страница tutorial/*.html."
+  },
+  {
+    "algorithm_id": "longitudinal-lingam",
+    "library": "lingam",
+    "kind": "library",
+    "entrypoint": "lingam.LongitudinalLiNGAM",
+    "url": "https://github.com/cdt15/lingam/blob/master/lingam/longitudinal_lingam.py",
+    "docs_url": "https://lingam.readthedocs.io/en/latest/tutorial/longitudinal.html",
+    "language": "python",
+    "level": 3,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/longitudinal_lingam.py",
+      "https://lingam.readthedocs.io/en/latest/tutorial/longitudinal.html",
+      "https://github.com/cdt15/lingam/blob/master/tests/test_longitudinal_lingam.py"
+    ],
+    "last_release": "2026-07-22",
+    "notes": "lingam (cdt15/lingam): версия 1.13.0 (PyPI, verified via pypi.org/pypi/lingam/json и совпадает с __version__ в lingam/__init__.py), релиз v1.13.0 опубликован 2026-07-22 (GitHub Releases API, тег и PyPI совпадают). Последний содержательный коммит: 2026-08-24 (Takashi Ikeuchi / ikeuchi-screen, GPU-enabled DirectLiNGAM; проверено через gh api repos/cdt15/lingam/commits, ботов не найдено). Распространяется через PyPI (lingam). Библиотека исключительно широко покрыта тестами и readthedocs-документацией: у каждого публичного класса из __all__ есть отдельный test_*.py и отдельная страница tutorial/*.html."
+  },
+  {
+    "algorithm_id": "aracne",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "anm",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "arges",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "astar-bn",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "avici",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "boss",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "bpc",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "cam",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "ccd",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "cd-nod",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "chow-liu",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "corl",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "cpc",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "csiva",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "dag-gnn",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "dagma",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "dcdi",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "dges",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "dynotears",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "enco",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "exact-search-dp",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "fask",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "fci",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "fci-plus",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "fges",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "fip",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "fofc",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "ftfc",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "gae-causal",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "ges",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "gfci",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "gies",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "gin",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "golem",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "gran-dag",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "granger",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "grasp",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "grow-shrink",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "hill-climbing",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "iamb",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "igci",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "igsp",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "images",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "jci",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "jpcmci-plus",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "latent-hierarchical-rank",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "ling-d",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "lpcmci",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "mcsl",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "mmhc",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "notears",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "notears-low-rank",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "notears-mlp",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "notears-sob",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "pc",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "pc-max",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "pc-stable",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "pcmci",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "pcmci-plus",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "pnl",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "rfci",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "rhino",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "rl-bic",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "rlcd",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "rpcmci",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "sea",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "sp",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "svar-fci",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "tabu",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "tcdf",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "ttpm",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
+  },
+  {
+    "algorithm_id": "tsfci",
+    "library": "lingam",
+    "kind": "none",
+    "entrypoint": null,
+    "url": null,
+    "docs_url": null,
+    "language": "python",
+    "level": 0,
+    "evidence": [
+      "https://github.com/cdt15/lingam/blob/master/lingam/__init__.py"
+    ],
+    "last_release": null,
+    "notes": "Проверены __all__ в lingam/__init__.py (полный список из 28 публичных классов) и оглавление lingam.readthedocs.io/en/latest/tutorial/index.html. Метод отсутствует в пакете lingam (cdt15/lingam) — в нём реализованы только методы семейства LiNGAM/FCM для непрерывных данных: DirectLiNGAM, ICALiNGAM, VARLiNGAM, VARMALiNGAM, CAMUV, RCD, RESIT, LiM, BottomUpParceLiNGAM, LongitudinalLiNGAM/RESIT и их group-/multi-group-/missingness-/high-dim-варианты, не входящие в каталог как отдельные записи, плюс инструменты LiNA, ABICLiNGAM, LEWIS (explainability, не discovery)."
   }
 ]
